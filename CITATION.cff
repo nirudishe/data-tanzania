@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use data from nirudishe/data-tanzania in research, journalism, or applications, please cite it."
+title: "Nirudishe Tanzania Living Historical Knowledge Base"
+type: dataset
+url: "https://github.com/nirudishe/data-tanzania"
+license: CC-BY-SA-4.0
+authors:
+  - name: "Nirudishe Tanzania Contributors"
+    website: "https://github.com/nirudishe"
