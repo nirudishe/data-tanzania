@@ -6,7 +6,9 @@ pillar: 03-technology
 country: Tanzania
 region: "[Region / District]"
 societies:
-  - "[Society or Polity Name]"
+  - "[entity id from taxonomy/entities.json — kind people/polity/dynasty]"
+institutions:
+  - "[entity id from taxonomy/entities.json — kind institution, e.g. utani]"
 era_label: "[e.g., c. 500 BCE - 1800 CE]"
 year_start: null
 year_end: null
@@ -17,6 +19,9 @@ evidence_tiers:
 archaeology_lead: true
 development_themes:
   - "[e.g., metallurgy, trade-disruption, institutional-continuity]"
+provenance: bibliographic
+source_ids:
+  - "[id from sources/register.json]"
 last_updated: "2026-12-12"
 ---
 

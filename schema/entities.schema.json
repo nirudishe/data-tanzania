@@ -53,7 +53,8 @@
             "polity",
             "dynasty",
             "site",
-            "region"
+            "region",
+            "institution"
           ]
         },
         "name_en": {
@@ -94,6 +95,36 @@
         },
         "notes": {
           "type": "string"
+        },
+        "pairs": {
+          "type": "array",
+          "description": "For kind=institution: the parties bound by the institution, and the historical basis of the bond.",
+          "items": {
+            "type": "object",
+            "required": [
+              "a",
+              "b",
+              "basis",
+              "source"
+            ],
+            "properties": {
+              "a": {
+                "type": "string"
+              },
+              "b": {
+                "type": "string"
+              },
+              "basis": {
+                "type": "string"
+              },
+              "source": {
+                "type": "string"
+              },
+              "note": {
+                "type": "string"
+              }
+            }
+          }
         }
       }
     }
