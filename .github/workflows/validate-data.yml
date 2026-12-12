@@ -1,0 +1,25 @@
+name: Validate Historical Entries
+
+on:
+  pull_request:
+    paths:
+      - "pillars/**/*.md"
+      - "schema/**"
+      - "scripts/**"
+  push:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run Nirudishe entry validator
+        run: python3 scripts/validate_entries.py
