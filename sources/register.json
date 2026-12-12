@@ -1,0 +1,2291 @@
+{
+  "schema_version": "0.1.0",
+  "generated": "2026-12-12",
+  "scope": "Published works cited in The Cambridge History of Africa, Vol. 3, ch. 9 (R. Oliver, 1977), collected as an acquisition and citation register for nirudishe/data-tanzania. Contains no full text and no archival material.",
+  "harvested_from": {
+    "source_id": "oliver-1977-cha3-ch9",
+    "doi": "10.1017/CHOL9780521209816.011",
+    "note": "Free abstract and complete bibliography were readable; chapter footnotes (the archival references) are paywalled."
+  },
+  "count": 86,
+  "sources": [
+    {
+      "id": "fulleborn-1906",
+      "title": "Das deutsche Njassa- und Ruwumagebiet",
+      "authors": [
+        "F. Fulleborn"
+      ],
+      "container": "Berlin",
+      "year": 1906,
+      "type": "book",
+      "genre": "ethnography",
+      "evidence_tier": "secondary-synthesis",
+      "language": "de",
+      "peoples": [
+        "nyakyusa"
+      ],
+      "places": [
+        "Ruvuma",
+        "Njassa"
+      ],
+      "pillars": [
+        "05-tradition",
+        "09-language-oral-archives"
+      ],
+      "access": "public-domain",
+      "rights": "public-domain",
+      "status": "harvested",
+      "notes": "Pre-1929 imprint; German colonial survey of the south-west."
+    },
+    {
+      "id": "nigmann-1908",
+      "title": "Die Wahehe",
+      "authors": [
+        "E. Nigmann"
+      ],
+      "container": "Berlin",
+      "year": 1908,
+      "type": "book",
+      "genre": "ethnography",
+      "evidence_tier": "secondary-synthesis",
+      "language": "de",
+      "peoples": [
+        "hehe"
+      ],
+      "places": [
+        "Iringa"
+      ],
+      "pillars": [
+        "06-governance"
+      ],
+      "access": "public-domain",
+      "rights": "public-domain",
+      "status": "harvested",
+      "notes": "Pre-1929 imprint; written from the German military side after the 1905-06 war. Facts usable, framing colonial."
+    },
+    {
+      "id": "rehse-1910",
+      "title": "Kiziba, Land und Leute",
+      "authors": [
+        "Hans Rehse"
+      ],
+      "container": "Stuttgart",
+      "year": 1910,
+      "type": "book",
+      "genre": "ethnography",
+      "evidence_tier": "secondary-synthesis",
+      "language": "de",
+      "peoples": [
+        "haya"
+      ],
+      "places": [
+        "Kiziba",
+        "Kagera"
+      ],
+      "pillars": [
+        "05-tradition",
+        "06-governance"
+      ],
+      "access": "public-domain",
+      "rights": "public-domain",
+      "status": "harvested",
+      "notes": "Pre-1929 imprint; the core ethnography of the Kiziba kingdom."
+    },
+    {
+      "id": "claus-1911",
+      "title": "Die Wagogo",
+      "authors": [
+        "H. Claus"
+      ],
+      "container": "Leipzig",
+      "year": 1911,
+      "type": "book",
+      "genre": "ethnography",
+      "evidence_tier": "secondary-synthesis",
+      "language": "de",
+      "peoples": [
+        "gogo"
+      ],
+      "places": [
+        "Dodoma"
+      ],
+      "pillars": [
+        "05-tradition",
+        "07-trade-economy"
+      ],
+      "access": "public-domain",
+      "rights": "public-domain",
+      "status": "harvested",
+      "notes": "German colonial-era ethnography; pre-1929 imprint."
+    },
+    {
+      "id": "roscoe-1911",
+      "title": "The Baganda",
+      "authors": [
+        "John Roscoe"
+      ],
+      "container": "London",
+      "year": 1911,
+      "type": "book",
+      "genre": "ethnography",
+      "evidence_tier": "secondary-synthesis",
+      "language": "en",
+      "peoples": [],
+      "places": [
+        "Buganda",
+        "Uganda"
+      ],
+      "pillars": [
+        "05-tradition",
+        "06-governance"
+      ],
+      "access": "public-domain",
+      "rights": "public-domain",
+      "status": "harvested",
+      "notes": "Pre-1929 imprint; classic missionary ethnography."
+    },
+    {
+      "id": "reche-1914",
+      "title": "Zur Ethnographie des abflusslosen Gebietes Deutsch-Ostafrikas",
+      "authors": [
+        "Otto Reche"
+      ],
+      "container": "Hamburg",
+      "year": 1914,
+      "type": "book",
+      "genre": "ethnography",
+      "evidence_tier": "secondary-synthesis",
+      "language": "de",
+      "peoples": [
+        "maasai",
+        "iraqw",
+        "tatoga"
+      ],
+      "places": [
+        "Maasai steppe",
+        "Hanang"
+      ],
+      "pillars": [
+        "02-geography",
+        "05-tradition"
+      ],
+      "access": "public-domain",
+      "rights": "public-domain",
+      "status": "harvested",
+      "notes": "Pre-1929 imprint; ethnography of the internally drained Maasai steppe."
+    },
+    {
+      "id": "gorju-1920",
+      "title": "Entre le Victoria, l'Albert et l'Edouard",
+      "authors": [
+        "J. Gorju"
+      ],
+      "container": "Rennes",
+      "year": 1920,
+      "type": "book",
+      "genre": "ethnography",
+      "evidence_tier": "secondary-synthesis",
+      "language": "fr",
+      "peoples": [],
+      "places": [
+        "Interlacustrine"
+      ],
+      "pillars": [
+        "05-tradition",
+        "06-governance"
+      ],
+      "access": "public-domain",
+      "rights": "public-domain",
+      "status": "harvested",
+      "notes": "Pre-1929 imprint; missionary ethnography."
+    },
+    {
+      "id": "dundas-1924",
+      "title": "Kilimanjaro and its People",
+      "authors": [
+        "C. C. F. Dundas"
+      ],
+      "container": "London",
+      "year": 1924,
+      "type": "book",
+      "genre": "ethnography",
+      "evidence_tier": "secondary-synthesis",
+      "language": "en",
+      "peoples": [
+        "chagga"
+      ],
+      "places": [
+        "Kilimanjaro"
+      ],
+      "pillars": [
+        "02-geography",
+        "06-governance"
+      ],
+      "access": "public-domain",
+      "rights": "public-domain",
+      "status": "harvested",
+      "notes": "Pre-1929 imprint; colonial administrative ethnography of the Chagga chiefdoms."
+    },
+    {
+      "id": "kagwa-1927",
+      "title": "Basekabaka be Buganda, Bunyoro, Toro, Ankole ne Koki",
+      "authors": [
+        "Apolo Kagwa"
+      ],
+      "container": "Kampala",
+      "year": 1927,
+      "type": "book",
+      "genre": "chronicle",
+      "evidence_tier": "written-chronicle",
+      "language": "lg",
+      "peoples": [],
+      "places": [
+        "Buganda",
+        "Bunyoro",
+        "Toro",
+        "Ankole"
+      ],
+      "pillars": [
+        "06-governance"
+      ],
+      "access": "public-domain",
+      "rights": "public-domain",
+      "status": "harvested",
+      "notes": "Pre-1929 imprint; Luganda king-lists. Third edition."
+    },
+    {
+      "id": "pages-1933",
+      "title": "Un royaume hamite au centre de l'Afrique",
+      "authors": [
+        "A. Pages"
+      ],
+      "container": "Brussels",
+      "year": 1933,
+      "type": "book",
+      "genre": "history",
+      "evidence_tier": "secondary-synthesis",
+      "language": "fr",
+      "peoples": [],
+      "places": [
+        "Rwanda"
+      ],
+      "pillars": [
+        "06-governance"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested",
+      "notes": "Hamitic-hypothesis title; historical artefact of the scholarship, not a usable explanation."
+    },
+    {
+      "id": "allen-1936",
+      "title": "Habari za Wakilindi / The Story of Mbega",
+      "authors": [
+        "Abdallah bin Hemedi bin Ali Linjemmi",
+        "R. Allen (tr.)"
+      ],
+      "container": "Tanganyika Notes and Records",
+      "volume": "1",
+      "year": 1936,
+      "type": "journal-article",
+      "genre": "chronicle",
+      "evidence_tier": "written-chronicle",
+      "language": "sw,en",
+      "peoples": [
+        "shambaa",
+        "kilindi"
+      ],
+      "places": [
+        "Usambara"
+      ],
+      "pillars": [
+        "01-heroes",
+        "06-governance"
+      ],
+      "access": "library-only",
+      "rights": "unknown",
+      "status": "harvested",
+      "notes": "Published Swahili chronicle of the Kilindi dynasty with English translation; primary-tier for the Mbegha tradition."
+    },
+    {
+      "id": "cezard-1937",
+      "title": "Le Muhaya",
+      "authors": [
+        "E. Cezard"
+      ],
+      "container": "Anthropos",
+      "volume": "32",
+      "year": 1937,
+      "type": "journal-article",
+      "genre": "ethnography",
+      "evidence_tier": "secondary-synthesis",
+      "language": "fr",
+      "peoples": [
+        "haya"
+      ],
+      "places": [
+        "Kagera",
+        "Bukoba"
+      ],
+      "pillars": [
+        "05-tradition",
+        "06-governance"
+      ],
+      "access": "paywalled",
+      "rights": "in-copyright",
+      "status": "harvested"
+    },
+    {
+      "id": "gorju-1938",
+      "title": "Face au royaume hamite du Ruanda, le royaume frere de l'Urundi",
+      "authors": [
+        "J. Gorju"
+      ],
+      "container": "Brussels",
+      "year": 1938,
+      "type": "book",
+      "genre": "history",
+      "evidence_tier": "secondary-synthesis",
+      "language": "fr",
+      "peoples": [],
+      "places": [
+        "Rwanda",
+        "Burundi"
+      ],
+      "pillars": [
+        "06-governance"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested",
+      "notes": "Carries the Hamitic hypothesis in its title; use for vocabulary and detail only, never for explanation of origins."
+    },
+    {
+      "id": "schaegelen-1938",
+      "title": "La tribu des Wagogo",
+      "authors": [
+        "T. Schaegelen"
+      ],
+      "container": "Anthropos",
+      "volume": "33",
+      "year": 1938,
+      "type": "journal-article",
+      "genre": "ethnography",
+      "evidence_tier": "secondary-synthesis",
+      "language": "fr",
+      "peoples": [
+        "gogo"
+      ],
+      "places": [
+        "Dodoma"
+      ],
+      "pillars": [
+        "05-tradition",
+        "07-trade-economy"
+      ],
+      "access": "paywalled",
+      "rights": "in-copyright",
+      "status": "harvested"
+    },
+    {
+      "id": "lacger-1939",
+      "title": "Le Ruanda: 1, le Ruanda ancien",
+      "authors": [
+        "L. de Lacger"
+      ],
+      "container": "Namur",
+      "year": 1939,
+      "type": "book",
+      "genre": "history",
+      "evidence_tier": "secondary-synthesis",
+      "language": "fr",
+      "peoples": [],
+      "places": [
+        "Rwanda"
+      ],
+      "pillars": [
+        "06-governance"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested"
+    },
+    {
+      "id": "cory-hartnoll-1945",
+      "title": "Customary Law of the Haya Tribe",
+      "authors": [
+        "Hans Cory",
+        "M. M. Hartnoll"
+      ],
+      "container": "London",
+      "year": 1945,
+      "type": "book",
+      "genre": "law",
+      "evidence_tier": "secondary-synthesis",
+      "language": "en",
+      "peoples": [
+        "haya"
+      ],
+      "places": [
+        "Bukoba"
+      ],
+      "pillars": [
+        "06-governance"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested"
+    },
+    {
+      "id": "ford-hall-1947",
+      "title": "The History of Karagwe",
+      "authors": [
+        "J. Ford",
+        "R. Z. Hall"
+      ],
+      "container": "Tanganyika Notes and Records",
+      "volume": "24",
+      "year": 1947,
+      "type": "journal-article",
+      "genre": "history",
+      "evidence_tier": "oral-tradition",
+      "language": "en",
+      "peoples": [
+        "haya"
+      ],
+      "places": [
+        "Karagwe"
+      ],
+      "pillars": [
+        "06-governance",
+        "07-trade-economy"
+      ],
+      "access": "library-only",
+      "rights": "unknown",
+      "status": "harvested"
+    },
+    {
+      "id": "kagame-1947",
+      "title": "Le code esoterique de la dynastie du Ruanda",
+      "authors": [
+        "Alexis Kagame"
+      ],
+      "container": "Zaire",
+      "year": 1947,
+      "type": "journal-article",
+      "genre": "chronicle",
+      "evidence_tier": "written-chronicle",
+      "language": "fr",
+      "peoples": [],
+      "places": [
+        "Rwanda"
+      ],
+      "pillars": [
+        "06-governance"
+      ],
+      "access": "paywalled",
+      "rights": "in-copyright",
+      "status": "harvested"
+    },
+    {
+      "id": "nyakatura-1947",
+      "title": "Abakama ba Bunyoro-Kitara",
+      "authors": [
+        "J. W. Nyakatura"
+      ],
+      "container": "St Justin",
+      "year": 1947,
+      "type": "book",
+      "genre": "chronicle",
+      "evidence_tier": "written-chronicle",
+      "language": "nyo",
+      "peoples": [],
+      "places": [
+        "Bunyoro",
+        "Uganda"
+      ],
+      "pillars": [
+        "06-governance"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested"
+    },
+    {
+      "id": "leakey-1948",
+      "title": "Dimple-Based Pottery from Central Kavirondo",
+      "authors": [
+        "M. D. Leakey",
+        "L. S. B. Leakey",
+        "W. E. Owen"
+      ],
+      "container": "Coryndon Museum Occasional Papers",
+      "volume": "2",
+      "year": 1948,
+      "type": "serial-article",
+      "genre": "archaeology",
+      "evidence_tier": "archaeological",
+      "language": "en",
+      "peoples": [],
+      "places": [
+        "Kavirondo",
+        "Kenya"
+      ],
+      "pillars": [
+        "03-technology"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested",
+      "notes": "Type publication for dimple-based (Urewe) pottery."
+    },
+    {
+      "id": "crazzolara-1950",
+      "title": "The Lwoo",
+      "authors": [
+        "J. P. Crazzolara"
+      ],
+      "container": "Verona",
+      "year": 1950,
+      "type": "book",
+      "genre": "ethnography",
+      "evidence_tier": "oral-tradition",
+      "language": "en",
+      "peoples": [
+        "tatoga"
+      ],
+      "places": [
+        "Uganda",
+        "Kenya",
+        "Tanzania"
+      ],
+      "pillars": [
+        "05-tradition",
+        "09-language-oral-archives"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested",
+      "notes": "Three volumes, 1950-1954."
+    },
+    {
+      "id": "lambert-1950",
+      "title": "Systems of Land Tenure in the Kikuyu Land Unit, Part 1",
+      "authors": [
+        "H. E. Lambert"
+      ],
+      "container": "Cape Town",
+      "year": 1950,
+      "type": "book",
+      "genre": "law",
+      "evidence_tier": "secondary-synthesis",
+      "language": "en",
+      "peoples": [],
+      "places": [
+        "Kikuyu",
+        "Kenya"
+      ],
+      "pillars": [
+        "06-governance",
+        "07-trade-economy"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested"
+    },
+    {
+      "id": "cory-1951",
+      "title": "The Ntemi: Traditional Rites of a Sukuma Chief in Tanganyika",
+      "authors": [
+        "Hans Cory"
+      ],
+      "container": "London",
+      "year": 1951,
+      "type": "book",
+      "genre": "ethnography",
+      "evidence_tier": "secondary-synthesis",
+      "language": "en",
+      "peoples": [
+        "sukuma"
+      ],
+      "places": [
+        "Mwanza",
+        "Shinyanga"
+      ],
+      "pillars": [
+        "05-tradition",
+        "06-governance"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested"
+    },
+    {
+      "id": "darianoff-1952",
+      "title": "Histoire des Bagesera, souverains du Gisaka",
+      "authors": [
+        "A. d'Arianoff"
+      ],
+      "container": "Brussels",
+      "year": 1952,
+      "type": "book",
+      "genre": "chronicle",
+      "evidence_tier": "written-chronicle",
+      "language": "fr",
+      "peoples": [],
+      "places": [
+        "Gisaka",
+        "Rwanda"
+      ],
+      "pillars": [
+        "06-governance"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested"
+    },
+    {
+      "id": "kagame-1952",
+      "title": "Le code des institutions politiques du Rwanda precolonial",
+      "authors": [
+        "Alexis Kagame"
+      ],
+      "container": "Brussels",
+      "year": 1952,
+      "type": "book",
+      "genre": "law",
+      "evidence_tier": "written-chronicle",
+      "language": "fr",
+      "peoples": [],
+      "places": [
+        "Rwanda"
+      ],
+      "pillars": [
+        "06-governance"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested"
+    },
+    {
+      "id": "prins-1952",
+      "title": "The Coastal Tribes of the North-Eastern Bantu",
+      "authors": [
+        "A. H. J. Prins"
+      ],
+      "container": "Ethnographic Survey of Africa",
+      "year": 1952,
+      "type": "book",
+      "genre": "ethnography-survey",
+      "evidence_tier": "secondary-synthesis",
+      "language": "en",
+      "peoples": [
+        "matumbi",
+        "makua"
+      ],
+      "places": [
+        "Tanzania coast",
+        "Kenya coast"
+      ],
+      "pillars": [
+        "05-tradition",
+        "06-governance"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested"
+    },
+    {
+      "id": "wilson-g-1952",
+      "title": "The Tatoga of Tanganyika",
+      "authors": [
+        "G. McL. Wilson"
+      ],
+      "container": "Tanganyika Notes and Records",
+      "volume": "33",
+      "year": 1952,
+      "type": "journal-article",
+      "genre": "ethnography",
+      "evidence_tier": "secondary-synthesis",
+      "language": "en",
+      "peoples": [
+        "tatoga"
+      ],
+      "places": [
+        "Hanang",
+        "Singida"
+      ],
+      "pillars": [
+        "01-heroes",
+        "05-tradition"
+      ],
+      "access": "library-only",
+      "rights": "unknown",
+      "status": "harvested"
+    },
+    {
+      "id": "huntingford-1953-north",
+      "title": "The Northern Nilo-Hamites",
+      "authors": [
+        "G. W. B. Huntingford"
+      ],
+      "container": "Ethnographic Survey of Africa",
+      "year": 1953,
+      "type": "book",
+      "genre": "ethnography-survey",
+      "evidence_tier": "secondary-synthesis",
+      "language": "en",
+      "peoples": [
+        "maasai"
+      ],
+      "places": [
+        "Tanzania",
+        "Kenya",
+        "Uganda"
+      ],
+      "pillars": [
+        "05-tradition"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested"
+    },
+    {
+      "id": "huntingford-1953-south",
+      "title": "The Southern Nilo-Hamites",
+      "authors": [
+        "G. W. B. Huntingford"
+      ],
+      "container": "Ethnographic Survey of Africa",
+      "year": 1953,
+      "type": "book",
+      "genre": "ethnography-survey",
+      "evidence_tier": "secondary-synthesis",
+      "language": "en",
+      "peoples": [
+        "maasai",
+        "tatoga"
+      ],
+      "places": [
+        "Tanzania",
+        "Kenya"
+      ],
+      "pillars": [
+        "05-tradition"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested"
+    },
+    {
+      "id": "kw-1953",
+      "title": "Abakama ba Bunyoro-Kitara",
+      "authors": [
+        "K. W."
+      ],
+      "container": "Uganda Journal",
+      "volume": "3",
+      "year": 1953,
+      "type": "journal-article",
+      "genre": "chronicle",
+      "evidence_tier": "written-chronicle",
+      "language": "nyo",
+      "peoples": [],
+      "places": [
+        "Bunyoro",
+        "Uganda"
+      ],
+      "pillars": [
+        "06-governance"
+      ],
+      "access": "library-only",
+      "rights": "unknown",
+      "status": "harvested",
+      "notes": "Source list also cites 1936 vol. 4 and 1937 vol. 5."
+    },
+    {
+      "id": "middleton-1953",
+      "title": "The Kikuyu and Kamba of Kenya",
+      "authors": [
+        "John Middleton"
+      ],
+      "container": "Ethnographic Survey of Africa",
+      "year": 1953,
+      "type": "book",
+      "genre": "ethnography-survey",
+      "evidence_tier": "secondary-synthesis",
+      "language": "en",
+      "peoples": [],
+      "places": [
+        "Kikuyu",
+        "Kamba",
+        "Kenya"
+      ],
+      "pillars": [
+        "05-tradition"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested"
+    },
+    {
+      "id": "oliver-1954",
+      "title": "The Baganda and the Bakonjo",
+      "authors": [
+        "Roland Oliver"
+      ],
+      "container": "Uganda Journal",
+      "volume": "18(1)",
+      "year": 1954,
+      "type": "journal-article",
+      "genre": "history",
+      "evidence_tier": "oral-tradition",
+      "language": "en",
+      "peoples": [],
+      "places": [
+        "Buganda",
+        "Bakonjo",
+        "Uganda"
+      ],
+      "pillars": [
+        "06-governance"
+      ],
+      "access": "library-only",
+      "rights": "unknown",
+      "status": "harvested"
+    },
+    {
+      "id": "katate-kamugungunu-1955",
+      "title": "Abagabe b'Ankole",
+      "authors": [
+        "A. G. Katate",
+        "L. Kamugungunu"
+      ],
+      "container": "Kampala",
+      "year": 1955,
+      "type": "book",
+      "genre": "chronicle",
+      "evidence_tier": "written-chronicle",
+      "language": "nyn",
+      "peoples": [],
+      "places": [
+        "Ankole",
+        "Uganda"
+      ],
+      "pillars": [
+        "06-governance"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested",
+      "notes": "Two volumes."
+    },
+    {
+      "id": "oliver-1955",
+      "title": "The Traditional Histories of Buganda, Bunyoro and Ankole",
+      "authors": [
+        "Roland Oliver"
+      ],
+      "container": "Journal of the Royal Anthropological Institute",
+      "volume": "85",
+      "year": 1955,
+      "type": "journal-article",
+      "genre": "historiography",
+      "evidence_tier": "oral-tradition",
+      "language": "en",
+      "peoples": [],
+      "places": [
+        "Buganda",
+        "Bunyoro",
+        "Ankole"
+      ],
+      "pillars": [
+        "06-governance"
+      ],
+      "access": "paywalled",
+      "rights": "in-copyright",
+      "status": "harvested"
+    },
+    {
+      "id": "hiernaux-maquet-1957",
+      "title": "Cultures prehistoriques de l'age des metaux au Ruanda-Urundi et au Kivu",
+      "authors": [
+        "J. Hiernaux",
+        "E. Maquet"
+      ],
+      "container": "Brussels",
+      "year": 1957,
+      "type": "book",
+      "genre": "archaeology",
+      "evidence_tier": "archaeological",
+      "language": "fr",
+      "peoples": [],
+      "places": [
+        "Rwanda",
+        "Burundi",
+        "Kivu"
+      ],
+      "pillars": [
+        "03-technology",
+        "08-architecture"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested",
+      "notes": "Two volumes, 1957 and 1959."
+    },
+    {
+      "id": "cory-1958",
+      "title": "History of Bukoba District",
+      "authors": [
+        "Hans Cory"
+      ],
+      "container": "Dar es Salaam",
+      "year": 1958,
+      "type": "book",
+      "genre": "history",
+      "evidence_tier": "oral-tradition",
+      "language": "en",
+      "peoples": [
+        "haya"
+      ],
+      "places": [
+        "Bukoba"
+      ],
+      "pillars": [
+        "06-governance"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested"
+    },
+    {
+      "id": "kagame-1958",
+      "title": "Histoire du Rwanda",
+      "authors": [
+        "Alexis Kagame"
+      ],
+      "container": "Leverville",
+      "year": 1958,
+      "type": "book",
+      "genre": "chronicle",
+      "evidence_tier": "written-chronicle",
+      "language": "fr",
+      "peoples": [],
+      "places": [
+        "Rwanda"
+      ],
+      "pillars": [
+        "06-governance"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested"
+    },
+    {
+      "id": "wilson-m-1958",
+      "title": "The Peoples of the Nyasa-Tanganyika Corridor",
+      "authors": [
+        "Monica Wilson"
+      ],
+      "container": "Cape Town",
+      "year": 1958,
+      "type": "book",
+      "genre": "ethnography-survey",
+      "evidence_tier": "secondary-synthesis",
+      "language": "en",
+      "peoples": [
+        "nyakyusa"
+      ],
+      "places": [
+        "Rungwe",
+        "Kyela"
+      ],
+      "pillars": [
+        "05-tradition",
+        "06-governance"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested"
+    },
+    {
+      "id": "kagame-1959",
+      "title": "La notion de generation appliquee a la genealogie dynastique et a l'histoire du Rwanda",
+      "authors": [
+        "Alexis Kagame"
+      ],
+      "container": "Brussels",
+      "year": 1959,
+      "type": "book",
+      "genre": "chronology",
+      "evidence_tier": "written-chronicle",
+      "language": "fr",
+      "peoples": [],
+      "places": [
+        "Rwanda"
+      ],
+      "pillars": [
+        "06-governance"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested"
+    },
+    {
+      "id": "wilson-m-1959",
+      "title": "Communal Rituals of the Nyakyusa",
+      "authors": [
+        "Monica Wilson"
+      ],
+      "container": "London",
+      "year": 1959,
+      "type": "book",
+      "genre": "ethnography",
+      "evidence_tier": "secondary-synthesis",
+      "language": "en",
+      "peoples": [
+        "nyakyusa"
+      ],
+      "places": [
+        "Rungwe",
+        "Kyela"
+      ],
+      "pillars": [
+        "05-tradition"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested",
+      "notes": "Documents age-village organisation and communal ritual."
+    },
+    {
+      "id": "maquet-1961",
+      "title": "The Premise of Inequality in Ruanda",
+      "authors": [
+        "J. J. Maquet"
+      ],
+      "container": "Oxford",
+      "year": 1961,
+      "type": "book",
+      "genre": "ethnography",
+      "evidence_tier": "secondary-synthesis",
+      "language": "en",
+      "peoples": [],
+      "places": [
+        "Rwanda"
+      ],
+      "pillars": [
+        "05-tradition",
+        "06-governance"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested",
+      "notes": "Influential and heavily contested; do not use as a baseline."
+    },
+    {
+      "id": "posnansky-1961",
+      "title": "Pottery Types from Archaeological Sites in East Africa",
+      "authors": [
+        "Merrick Posnansky"
+      ],
+      "container": "Journal of African History",
+      "volume": "2",
+      "year": 1961,
+      "type": "journal-article",
+      "genre": "archaeology",
+      "evidence_tier": "archaeological",
+      "language": "en",
+      "peoples": [],
+      "places": [
+        "East Africa"
+      ],
+      "pillars": [
+        "03-technology"
+      ],
+      "access": "paywalled",
+      "rights": "in-copyright",
+      "status": "harvested"
+    },
+    {
+      "id": "vansina-1961",
+      "title": "L'evolution du royaume de Rwanda des origines a 1900",
+      "authors": [
+        "Jan Vansina"
+      ],
+      "container": "Brussels",
+      "year": 1961,
+      "type": "book",
+      "genre": "history",
+      "evidence_tier": "oral-tradition",
+      "language": "fr",
+      "peoples": [],
+      "places": [
+        "Rwanda"
+      ],
+      "pillars": [
+        "06-governance"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested"
+    },
+    {
+      "id": "dhertefelt-1962",
+      "title": "Les anciens royaumes de la zone interlacustre meridionale: Rwanda, Burundi, Buha",
+      "authors": [
+        "M. d'Hertefelt",
+        "A. R. Trouwborst",
+        "J. H. Scherer"
+      ],
+      "container": "Tervuren",
+      "year": 1962,
+      "type": "book",
+      "genre": "history",
+      "evidence_tier": "secondary-synthesis",
+      "language": "fr",
+      "peoples": [
+        "haya"
+      ],
+      "places": [
+        "Buha",
+        "Rwanda",
+        "Burundi"
+      ],
+      "pillars": [
+        "06-governance"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested"
+    },
+    {
+      "id": "cole-1964",
+      "title": "The Prehistory of East Africa",
+      "authors": [
+        "Sonia Cole"
+      ],
+      "container": "London",
+      "year": 1964,
+      "type": "book",
+      "genre": "archaeology",
+      "evidence_tier": "archaeological",
+      "language": "en",
+      "peoples": [],
+      "places": [
+        "East Africa"
+      ],
+      "pillars": [
+        "03-technology",
+        "08-architecture"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested",
+      "notes": "Second edition; synthesis of pre-1964 field work."
+    },
+    {
+      "id": "gray-1965",
+      "title": "Eclipse Maps",
+      "authors": [
+        "J. R. Gray"
+      ],
+      "container": "Journal of African History",
+      "volume": "6(3)",
+      "year": 1965,
+      "type": "journal-article",
+      "genre": "method",
+      "evidence_tier": "written-chronicle",
+      "language": "en",
+      "peoples": [],
+      "places": [
+        "Interlacustrine"
+      ],
+      "pillars": [
+        "06-governance"
+      ],
+      "access": "paywalled",
+      "rights": "in-copyright",
+      "status": "harvested",
+      "notes": "Method shelf: astronomical dating of events recorded in chronicles."
+    },
+    {
+      "id": "heusch-1966",
+      "title": "Le Rwanda et la civilisation interlacustre",
+      "authors": [
+        "Luc de Heusch"
+      ],
+      "container": "Brussels",
+      "year": 1966,
+      "type": "book",
+      "genre": "ethnography",
+      "evidence_tier": "secondary-synthesis",
+      "language": "fr",
+      "peoples": [],
+      "places": [
+        "Rwanda"
+      ],
+      "pillars": [
+        "05-tradition",
+        "06-governance"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested"
+    },
+    {
+      "id": "robinson-1966",
+      "title": "A Preliminary Report on the Recent Archaeology of Ngonde, Northern Malawi",
+      "authors": [
+        "K. R. Robinson"
+      ],
+      "container": "Journal of African History",
+      "volume": "7(2)",
+      "year": 1966,
+      "type": "journal-article",
+      "genre": "archaeology",
+      "evidence_tier": "archaeological",
+      "language": "en",
+      "peoples": [],
+      "places": [
+        "Ngonde",
+        "Malawi"
+      ],
+      "pillars": [
+        "03-technology",
+        "08-architecture"
+      ],
+      "access": "paywalled",
+      "rights": "in-copyright",
+      "status": "harvested"
+    },
+    {
+      "id": "beidelman-1967",
+      "title": "The Matrilineal Peoples of Eastern Tanzania",
+      "authors": [
+        "T. O. Beidelman"
+      ],
+      "container": "Ethnographic Survey of Africa, East Central Africa",
+      "year": 1967,
+      "type": "book",
+      "genre": "ethnography-survey",
+      "evidence_tier": "secondary-synthesis",
+      "language": "en",
+      "peoples": [
+        "zaramo",
+        "luguru",
+        "matumbi",
+        "makua"
+      ],
+      "places": [
+        "Eastern Tanzania"
+      ],
+      "pillars": [
+        "05-tradition",
+        "06-governance"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested"
+    },
+    {
+      "id": "ehret-1967",
+      "title": "Cattle-Keeping and Milking in Eastern and Southern African History: The Linguistic Evidence",
+      "authors": [
+        "Christopher Ehret"
+      ],
+      "container": "Journal of African History",
+      "volume": "8(1)",
+      "year": 1967,
+      "type": "journal-article",
+      "genre": "linguistics",
+      "evidence_tier": "linguistic",
+      "language": "en",
+      "peoples": [],
+      "places": [
+        "East Africa",
+        "Southern Africa"
+      ],
+      "pillars": [
+        "02-geography",
+        "03-technology",
+        "09-language-oral-archives"
+      ],
+      "access": "paywalled",
+      "rights": "in-copyright",
+      "status": "harvested",
+      "notes": "Method model: reconstructing subsistence vocabulary to date economic change."
+    },
+    {
+      "id": "ogot-1967",
+      "title": "History of the Southern Luo, Vol. 1: Migration and Settlement, 1500-1900",
+      "authors": [
+        "B. A. Ogot"
+      ],
+      "container": "Nairobi",
+      "year": 1967,
+      "type": "book",
+      "genre": "history",
+      "evidence_tier": "oral-tradition",
+      "language": "en",
+      "peoples": [],
+      "places": [
+        "Luo",
+        "Kenya",
+        "Tanzania"
+      ],
+      "pillars": [
+        "02-geography",
+        "06-governance"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested"
+    },
+    {
+      "id": "posnansky-1967",
+      "title": "The Iron Age in East Africa",
+      "authors": [
+        "Merrick Posnansky"
+      ],
+      "container": "Background to Evolution in Africa (eds. W. W. Bishop & J. D. Clark)",
+      "year": 1967,
+      "type": "book-chapter",
+      "genre": "archaeology",
+      "evidence_tier": "archaeological",
+      "language": "en",
+      "peoples": [],
+      "places": [
+        "East Africa"
+      ],
+      "pillars": [
+        "03-technology",
+        "08-architecture"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested"
+    },
+    {
+      "id": "sassoon-1967",
+      "title": "New Views on Engaruka, Northern Tanzania",
+      "authors": [
+        "H. Sassoon"
+      ],
+      "container": "Journal of African History",
+      "volume": "8(2)",
+      "year": 1967,
+      "type": "journal-article",
+      "genre": "archaeology",
+      "evidence_tier": "archaeological",
+      "language": "en",
+      "peoples": [],
+      "places": [
+        "Engaruka",
+        "Arusha"
+      ],
+      "pillars": [
+        "02-geography",
+        "08-architecture"
+      ],
+      "access": "paywalled",
+      "rights": "in-copyright",
+      "status": "harvested",
+      "notes": "Irrigation and dry-stone settlement; conventional dating later revised."
+    },
+    {
+      "id": "soper-1967-kwale",
+      "title": "Kwale: An Early Iron Age Site in South-Eastern Kenya",
+      "authors": [
+        "Robert C. Soper"
+      ],
+      "container": "Azania",
+      "volume": "2",
+      "year": 1967,
+      "type": "journal-article",
+      "genre": "archaeology",
+      "evidence_tier": "archaeological",
+      "language": "en",
+      "peoples": [],
+      "places": [
+        "Kwale",
+        "Kenya"
+      ],
+      "pillars": [
+        "03-technology"
+      ],
+      "access": "paywalled",
+      "rights": "in-copyright",
+      "status": "harvested"
+    },
+    {
+      "id": "soper-1967-ne",
+      "title": "Iron Age Sites in North-Eastern Tanzania",
+      "authors": [
+        "Robert C. Soper"
+      ],
+      "container": "Azania",
+      "volume": "2",
+      "year": 1967,
+      "type": "journal-article",
+      "genre": "archaeology",
+      "evidence_tier": "archaeological",
+      "language": "en",
+      "peoples": [],
+      "places": [
+        "Same",
+        "Kilimanjaro",
+        "Tanga"
+      ],
+      "pillars": [
+        "03-technology",
+        "08-architecture"
+      ],
+      "access": "paywalled",
+      "rights": "in-copyright",
+      "status": "harvested"
+    },
+    {
+      "id": "fagan-yellen-1968",
+      "title": "Ivuna: Ancient Salt-Working in Southern Tanzania",
+      "authors": [
+        "B. M. Fagan",
+        "J. E. Yellen"
+      ],
+      "container": "Azania",
+      "volume": "3",
+      "year": 1968,
+      "type": "journal-article",
+      "genre": "archaeology",
+      "evidence_tier": "archaeological",
+      "language": "en",
+      "peoples": [],
+      "places": [
+        "Ivuna",
+        "Rukwa"
+      ],
+      "pillars": [
+        "03-technology",
+        "07-trade-economy"
+      ],
+      "access": "paywalled",
+      "rights": "in-copyright",
+      "status": "harvested"
+    },
+    {
+      "id": "munro-1968",
+      "title": "Migrations of the Bantu-Speaking Peoples of the Eastern Kenya Highlands: A Reappraisal",
+      "authors": [
+        "J. F. Munro"
+      ],
+      "container": "Journal of African History",
+      "volume": "7(1)",
+      "year": 1968,
+      "type": "journal-article",
+      "genre": "linguistics",
+      "evidence_tier": "linguistic",
+      "language": "en",
+      "peoples": [],
+      "places": [
+        "Kenya highlands"
+      ],
+      "pillars": [
+        "02-geography",
+        "09-language-oral-archives"
+      ],
+      "access": "paywalled",
+      "rights": "in-copyright",
+      "status": "harvested",
+      "notes": "Volume/year combination in the source list is inconsistent; verify."
+    },
+    {
+      "id": "ogot-kieran-1968",
+      "title": "Zamani: A Survey of East African History",
+      "authors": [
+        "B. A. Ogot",
+        "J. A. Kieran (eds.)"
+      ],
+      "container": "Nairobi",
+      "year": 1968,
+      "type": "book",
+      "genre": "history",
+      "evidence_tier": "secondary-synthesis",
+      "language": "en",
+      "peoples": [],
+      "places": [
+        "East Africa"
+      ],
+      "pillars": [
+        "01-heroes",
+        "06-governance",
+        "07-trade-economy"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested"
+    },
+    {
+      "id": "roberts-1968",
+      "title": "Tanzania Before 1900: Seven Area Histories",
+      "authors": [
+        "Andrew D. Roberts (ed.)"
+      ],
+      "container": "Nairobi",
+      "year": 1968,
+      "type": "book",
+      "genre": "history",
+      "evidence_tier": "secondary-synthesis",
+      "language": "en",
+      "peoples": [
+        "haya",
+        "gogo",
+        "hehe",
+        "nyakyusa",
+        "sukuma",
+        "pare",
+        "chagga"
+      ],
+      "places": [
+        "Tanzania"
+      ],
+      "pillars": [
+        "01-heroes",
+        "05-tradition",
+        "06-governance",
+        "07-trade-economy"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested",
+      "notes": "Best single-volume Tanzania-specific starting point in this bibliography."
+    },
+    {
+      "id": "strandes-1968",
+      "title": "The Portuguese Period in East Africa",
+      "authors": [
+        "Justus Strandes",
+        "J. F. Wallwork (tr.)",
+        "J. S. Kirkman (ed.)"
+      ],
+      "container": "Nairobi",
+      "year": 1968,
+      "type": "book",
+      "genre": "documentary-synthesis",
+      "evidence_tier": "written-chronicle",
+      "language": "en",
+      "peoples": [],
+      "places": [
+        "Swahili coast",
+        "Tanzania",
+        "Kenya",
+        "Mozambique"
+      ],
+      "pillars": [
+        "06-governance",
+        "07-trade-economy"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested",
+      "notes": "English translation of Die Portugiesenzeit (1899); the 1968 edition is in copyright."
+    },
+    {
+      "id": "sutton-roberts-1968",
+      "title": "Uvinza and its Salt Industry",
+      "authors": [
+        "J. E. G. Sutton",
+        "A. D. Roberts"
+      ],
+      "container": "Azania",
+      "volume": "3",
+      "year": 1968,
+      "type": "journal-article",
+      "genre": "archaeology",
+      "evidence_tier": "archaeological",
+      "language": "en",
+      "peoples": [
+        "uvinza"
+      ],
+      "places": [
+        "Uvinza",
+        "Kigoma"
+      ],
+      "pillars": [
+        "03-technology",
+        "07-trade-economy"
+      ],
+      "access": "paywalled",
+      "rights": "in-copyright",
+      "status": "harvested",
+      "notes": "Primary source for the Uvinza entry; salt springs and regional trade."
+    },
+    {
+      "id": "kimambo-1969",
+      "title": "A Political History of Pare",
+      "authors": [
+        "Isaria N. Kimambo"
+      ],
+      "container": "Nairobi",
+      "year": 1969,
+      "type": "book",
+      "genre": "history",
+      "evidence_tier": "oral-tradition",
+      "language": "en",
+      "peoples": [
+        "pare"
+      ],
+      "places": [
+        "Pare",
+        "Kilimanjaro"
+      ],
+      "pillars": [
+        "01-heroes",
+        "06-governance"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested",
+      "notes": "Landmark oral-history reconstruction of North Pare chieftaincies; explicitly argues against diffusionist founder myths."
+    },
+    {
+      "id": "posnansky-1969",
+      "title": "Bigo bya Mugenyi",
+      "authors": [
+        "Merrick Posnansky"
+      ],
+      "container": "Uganda Journal",
+      "volume": "33(2)",
+      "year": 1969,
+      "type": "journal-article",
+      "genre": "archaeology",
+      "evidence_tier": "archaeological",
+      "language": "en",
+      "peoples": [],
+      "places": [
+        "Bigo",
+        "Uganda"
+      ],
+      "pillars": [
+        "08-architecture",
+        "06-governance"
+      ],
+      "access": "library-only",
+      "rights": "unknown",
+      "status": "harvested"
+    },
+    {
+      "id": "cohen-1970",
+      "title": "A Survey of Interlacustrine Chronology",
+      "authors": [
+        "David W. Cohen"
+      ],
+      "container": "Journal of African History",
+      "volume": "11(2)",
+      "year": 1970,
+      "type": "journal-article",
+      "genre": "historiography",
+      "evidence_tier": "secondary-synthesis",
+      "language": "en",
+      "peoples": [],
+      "places": [
+        "Interlacustrine"
+      ],
+      "pillars": [
+        "06-governance"
+      ],
+      "access": "paywalled",
+      "rights": "in-copyright",
+      "status": "harvested"
+    },
+    {
+      "id": "dhertefelt-1971",
+      "title": "Les clans du Rwanda ancien",
+      "authors": [
+        "M. d'Hertefelt"
+      ],
+      "container": "Brussels",
+      "year": 1971,
+      "type": "book",
+      "genre": "ethnography",
+      "evidence_tier": "secondary-synthesis",
+      "language": "fr",
+      "peoples": [],
+      "places": [
+        "Rwanda"
+      ],
+      "pillars": [
+        "05-tradition",
+        "06-governance"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested"
+    },
+    {
+      "id": "ehret-1971",
+      "title": "Southern Nilotic History: Linguistic Approaches to the Study of the Past",
+      "authors": [
+        "Christopher Ehret"
+      ],
+      "container": "Evanston",
+      "year": 1971,
+      "type": "book",
+      "genre": "linguistics",
+      "evidence_tier": "linguistic",
+      "language": "en",
+      "peoples": [
+        "tatoga",
+        "maasai"
+      ],
+      "places": [
+        "East Africa"
+      ],
+      "pillars": [
+        "02-geography",
+        "09-language-oral-archives"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested"
+    },
+    {
+      "id": "karugire-1971",
+      "title": "A History of the Kingdom of Nkore in Western Uganda to 1896",
+      "authors": [
+        "S. R. Karugire"
+      ],
+      "container": "Oxford",
+      "year": 1971,
+      "type": "book",
+      "genre": "history",
+      "evidence_tier": "oral-tradition",
+      "language": "en",
+      "peoples": [],
+      "places": [
+        "Nkore",
+        "Uganda"
+      ],
+      "pillars": [
+        "06-governance"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested"
+    },
+    {
+      "id": "siiriainen-1971",
+      "title": "The Iron Age Site at Gatung'ang'a, Central Kenya",
+      "authors": [
+        "A. Siiriainen"
+      ],
+      "container": "Azania",
+      "volume": "6",
+      "year": 1971,
+      "type": "journal-article",
+      "genre": "archaeology",
+      "evidence_tier": "archaeological",
+      "language": "en",
+      "peoples": [],
+      "places": [
+        "Gatung'ang'a",
+        "Kenya"
+      ],
+      "pillars": [
+        "03-technology"
+      ],
+      "access": "paywalled",
+      "rights": "in-copyright",
+      "status": "harvested"
+    },
+    {
+      "id": "soper-1971",
+      "title": "Early Iron Age Pottery Types from East Africa: Comparative Analysis",
+      "authors": [
+        "Robert C. Soper"
+      ],
+      "container": "Azania",
+      "volume": "6",
+      "year": 1971,
+      "type": "journal-article",
+      "genre": "archaeology",
+      "evidence_tier": "archaeological",
+      "language": "en",
+      "peoples": [],
+      "places": [
+        "East Africa"
+      ],
+      "pillars": [
+        "03-technology"
+      ],
+      "access": "paywalled",
+      "rights": "in-copyright",
+      "status": "harvested"
+    },
+    {
+      "id": "cohen-1972",
+      "title": "The Historical Tradition of Busoga: Mukama and Kintu",
+      "authors": [
+        "David W. Cohen"
+      ],
+      "container": "Oxford",
+      "year": 1972,
+      "type": "book",
+      "genre": "history",
+      "evidence_tier": "oral-tradition",
+      "language": "en",
+      "peoples": [],
+      "places": [
+        "Busoga",
+        "Uganda"
+      ],
+      "pillars": [
+        "06-governance"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested"
+    },
+    {
+      "id": "kiwanuka-1972",
+      "title": "A History of Buganda from the Foundation of the Kingdom to 1900",
+      "authors": [
+        "M. S. M. Kiwanuka"
+      ],
+      "container": "New York",
+      "year": 1972,
+      "type": "book",
+      "genre": "history",
+      "evidence_tier": "oral-tradition",
+      "language": "en",
+      "peoples": [],
+      "places": [
+        "Buganda",
+        "Uganda"
+      ],
+      "pillars": [
+        "06-governance"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested"
+    },
+    {
+      "id": "prins-1972",
+      "title": "The Shungwaya Problem",
+      "authors": [
+        "A. H. J. Prins"
+      ],
+      "container": "Anthropos",
+      "volume": "67",
+      "year": 1972,
+      "type": "journal-article",
+      "genre": "historiography",
+      "evidence_tier": "oral-tradition",
+      "language": "en",
+      "peoples": [
+        "matumbi",
+        "makua"
+      ],
+      "places": [
+        "Tanzania coast",
+        "Kenya coast"
+      ],
+      "pillars": [
+        "02-geography",
+        "09-language-oral-archives"
+      ],
+      "access": "paywalled",
+      "rights": "in-copyright",
+      "status": "harvested",
+      "notes": "Reviews the Shungwaya origin tradition and its misuse in coastal historiography."
+    },
+    {
+      "id": "shorter-1972",
+      "title": "Chiefship in Western Tanzania: A Political History of the Kimbu",
+      "authors": [
+        "Aylward Shorter"
+      ],
+      "container": "Oxford",
+      "year": 1972,
+      "type": "book",
+      "genre": "history",
+      "evidence_tier": "oral-tradition",
+      "language": "en",
+      "peoples": [
+        "kimbu"
+      ],
+      "places": [
+        "Chunya",
+        "Mbeya",
+        "Rukwa"
+      ],
+      "pillars": [
+        "06-governance",
+        "07-trade-economy"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested"
+    },
+    {
+      "id": "vansina-1972",
+      "title": "La legende du passe: traditions orales du Burundi",
+      "authors": [
+        "Jan Vansina"
+      ],
+      "container": "Tervuren",
+      "year": 1972,
+      "type": "book",
+      "genre": "method",
+      "evidence_tier": "oral-tradition",
+      "language": "fr",
+      "peoples": [],
+      "places": [
+        "Burundi"
+      ],
+      "pillars": [
+        "06-governance",
+        "09-language-oral-archives"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested",
+      "notes": "Method shelf: how to handle dynastic oral tradition."
+    },
+    {
+      "id": "fadiman-1973",
+      "title": "Early History of the Meru of Mt Kenya",
+      "authors": [
+        "Jeffrey A. Fadiman"
+      ],
+      "container": "Journal of African History",
+      "volume": "14(1)",
+      "year": 1973,
+      "type": "journal-article",
+      "genre": "history",
+      "evidence_tier": "oral-tradition",
+      "language": "en",
+      "peoples": [],
+      "places": [
+        "Meru",
+        "Kenya"
+      ],
+      "pillars": [
+        "06-governance"
+      ],
+      "access": "paywalled",
+      "rights": "in-copyright",
+      "status": "harvested"
+    },
+    {
+      "id": "sutton-1973",
+      "title": "The Archaeology of the Western Highlands of Kenya",
+      "authors": [
+        "J. E. G. Sutton"
+      ],
+      "container": "Nairobi",
+      "year": 1973,
+      "type": "book",
+      "genre": "archaeology",
+      "evidence_tier": "archaeological",
+      "language": "en",
+      "peoples": [],
+      "places": [
+        "Kenya highlands"
+      ],
+      "pillars": [
+        "03-technology",
+        "08-architecture"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested"
+    },
+    {
+      "id": "feierman-1974",
+      "title": "The Shambaa Kingdom: A History",
+      "authors": [
+        "Steven Feierman"
+      ],
+      "container": "Madison",
+      "year": 1974,
+      "type": "book",
+      "genre": "history",
+      "evidence_tier": "oral-tradition",
+      "language": "en",
+      "peoples": [
+        "shambaa",
+        "kilindi"
+      ],
+      "places": [
+        "Usambara"
+      ],
+      "pillars": [
+        "05-tradition",
+        "06-governance"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested",
+      "notes": "Critical reading of the Kilindi dynastic tradition; pairs with allen-1936."
+    },
+    {
+      "id": "henige-1974",
+      "title": "Reflections on Early Interlacustrine Chronology",
+      "authors": [
+        "David P. Henige"
+      ],
+      "container": "Journal of African History",
+      "volume": "15(1)",
+      "year": 1974,
+      "type": "journal-article",
+      "genre": "method",
+      "evidence_tier": "secondary-synthesis",
+      "language": "en",
+      "peoples": [],
+      "places": [
+        "Interlacustrine"
+      ],
+      "pillars": [
+        "06-governance"
+      ],
+      "access": "paywalled",
+      "rights": "in-copyright",
+      "status": "harvested",
+      "notes": "Method shelf: why literal king-list arithmetic fails."
+    },
+    {
+      "id": "muriuki-1974",
+      "title": "A History of the Kikuyu, 1500-1900",
+      "authors": [
+        "Godfrey Muriuki"
+      ],
+      "container": "Nairobi",
+      "year": 1974,
+      "type": "book",
+      "genre": "history",
+      "evidence_tier": "oral-tradition",
+      "language": "en",
+      "peoples": [],
+      "places": [
+        "Kikuyu",
+        "Kenya"
+      ],
+      "pillars": [
+        "06-governance"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested"
+    },
+    {
+      "id": "phillipson-1974",
+      "title": "Iron Age History and Archaeology in Zambia",
+      "authors": [
+        "David W. Phillipson"
+      ],
+      "container": "Journal of African History",
+      "volume": "15(1)",
+      "year": 1974,
+      "type": "journal-article",
+      "genre": "archaeology",
+      "evidence_tier": "archaeological",
+      "language": "en",
+      "peoples": [],
+      "places": [
+        "Zambia"
+      ],
+      "pillars": [
+        "03-technology"
+      ],
+      "access": "paywalled",
+      "rights": "in-copyright",
+      "status": "harvested"
+    },
+    {
+      "id": "oliver-1977-cha3-ch9",
+      "title": "The East African interior",
+      "authors": [
+        "Roland Oliver"
+      ],
+      "container": "The Cambridge History of Africa, Vol. 3 (c. 1050 - c. 1600)",
+      "pages": "621-669",
+      "year": 1977,
+      "type": "book-chapter",
+      "genre": "history",
+      "evidence_tier": "secondary-synthesis",
+      "language": "en",
+      "peoples": [
+        "haya",
+        "kimbu",
+        "fipa",
+        "gogo",
+        "sukuma",
+        "hehe",
+        "chagga",
+        "pare",
+        "shambaa",
+        "nyakyusa"
+      ],
+      "places": [
+        "Tanzania",
+        "Uganda",
+        "Rwanda",
+        "Burundi",
+        "Kenya"
+      ],
+      "pillars": [
+        "02-geography",
+        "03-technology",
+        "06-governance",
+        "07-trade-economy",
+        "08-architecture"
+      ],
+      "access": "paywalled",
+      "rights": "in-copyright",
+      "status": "harvested",
+      "notes": "Harvest point for this register. Free abstract + complete bibliography only; footnotes paywalled. DOI 10.1017/CHOL9780521209816.011"
+    },
+    {
+      "id": "nurse-spear-1985",
+      "title": "The Swahili: Reconstructing the History and Language of an African Society, AD 800-1500",
+      "year": 1985,
+      "type": "book",
+      "genre": "history",
+      "evidence_tier": "linguistic",
+      "language": "en",
+      "peoples": [],
+      "places": [
+        "Swahili coast",
+        "Tanzania",
+        "Kenya"
+      ],
+      "pillars": [
+        "06-governance",
+        "07-trade-economy",
+        "09-language-oral-archives"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested",
+      "editorial_addition": true,
+      "authors": [
+        "Derek Nurse",
+        "Thomas Spear"
+      ],
+      "container": "Philadelphia",
+      "notes": "Added outside the 1977 harvest as the standard correction to older coastal historiography."
+    },
+    {
+      "id": "schmidt-childs-1996",
+      "title": "The Bloom of the Haya: A History of Iron Technology in East Africa",
+      "year": 1996,
+      "type": "book",
+      "genre": "archaeology",
+      "evidence_tier": "archaeological",
+      "language": "en",
+      "peoples": [
+        "haya"
+      ],
+      "places": [
+        "Kemondo",
+        "Kagera"
+      ],
+      "pillars": [
+        "03-technology"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested",
+      "editorial_addition": true,
+      "authors": [
+        "Peter R. Schmidt",
+        "S. Terry Childs"
+      ],
+      "container": "Bloomington",
+      "notes": "Added outside the 1977 harvest; popular companion to schmidt-1997. Verify publication details before citation."
+    },
+    {
+      "id": "schmidt-1997",
+      "title": "Iron Technology in East Africa: Symbolism, Science and Archaeology",
+      "year": 1997,
+      "type": "book",
+      "genre": "archaeology",
+      "evidence_tier": "archaeological",
+      "language": "en",
+      "peoples": [
+        "haya"
+      ],
+      "places": [
+        "Kemondo",
+        "Kagera"
+      ],
+      "pillars": [
+        "03-technology"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested",
+      "editorial_addition": true,
+      "authors": [
+        "Peter R. Schmidt"
+      ],
+      "container": "Bloomington",
+      "notes": "Added outside the 1977 harvest as the corrective source for Haya iron smelting; supersedes the chapter's technological assumptions."
+    },
+    {
+      "id": "robertshaw-2004",
+      "title": "Engaruka: The Success and Abandonment of an Integrated Irrigation System",
+      "year": 2004,
+      "type": "book-chapter",
+      "genre": "archaeology",
+      "evidence_tier": "archaeological",
+      "language": "en",
+      "peoples": [],
+      "places": [
+        "Engaruka",
+        "Arusha"
+      ],
+      "pillars": [
+        "02-geography",
+        "08-architecture"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested",
+      "editorial_addition": true,
+      "authors": [
+        "Peter Robertshaw"
+      ],
+      "container": "Islands of Intensive Agriculture in Eastern Africa (eds. M. Widgren & J. E. G. Sutton)",
+      "notes": "Added outside the 1977 harvest; the current dating and abandonment discussion that supercedes sassoon-1967."
+    },
+    {
+      "id": "sutton-1970s-interior",
+      "title": "The Interior of East Africa",
+      "authors": [
+        "J. E. G. Sutton"
+      ],
+      "container": "The African Iron Age (ed. B. M. Fagin/Shinnie)",
+      "year": null,
+      "type": "book-chapter",
+      "genre": "archaeology",
+      "evidence_tier": "archaeological",
+      "language": "en",
+      "peoples": [],
+      "places": [
+        "East Africa"
+      ],
+      "pillars": [
+        "03-technology",
+        "06-governance"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested",
+      "notes": "Year not given in the source bibliography; verify before citation."
+    }
+  ],
+  "editorial_note": "Records marked editorial_addition are corrective sources added after the harvest, because the 1977 bibliography stops at 1974. Everything else was cited in Oliver 1977."
+}
