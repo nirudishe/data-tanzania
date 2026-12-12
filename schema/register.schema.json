@@ -1,0 +1,175 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/nirudishe/data-tanzania/schema/register.schema.json",
+  "title": "Nirudishe Source Register",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "generated",
+    "count",
+    "sources"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "generated": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/source"
+      }
+    }
+  },
+  "$defs": {
+    "source": {
+      "type": "object",
+      "required": [
+        "id",
+        "title",
+        "year",
+        "type",
+        "genre",
+        "evidence_tier",
+        "language",
+        "peoples",
+        "places",
+        "pillars",
+        "access",
+        "rights",
+        "status"
+      ],
+      "additionalProperties": true,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "authors": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "container": {
+          "type": "string"
+        },
+        "volume": {
+          "type": "string"
+        },
+        "pages": {
+          "type": "string"
+        },
+        "year": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "type": {
+          "enum": [
+            "book",
+            "book-chapter",
+            "journal-article",
+            "serial-article",
+            "reference-work"
+          ]
+        },
+        "genre": {
+          "enum": [
+            "chronicle",
+            "ethnography",
+            "ethnography-survey",
+            "archaeology",
+            "linguistics",
+            "history",
+            "historiography",
+            "method",
+            "chronology",
+            "law",
+            "documentary-synthesis",
+            "reference"
+          ]
+        },
+        "evidence_tier": {
+          "enum": [
+            "archaeological",
+            "written-chronicle",
+            "oral-tradition",
+            "linguistic",
+            "secondary-synthesis"
+          ]
+        },
+        "language": {
+          "type": "string"
+        },
+        "peoples": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "places": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "pillars": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "01-heroes",
+              "02-geography",
+              "03-technology",
+              "04-spirituality",
+              "05-tradition",
+              "06-governance",
+              "07-trade-economy",
+              "08-architecture",
+              "09-language-oral-archives"
+            ]
+          }
+        },
+        "access": {
+          "enum": [
+            "public-domain",
+            "open",
+            "paywalled",
+            "library-only",
+            "unknown"
+          ]
+        },
+        "rights": {
+          "enum": [
+            "public-domain",
+            "in-copyright",
+            "unknown"
+          ]
+        },
+        "status": {
+          "enum": [
+            "harvested",
+            "verified",
+            "excerpted",
+            "retired"
+          ]
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

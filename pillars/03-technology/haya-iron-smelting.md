@@ -6,7 +6,7 @@ pillar: 03-technology
 country: Tanzania
 region: "Kagera Region (Western Lake Victoria Basin)"
 societies:
-  - Haya
+  - haya
 era_label: "Pre-1880s (Early Iron Age through 19th Century)"
 year_start: null
 year_end: null
@@ -20,6 +20,10 @@ development_themes:
   - pre-industrial-engineering
   - trade-substitution
   - knowledge-continuity
+provenance: bibliographic+model-recall
+source_ids:
+  - schmidt-1997
+  - schmidt-childs-1996
 last_updated: "2026-12-12"
 ---
 
@@ -43,5 +47,7 @@ Iron production in the Kagera basin was not an isolated craft; it was an organiz
 - **Oral Guild Records**: Document remaining family-held terminology, furnace-building songs, and metallurgical vocabulary in Ruhaya before it is lost.
 
 ## Sources & Attribution
-- **[archaeological]** `[CITATION NEEDED — Add verified peer-reviewed excavations from Kagera / Kemondo Bay, e.g., Peter R. Schmidt & S. Terry Childs publications with full bibliographic details]`
+- **[archaeological]** `schmidt-1997` — Schmidt, P. R., *Iron Technology in East Africa: Symbolism, Science and Archaeology* (Bloomington, 1997). `[CITATION NEEDED — pages for the Kemondo Bay furnaces, preheated air and the steel claim]`
+- **[archaeological]** `schmidt-childs-1996` — Schmidt, P. R. & Childs, S. T., *The Bloom of the Haya* (Bloomington, 1996). `[CITATION NEEDED — verify imprint and pages]`
 - **[oral-tradition]** `[CITATION NEEDED — Add consented Ruhaya elder interviews documenting guild terminology]`
+- Provenance note: the technological description is bibliographic; the guild-discipline and trade-substitution framing is model recall and must be checked against Schmidt before this entry moves beyond `seed`.

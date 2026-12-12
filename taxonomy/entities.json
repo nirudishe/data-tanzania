@@ -1,0 +1,556 @@
+{
+  "schema_version": "0.1.0",
+  "generated": "2026-12-12",
+  "note": "Controlled vocabulary for societies[], polities, dynasties and sites. Sites deliberately carry region/district only, per the no-lootable-GPS rule. Canonical id = modern endonym where one exists; colonial and German spellings are aliases.",
+  "count": 28,
+  "entities": [
+    {
+      "id": "kilindi",
+      "kind": "dynasty",
+      "name_en": "Kilindi",
+      "name_sw": "Kilindi",
+      "endonym": "Kilindi",
+      "aliases": [
+        "Kilindi dynasty",
+        "Wakilindi"
+      ],
+      "region": [
+        "Usambara"
+      ],
+      "sources": [
+        "allen-1936",
+        "feierman-1974"
+      ],
+      "status": "registered",
+      "notes": "Ruling dynasty of the Usambara kingdom, traced to Mbegha."
+    },
+    {
+      "id": "chagga",
+      "kind": "people",
+      "name_en": "Chagga",
+      "name_sw": "Wachagga",
+      "endonym": "Wachagga",
+      "aliases": [
+        "Wachagga",
+        "Wa-Chagga"
+      ],
+      "region": [
+        "Kilimanjaro",
+        "Moshi",
+        "Rombo"
+      ],
+      "sources": [
+        "dundas-1924"
+      ],
+      "status": "registered",
+      "notes": "Many small chiefdoms on Kilimanjaro; irrigation-furrow agriculture."
+    },
+    {
+      "id": "fipa",
+      "kind": "people",
+      "name_en": "Fipa",
+      "name_sw": "Wafipa",
+      "endonym": "Wafipa",
+      "aliases": [
+        "Wafipa"
+      ],
+      "region": [
+        "Sumbawanga",
+        "Rukwa"
+      ],
+      "sources": [
+        "oliver-1977-cha3-ch9"
+      ],
+      "status": "registered"
+    },
+    {
+      "id": "gogo",
+      "kind": "people",
+      "name_en": "Gogo",
+      "name_sw": "Wagogo",
+      "endonym": "Wagogo",
+      "aliases": [
+        "Wagogo",
+        "Wagongo"
+      ],
+      "region": [
+        "Dodoma",
+        "Manyoni",
+        "Kongwa"
+      ],
+      "sources": [
+        "claus-1911",
+        "schaegelen-1938"
+      ],
+      "status": "registered"
+    },
+    {
+      "id": "haya",
+      "kind": "people",
+      "name_en": "Haya",
+      "name_sw": "Wahaya",
+      "endonym": "Abahaya",
+      "aliases": [
+        "Wahaya",
+        "Muhaya"
+      ],
+      "region": [
+        "Kagera",
+        "Bukoba"
+      ],
+      "sources": [
+        "rehse-1910",
+        "cory-1958",
+        "cory-hartnoll-1945",
+        "cezard-1937",
+        "dhertefelt-1962"
+      ],
+      "status": "registered",
+      "notes": "Umbrella for the Buhaya kingdoms of the Kagera corridor, including Kiziba and Karagwe."
+    },
+    {
+      "id": "hehe",
+      "kind": "people",
+      "name_en": "Hehe",
+      "name_sw": "Wahehe",
+      "endonym": "Wahehe",
+      "aliases": [
+        "Wahehe"
+      ],
+      "region": [
+        "Iringa"
+      ],
+      "sources": [
+        "nigmann-1908"
+      ],
+      "status": "registered",
+      "notes": "State consolidation under Munyigumba and Mkwawa, 1870s-1890s."
+    },
+    {
+      "id": "iraqw",
+      "kind": "people",
+      "name_en": "Iraqw",
+      "name_sw": "Wairaqw",
+      "endonym": "Iraqw",
+      "aliases": [
+        "Wairaqw",
+        "Mbulu"
+      ],
+      "region": [
+        "Mbulu",
+        "Manyara"
+      ],
+      "sources": [
+        "reche-1914"
+      ],
+      "status": "registered"
+    },
+    {
+      "id": "kimbu",
+      "kind": "people",
+      "name_en": "Kimbu",
+      "name_sw": "Wakimbu",
+      "endonym": "Wakimbu",
+      "aliases": [
+        "Wakimbu"
+      ],
+      "region": [
+        "Chunya",
+        "Mbeya",
+        "Rukwa"
+      ],
+      "sources": [
+        "shorter-1972"
+      ],
+      "status": "registered"
+    },
+    {
+      "id": "luguru",
+      "kind": "people",
+      "name_en": "Luguru",
+      "name_sw": "Waluguru",
+      "endonym": "Waluguru",
+      "aliases": [
+        "Waluguru"
+      ],
+      "region": [
+        "Morogoro"
+      ],
+      "sources": [
+        "beidelman-1967"
+      ],
+      "status": "registered"
+    },
+    {
+      "id": "maasai",
+      "kind": "people",
+      "name_en": "Maasai",
+      "name_sw": "Wamaasai",
+      "endonym": "Maasai",
+      "aliases": [
+        "Wamaasai",
+        "Masai",
+        "Wa-Maasai"
+      ],
+      "region": [
+        "Arusha",
+        "Manyara",
+        "Kiteto"
+      ],
+      "sources": [
+        "reche-1914",
+        "huntingford-1953-south",
+        "ehret-1971"
+      ],
+      "status": "registered"
+    },
+    {
+      "id": "makua",
+      "kind": "people",
+      "name_en": "Makua",
+      "name_sw": "Wamakua",
+      "endonym": "Wamakua",
+      "aliases": [
+        "Wamakua",
+        "Makua"
+      ],
+      "region": [
+        "Mtwara",
+        "Mozambique"
+      ],
+      "sources": [
+        "beidelman-1967",
+        "prins-1952"
+      ],
+      "status": "registered"
+    },
+    {
+      "id": "matumbi",
+      "kind": "people",
+      "name_en": "Matumbi",
+      "name_sw": "Wamatumbi",
+      "endonym": "Wamatumbi",
+      "aliases": [
+        "Wamatumbi"
+      ],
+      "region": [
+        "Kilwa",
+        "Rufiji"
+      ],
+      "sources": [
+        "beidelman-1967",
+        "prins-1952"
+      ],
+      "status": "registered"
+    },
+    {
+      "id": "nyakyusa",
+      "kind": "people",
+      "name_en": "Nyakyusa",
+      "name_sw": "Wanyakyusa",
+      "endonym": "Wanyakyusa",
+      "aliases": [
+        "Wanyakyusa",
+        "Wanyakyusa-Ngonde",
+        "Sokile"
+      ],
+      "region": [
+        "Rungwe",
+        "Kyela"
+      ],
+      "sources": [
+        "wilson-m-1958",
+        "wilson-m-1959",
+        "fulleborn-1906"
+      ],
+      "status": "registered",
+      "notes": "Age-village organisation; not to be merged with Ngonde of Malawi."
+    },
+    {
+      "id": "nyamwezi",
+      "kind": "people",
+      "name_en": "Nyamwezi",
+      "name_sw": "Wanyamwezi",
+      "endonym": "Wanyamwezi",
+      "aliases": [
+        "Wanyamwezi",
+        "Unanyamwezi"
+      ],
+      "region": [
+        "Tabora",
+        "Urambo"
+      ],
+      "sources": [
+        "roberts-1968",
+        "oliver-1977-cha3-ch9"
+      ],
+      "status": "registered",
+      "notes": "Caravan trade intermediaries in the 19th century."
+    },
+    {
+      "id": "nyaturu",
+      "kind": "people",
+      "name_en": "Nyaturu",
+      "name_sw": "Wanyaturu",
+      "endonym": "Wanyaturu",
+      "aliases": [
+        "Wanyaturu",
+        "Turumbeta"
+      ],
+      "region": [
+        "Singida"
+      ],
+      "sources": [],
+      "status": "registered"
+    },
+    {
+      "id": "pare",
+      "kind": "people",
+      "name_en": "Pare",
+      "name_sw": "Wapare",
+      "endonym": "Wapare",
+      "aliases": [
+        "Wapare",
+        "VaPare"
+      ],
+      "region": [
+        "Pare",
+        "Kilimanjaro"
+      ],
+      "sources": [
+        "kimambo-1969"
+      ],
+      "status": "registered",
+      "notes": "North Pare chieftaincies: Ugweno, Usangi, Suji."
+    },
+    {
+      "id": "sandawe",
+      "kind": "people",
+      "name_en": "Sandawe",
+      "name_sw": "Wasandawe",
+      "endonym": "Sandawe",
+      "aliases": [
+        "Wasandawe"
+      ],
+      "region": [
+        "Kondoa",
+        "Chemba"
+      ],
+      "sources": [],
+      "status": "registered",
+      "notes": "Click-language community; no source in the current register."
+    },
+    {
+      "id": "shambaa",
+      "kind": "people",
+      "name_en": "Shambaa",
+      "name_sw": "Washambaa",
+      "endonym": "Washambaa",
+      "aliases": [
+        "Washambaa",
+        "Wasambaa",
+        "Sambaa"
+      ],
+      "region": [
+        "Usambara",
+        "Tanga"
+      ],
+      "sources": [
+        "allen-1936",
+        "feierman-1974"
+      ],
+      "status": "registered",
+      "notes": "Usambara kingdom ruled by the Kilindi dynasty."
+    },
+    {
+      "id": "sukuma",
+      "kind": "people",
+      "name_en": "Sukuma",
+      "name_sw": "Wasukuma",
+      "endonym": "Basukuma",
+      "aliases": [
+        "Wasukuma"
+      ],
+      "region": [
+        "Mwanza",
+        "Shinyanga",
+        "Geita"
+      ],
+      "sources": [
+        "cory-1951"
+      ],
+      "status": "registered",
+      "notes": "Ntemi chiefship and ritual office."
+    },
+    {
+      "id": "tatoga",
+      "kind": "people",
+      "name_en": "Tatoga (Datooga)",
+      "name_sw": "Watatoga",
+      "endonym": "Tatoga",
+      "aliases": [
+        "Watatoga",
+        "Barabaig",
+        "Taturu",
+        "Datooga"
+      ],
+      "region": [
+        "Hanang",
+        "Singida"
+      ],
+      "sources": [
+        "wilson-g-1952",
+        "ehret-1971",
+        "crazzolara-1950"
+      ],
+      "status": "registered",
+      "notes": "Southern Nilotic; alias set varies by district and by colonial source."
+    },
+    {
+      "id": "zaramo",
+      "kind": "people",
+      "name_en": "Zaramo",
+      "name_sw": "Wazaramo",
+      "endonym": "Wazaramo",
+      "aliases": [
+        "Wazaramo"
+      ],
+      "region": [
+        "Dar es Salaam",
+        "Pwani"
+      ],
+      "sources": [
+        "beidelman-1967"
+      ],
+      "status": "registered"
+    },
+    {
+      "id": "buha",
+      "kind": "polity",
+      "name_en": "Buha",
+      "name_sw": "Buha",
+      "endonym": "Buha",
+      "aliases": [
+        "Ubuha"
+      ],
+      "region": [
+        "Kigoma"
+      ],
+      "sources": [
+        "dhertefelt-1962"
+      ],
+      "status": "registered"
+    },
+    {
+      "id": "karagwe",
+      "kind": "polity",
+      "name_en": "Karagwe",
+      "name_sw": "Ukaragwe",
+      "endonym": "Karagwe",
+      "aliases": [
+        "Ukaragwe",
+        "Karagwe kingdom"
+      ],
+      "region": [
+        "Karagwe"
+      ],
+      "sources": [
+        "ford-hall-1947"
+      ],
+      "status": "registered",
+      "notes": "Haya kingdom west of Lake Victoria; iron and salt trade northwards."
+    },
+    {
+      "id": "kiziba",
+      "kind": "polity",
+      "name_en": "Kiziba",
+      "name_sw": "Kiziba",
+      "endonym": "Kiziba",
+      "aliases": [
+        "Kiziba kingdom"
+      ],
+      "region": [
+        "Kagera"
+      ],
+      "sources": [
+        "rehse-1910"
+      ],
+      "status": "registered"
+    },
+    {
+      "id": "unyanyembe",
+      "kind": "polity",
+      "name_en": "Unyanyembe",
+      "name_sw": "Unyanyembe",
+      "endonym": "Unyanyembe",
+      "aliases": [
+        "Unyanyembe",
+        "Nyamwezi confederacy"
+      ],
+      "region": [
+        "Tabora"
+      ],
+      "sources": [
+        "roberts-1968"
+      ],
+      "status": "registered",
+      "notes": "19th-century Nyamwezi polity centred on Tabora."
+    },
+    {
+      "id": "engaruka",
+      "kind": "site",
+      "name_en": "Engaruka",
+      "name_sw": "Engaruka",
+      "endonym": "Engaruka",
+      "aliases": [
+        "Engaruka ruins"
+      ],
+      "region": [
+        "Monduli",
+        "Arusha"
+      ],
+      "sources": [
+        "sassoon-1967"
+      ],
+      "status": "registered",
+      "notes": "Dry-stone terraced settlement with irrigation furrows. Region only: no coordinates."
+    },
+    {
+      "id": "ivuna",
+      "kind": "site",
+      "name_en": "Ivuna",
+      "name_sw": "Ivuna",
+      "endonym": "Ivuna",
+      "aliases": [
+        "Ivuna salt-working"
+      ],
+      "region": [
+        "Rukwa"
+      ],
+      "sources": [
+        "fagan-yellen-1968"
+      ],
+      "status": "registered",
+      "notes": "Salt-working site. Region only: no coordinates."
+    },
+    {
+      "id": "uvinza",
+      "kind": "site",
+      "name_en": "Uvinza",
+      "name_sw": "Uvinza",
+      "endonym": "Uvinza",
+      "aliases": [
+        "Uvinza salt springs",
+        "Nyanza"
+      ],
+      "region": [
+        "Kigoma"
+      ],
+      "sources": [
+        "sutton-roberts-1968"
+      ],
+      "status": "registered",
+      "notes": "Salt springs and settlement complex. Region only: no coordinates."
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/nirudishe/data-tanzania/schema/entities.schema.json",
+  "title": "Nirudishe Entity Registry",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "generated",
+    "count",
+    "entities"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "generated": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "entities": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/entity"
+      }
+    }
+  },
+  "$defs": {
+    "entity": {
+      "type": "object",
+      "required": [
+        "id",
+        "kind",
+        "name_en",
+        "name_sw",
+        "aliases",
+        "region",
+        "sources",
+        "status"
+      ],
+      "additionalProperties": true,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$"
+        },
+        "kind": {
+          "enum": [
+            "people",
+            "polity",
+            "dynasty",
+            "site",
+            "region"
+          ]
+        },
+        "name_en": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name_sw": {
+          "type": "string",
+          "minLength": 1
+        },
+        "endonym": {
+          "type": "string"
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "region": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "status": {
+          "enum": [
+            "registered",
+            "verified",
+            "retired"
+          ]
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

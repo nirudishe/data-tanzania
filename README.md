@@ -4,9 +4,25 @@ Flagship living historical knowledge base for **Tanzania** under [`@nirudishe`](
 
 ## Directory Structure
 - `pillars/` — Historical entries organized across the 9 Nirudishe pillars.
-- `schema/entry.schema.json` — Strict metadata schema shared across all products (Web, Mobile, Desktop, API).
+- `sources/register.json` — Machine-readable source register: one record per work, with pillar, evidence tier, access status and rights.
+- `taxonomy/entities.json` — Controlled vocabulary for peoples, polities, dynasties and sites, with aliases for colonial and German spellings. Sites carry region only, never coordinates.
+- `schema/` — Strict metadata schemas for entries, the source register and the entity registry.
 - `templates/ENTRY_TEMPLATE.md` — Copy-paste starter template for new entries.
 - `scripts/validate_entries.py` — Automated validator run locally and via GitHub Actions on every Pull Request.
+- `docs/source-audits/` — Audits of particular source corpora and what they can and cannot support.
+
+## Provenance and source discipline
+Every entry declares how its content was produced:
+
+```yaml
+provenance: bibliographic+model-recall   # never "fetched" for paywalled material
+source_ids:
+  - sutton-roberts-1968
+```
+
+- `source_ids` must exist in `sources/register.json`.
+- `societies` must use ids from `taxonomy/entities.json`.
+- An entry whose provenance includes `model-recall` may never be promoted to `peer-reviewed` or `living`; the validator rejects it.
 
 ## Continuous Development Lifecycle
 Every entry carries a `status` field so readers and researchers always know how mature a record is:
