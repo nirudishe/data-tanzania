@@ -27,7 +27,7 @@ The two open papers are enough to establish the networks and the obligations, an
 
 ## The pair record
 
-Twenty-one pairs are recorded in `taxonomy/entities.json` under the `utani` entity. They come from three sources and are not of equal weight:
+Twenty pairs are recorded in `taxonomy/entities.json` under the `utani` entity. They come from three sources and are not of equal weight:
 
 - **Ndagala 2016** — the Ngoni network (14 partners) and the Nyamwezi network (19 partners), plus the Chagga–Pare, Bondei–Nyamwezi, Ha–Makonde and Luo–Haya cases, each with the mechanism (war, trade, labour migration).
 - **Rigby 1968** — the Gogo list (7 partners).
