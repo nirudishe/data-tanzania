@@ -7,7 +7,7 @@
     "doi": "10.1017/CHOL9780521209816.011",
     "note": "Free abstract and complete bibliography were readable; chapter footnotes (the archival references) are paywalled."
   },
-  "count": 86,
+  "count": 107,
   "sources": [
     {
       "id": "fulleborn-1906",
@@ -409,6 +409,75 @@
       "access": "library-only",
       "rights": "in-copyright",
       "status": "harvested"
+    },
+    {
+      "id": "moreau-1941",
+      "title": "The Joking Relationship",
+      "year": 1941,
+      "type": "journal-article",
+      "genre": "ethnography",
+      "evidence_tier": "secondary-synthesis",
+      "language": "en",
+      "peoples": [
+        "ngoni",
+        "hehe",
+        "nyamwezi",
+        "gogo"
+      ],
+      "places": [
+        "Tanzania"
+      ],
+      "pillars": [
+        "05-tradition"
+      ],
+      "access": "library-only",
+      "rights": "unknown",
+      "status": "harvested",
+      "authors": [
+        "R. E. Moreau"
+      ],
+      "container": "Tanganyika Notes and Records",
+      "volume": "22",
+      "pages": "1-7",
+      "notes": "First publication of the Tanganyika material; TNR has no consolidated open archive."
+    },
+    {
+      "id": "moreau-1944",
+      "title": "Joking Relationships in Tanganyika",
+      "year": 1944,
+      "type": "journal-article",
+      "genre": "ethnography",
+      "evidence_tier": "secondary-synthesis",
+      "language": "en",
+      "peoples": [
+        "ngoni",
+        "hehe",
+        "nyamwezi",
+        "gogo",
+        "luguru",
+        "haya",
+        "sukuma",
+        "chagga",
+        "pare",
+        "fipa"
+      ],
+      "places": [
+        "Tanzania"
+      ],
+      "pillars": [
+        "05-tradition",
+        "06-governance"
+      ],
+      "access": "paywalled",
+      "rights": "in-copyright",
+      "status": "harvested",
+      "authors": [
+        "R. E. Moreau"
+      ],
+      "container": "Africa",
+      "volume": "14(7)",
+      "pages": "386-400",
+      "notes": "The fullest early account of utani, based on interviews with men from seventeen tribes. Read via Ndagala's and Tsuruta's summaries only."
     },
     {
       "id": "cory-hartnoll-1945",
@@ -907,6 +976,38 @@
       "status": "harvested"
     },
     {
+      "id": "tucker-bryan-1956",
+      "title": "The Non-Bantu Languages of North-Eastern Africa",
+      "year": 1956,
+      "type": "book",
+      "genre": "linguistics",
+      "evidence_tier": "linguistic",
+      "language": "en",
+      "peoples": [
+        "sandawe",
+        "hadza",
+        "iraqw",
+        "maasai",
+        "tatoga"
+      ],
+      "places": [
+        "Tanzania",
+        "Kenya"
+      ],
+      "pillars": [
+        "09-language-oral-archives"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested",
+      "authors": [
+        "A. N. Tucker",
+        "M. A. Bryan"
+      ],
+      "container": "Handbook of African Languages, Part III",
+      "notes": "Classic classification placing Hadza as an isolate and Sandawe with the Khoisan languages."
+    },
+    {
       "id": "hiernaux-maquet-1957",
       "title": "Cultures prehistoriques de l'age des metaux au Ruanda-Urundi et au Kivu",
       "authors": [
@@ -1161,6 +1262,62 @@
       "status": "harvested"
     },
     {
+      "id": "beidelman-1963",
+      "title": "Witchcraft in Ukaguru",
+      "year": 1963,
+      "type": "book-chapter",
+      "genre": "ethnography",
+      "evidence_tier": "secondary-synthesis",
+      "language": "en",
+      "peoples": [
+        "kaguru"
+      ],
+      "places": [
+        "Morogoro",
+        "Ukaguru"
+      ],
+      "pillars": [
+        "04-spirituality",
+        "05-tradition"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested",
+      "authors": [
+        "T. O. Beidelman"
+      ],
+      "container": "Witchcraft and Sorcery in East Africa (eds. J. Middleton & H. E. Winter)",
+      "pages": "57-98",
+      "notes": "Source of the observation that Kaguru clan watani greet each other as 'witch' to disarm harm."
+    },
+    {
+      "id": "christensen-1963",
+      "title": "Utani Joking: Sexual License and Social Obligations among the Luguru",
+      "year": 1963,
+      "type": "journal-article",
+      "genre": "ethnography",
+      "evidence_tier": "secondary-synthesis",
+      "language": "en",
+      "peoples": [
+        "luguru"
+      ],
+      "places": [
+        "Morogoro"
+      ],
+      "pillars": [
+        "05-tradition"
+      ],
+      "access": "paywalled",
+      "rights": "in-copyright",
+      "status": "harvested",
+      "authors": [
+        "J. B. Christensen"
+      ],
+      "container": "American Anthropologist",
+      "volume": "65(6)",
+      "pages": "1314-1327"
+    },
+    {
       "id": "cole-1964",
       "title": "The Prehistory of East Africa",
       "authors": [
@@ -1259,6 +1416,95 @@
       "access": "paywalled",
       "rights": "in-copyright",
       "status": "harvested"
+    },
+    {
+      "id": "willis-1966",
+      "title": "The Fipa and Related Peoples of South-West Tanzania and North-East Zambia",
+      "year": 1966,
+      "type": "book",
+      "genre": "ethnography-survey",
+      "evidence_tier": "secondary-synthesis",
+      "language": "en",
+      "peoples": [
+        "fipa"
+      ],
+      "places": [
+        "Sumbawanga",
+        "Ufipa",
+        "Rukwa"
+      ],
+      "pillars": [
+        "03-technology",
+        "05-tradition",
+        "06-governance"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested",
+      "authors": [
+        "Roy G. Willis"
+      ],
+      "container": "Ethnographic Survey of Africa, East Central Africa XV",
+      "notes": "Standard survey of the Fipa; covers the iron industry and the chiefly system."
+    },
+    {
+      "id": "abrahams-1967",
+      "title": "The Political Organization of Unyamwezi",
+      "year": 1967,
+      "type": "book",
+      "genre": "ethnography",
+      "evidence_tier": "secondary-synthesis",
+      "language": "en",
+      "peoples": [
+        "nyamwezi",
+        "unyanyembe"
+      ],
+      "places": [
+        "Tabora",
+        "Unyamwezi"
+      ],
+      "pillars": [
+        "06-governance",
+        "07-trade-economy"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested",
+      "authors": [
+        "R. G. Abrahams"
+      ],
+      "container": "Cambridge Studies in Social Anthropology 1",
+      "notes": "Fieldwork-based study of Nyamwezi chiefdoms and villages."
+    },
+    {
+      "id": "abrahams-1967-peoples",
+      "title": "The Peoples of Greater Unyamwezi, Tanzania",
+      "year": 1967,
+      "type": "book",
+      "genre": "ethnography-survey",
+      "evidence_tier": "secondary-synthesis",
+      "language": "en",
+      "peoples": [
+        "nyamwezi",
+        "sukuma",
+        "sumbwa",
+        "kimbu"
+      ],
+      "places": [
+        "Tabora",
+        "Shinyanga"
+      ],
+      "pillars": [
+        "05-tradition",
+        "06-governance"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested",
+      "authors": [
+        "R. G. Abrahams"
+      ],
+      "container": "Ethnographic Survey of Africa, East Central Africa XVII"
     },
     {
       "id": "beidelman-1967",
@@ -1526,6 +1772,40 @@
       "status": "harvested"
     },
     {
+      "id": "rigby-1968",
+      "title": "Joking Relationships, Kin Categories and Clanship among the Gogo",
+      "year": 1968,
+      "type": "journal-article",
+      "genre": "ethnography",
+      "evidence_tier": "secondary-synthesis",
+      "language": "en",
+      "peoples": [
+        "gogo",
+        "ngoni",
+        "nyakyusa",
+        "mbunga",
+        "sumbwa",
+        "nyamwezi",
+        "zigua",
+        "nyiramba"
+      ],
+      "places": [
+        "Dodoma"
+      ],
+      "pillars": [
+        "05-tradition"
+      ],
+      "access": "paywalled",
+      "rights": "in-copyright",
+      "status": "harvested",
+      "authors": [
+        "Peter Rigby"
+      ],
+      "container": "Africa",
+      "volume": "38(2)",
+      "notes": "Names the Gogo watani: Ngoni, Nyakyusa, Mbunga, Sumbwa, Nyamwezi, Zigua, Nyiramba."
+    },
+    {
       "id": "roberts-1968",
       "title": "Tanzania Before 1900: Seven Area Histories",
       "authors": [
@@ -1621,6 +1901,34 @@
       "notes": "Primary source for the Uvinza entry; salt springs and regional trade."
     },
     {
+      "id": "woodburn-1968",
+      "title": "An Introduction to Hadza Ecology",
+      "year": 1968,
+      "type": "book-chapter",
+      "genre": "ethnography",
+      "evidence_tier": "secondary-synthesis",
+      "language": "en",
+      "peoples": [
+        "hadza"
+      ],
+      "places": [
+        "Lake Eyasi",
+        "Karatu"
+      ],
+      "pillars": [
+        "02-geography",
+        "07-trade-economy"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested",
+      "authors": [
+        "James Woodburn"
+      ],
+      "container": "Man the Hunter (eds. R. B. Lee & I. DeVore)",
+      "pages": "49-55"
+    },
+    {
       "id": "kimambo-1969",
       "title": "A Political History of Pare",
       "authors": [
@@ -1697,6 +2005,33 @@
       "access": "paywalled",
       "rights": "in-copyright",
       "status": "harvested"
+    },
+    {
+      "id": "swantz-1970",
+      "title": "Ritual and Symbol in Transitional Zaramo Society, with Special Reference to Women",
+      "year": 1970,
+      "type": "book",
+      "genre": "ethnography",
+      "evidence_tier": "secondary-synthesis",
+      "language": "en",
+      "peoples": [
+        "zaramo"
+      ],
+      "places": [
+        "Dar es Salaam",
+        "Pwani"
+      ],
+      "pillars": [
+        "04-spirituality",
+        "05-tradition"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested",
+      "authors": [
+        "Marja-Liisa Swantz"
+      ],
+      "container": "Lund"
     },
     {
       "id": "dhertefelt-1971",
@@ -2003,6 +2338,60 @@
       "status": "harvested"
     },
     {
+      "id": "chalamila-1974",
+      "title": "Utani Relationships: The Hehe",
+      "year": 1974,
+      "type": "book-chapter",
+      "genre": "ethnography",
+      "evidence_tier": "oral-tradition",
+      "language": "en",
+      "peoples": [
+        "hehe"
+      ],
+      "places": [
+        "Iringa"
+      ],
+      "pillars": [
+        "05-tradition",
+        "06-governance"
+      ],
+      "access": "library-only",
+      "rights": "unknown",
+      "status": "harvested",
+      "authors": [
+        "N. S. Chalamila"
+      ],
+      "container": "Utani Relationships in Tanzania, Vol. 1 (ed. S. Lucas)",
+      "pages": "234-261"
+    },
+    {
+      "id": "doriye-1974",
+      "title": "Utani Relationship: The Iraqw",
+      "year": 1974,
+      "type": "book-chapter",
+      "genre": "ethnography",
+      "evidence_tier": "oral-tradition",
+      "language": "en",
+      "peoples": [
+        "iraqw"
+      ],
+      "places": [
+        "Mbulu"
+      ],
+      "pillars": [
+        "05-tradition"
+      ],
+      "access": "library-only",
+      "rights": "unknown",
+      "status": "harvested",
+      "authors": [
+        "J. Doriye"
+      ],
+      "container": "Utani Relationships in Tanzania, Vol. 1 (ed. S. Lucas)",
+      "pages": "262-274",
+      "notes": "Argues the Iraqw have no inter-ethnic utani because they were never matched in strength with neighbours."
+    },
+    {
       "id": "feierman-1974",
       "title": "The Shambaa Kingdom: A History",
       "authors": [
@@ -2054,6 +2443,41 @@
       "rights": "in-copyright",
       "status": "harvested",
       "notes": "Method shelf: why literal king-list arithmetic fails."
+    },
+    {
+      "id": "lucas-1974-utani",
+      "title": "Utani Relationships in Tanzania, Vols 1-4",
+      "year": 1974,
+      "type": "book",
+      "genre": "ethnography-survey",
+      "evidence_tier": "oral-tradition",
+      "language": "en,sw",
+      "peoples": [
+        "hehe",
+        "iraqw",
+        "haya",
+        "bena",
+        "pare",
+        "nyambo",
+        "nyamwezi",
+        "ngoni"
+      ],
+      "places": [
+        "Tanzania"
+      ],
+      "pillars": [
+        "05-tradition",
+        "06-governance",
+        "09-language-oral-archives"
+      ],
+      "access": "library-only",
+      "rights": "unknown",
+      "status": "harvested",
+      "authors": [
+        "Stephen Lucas (ed.)"
+      ],
+      "container": "Dar es Salaam",
+      "notes": "Four volumes of per-ethnic-group studies produced at the University of Dar es Salaam, 1974-75. The single richest Tanzanian corpus on utani and largely uncited outside it."
     },
     {
       "id": "muriuki-1974",
@@ -2148,6 +2572,88 @@
       "notes": "Harvest point for this register. Free abstract + complete bibliography only; footnotes paywalled. DOI 10.1017/CHOL9780521209816.011"
     },
     {
+      "id": "brain-1978",
+      "title": "Symbolic Rebirth: The Mwali Rite among the Luguru of Eastern Tanzania",
+      "year": 1978,
+      "type": "journal-article",
+      "genre": "ethnography",
+      "evidence_tier": "secondary-synthesis",
+      "language": "en",
+      "peoples": [
+        "luguru"
+      ],
+      "places": [
+        "Morogoro",
+        "Uluguru"
+      ],
+      "pillars": [
+        "04-spirituality",
+        "05-tradition"
+      ],
+      "access": "paywalled",
+      "rights": "in-copyright",
+      "status": "harvested",
+      "authors": [
+        "J. L. Brain"
+      ],
+      "container": "Africa",
+      "volume": "48(2)"
+    },
+    {
+      "id": "woodburn-1979",
+      "title": "Minimal Politics: The Political Organization of the Hadza of North Tanzania",
+      "year": 1979,
+      "type": "book-chapter",
+      "genre": "ethnography",
+      "evidence_tier": "secondary-synthesis",
+      "language": "en",
+      "peoples": [
+        "hadza"
+      ],
+      "places": [
+        "Lake Eyasi"
+      ],
+      "pillars": [
+        "05-tradition",
+        "06-governance"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested",
+      "authors": [
+        "James Woodburn"
+      ],
+      "container": "Politics in Leadership (eds. W. A. Shack & P. S. Cohen)"
+    },
+    {
+      "id": "willis-1981",
+      "title": "A State in the Making: Myth, History and Social Transformation in Precolonial Ufipa",
+      "year": 1981,
+      "type": "book",
+      "genre": "history",
+      "evidence_tier": "oral-tradition",
+      "language": "en",
+      "peoples": [
+        "fipa"
+      ],
+      "places": [
+        "Sumbawanga",
+        "Ufipa"
+      ],
+      "pillars": [
+        "06-governance",
+        "07-trade-economy"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested",
+      "authors": [
+        "Roy G. Willis"
+      ],
+      "container": "Bloomington",
+      "notes": "The corrective reading of Fipa dynastic tradition; replaces the older diffusionist account."
+    },
+    {
       "id": "nurse-spear-1985",
       "title": "The Swahili: Reconstructing the History and Language of an African Society, AD 800-1500",
       "year": 1985,
@@ -2176,6 +2682,34 @@
       ],
       "container": "Philadelphia",
       "notes": "Added outside the 1977 harvest as the standard correction to older coastal historiography."
+    },
+    {
+      "id": "spencer-1988",
+      "title": "The Maasai of Matapato: A Study of Rituals of Rebellion",
+      "year": 1988,
+      "type": "book",
+      "genre": "ethnography",
+      "evidence_tier": "secondary-synthesis",
+      "language": "en",
+      "peoples": [
+        "maasai"
+      ],
+      "places": [
+        "Kajiado",
+        "Maasai steppe"
+      ],
+      "pillars": [
+        "05-tradition",
+        "06-governance"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested",
+      "authors": [
+        "Paul Spencer"
+      ],
+      "container": "Manchester University Press for the International African Institute",
+      "notes": "Age-set dynamics studied in Kenya; the institution is shared across the Maasai sections on both sides of the border."
     },
     {
       "id": "schmidt-childs-1996",
@@ -2260,6 +2794,116 @@
       ],
       "container": "Islands of Intensive Agriculture in Eastern Africa (eds. M. Widgren & J. E. G. Sutton)",
       "notes": "Added outside the 1977 harvest; the current dating and abandonment discussion that supercedes sassoon-1967."
+    },
+    {
+      "id": "snyder-2005",
+      "title": "The Iraqw of Tanzania: Negotiating Rural Development",
+      "year": 2005,
+      "type": "book",
+      "genre": "ethnography",
+      "evidence_tier": "secondary-synthesis",
+      "language": "en",
+      "peoples": [
+        "iraqw"
+      ],
+      "places": [
+        "Mbulu",
+        "Karatu"
+      ],
+      "pillars": [
+        "02-geography",
+        "08-architecture"
+      ],
+      "access": "library-only",
+      "rights": "in-copyright",
+      "status": "harvested",
+      "authors": [
+        "Katherine A. Snyder"
+      ],
+      "container": "Cambridge, MA"
+    },
+    {
+      "id": "tsuruta-2006",
+      "title": "African Imaginations of Moral Economy: Notes on Indigenous Economic Concepts and Practices in Tanzania",
+      "year": 2006,
+      "type": "journal-article",
+      "genre": "history",
+      "evidence_tier": "secondary-synthesis",
+      "language": "en",
+      "peoples": [
+        "ngoni",
+        "nyamwezi",
+        "gogo"
+      ],
+      "places": [
+        "Tanzania"
+      ],
+      "pillars": [
+        "05-tradition",
+        "07-trade-economy"
+      ],
+      "access": "open",
+      "rights": "in-copyright",
+      "status": "harvested",
+      "authors": [
+        "Tadasu Tsuruta"
+      ],
+      "container": "African Studies Quarterly",
+      "volume": "9(1-2)",
+      "pages": "101-114",
+      "notes": "Read in full. Summarises Moreau on the economic content of utani: hospitality, forfeiture, burial obligation."
+    },
+    {
+      "id": "ndagala-2016",
+      "title": "Utani Relationships in Tanzania: Reflections on Ethnic Creativity",
+      "year": 2016,
+      "type": "journal-article",
+      "genre": "ethnography",
+      "evidence_tier": "secondary-synthesis",
+      "language": "en",
+      "peoples": [
+        "ngoni",
+        "hehe",
+        "nyamwezi",
+        "zaramo",
+        "luguru",
+        "chagga",
+        "pare",
+        "fipa",
+        "kaguru",
+        "ngindo",
+        "nyakyusa",
+        "pogoro",
+        "mbunga",
+        "sangu",
+        "pangwa",
+        "vinza",
+        "mwera",
+        "yao",
+        "bondei",
+        "ha",
+        "makonde",
+        "luo",
+        "haya"
+      ],
+      "places": [
+        "Tanzania"
+      ],
+      "pillars": [
+        "05-tradition",
+        "06-governance",
+        "09-language-oral-archives"
+      ],
+      "access": "open",
+      "rights": "in-copyright",
+      "status": "harvested",
+      "authors": [
+        "Daniel K. Ndagala"
+      ],
+      "container": "Sanaa Journal",
+      "volume": "1(1)",
+      "pages": "45-51",
+      "notes": "Read in full. Lists the Ngoni and Nyamwezi utani networks by ethnic group, and the origins of external utani in war, trade and labour migration."
     },
     {
       "id": "sutton-1970s-interior",

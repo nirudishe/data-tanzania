@@ -36,6 +36,8 @@ PROVENANCE_TOKENS = {"fetched", "bibliographic", "model-recall"}
 EVIDENCE_REQUIRED_STATUSES = {"peer-reviewed", "living"}
 # Entity kinds an entry may list in `societies`.
 SOCIETY_KINDS = {"people", "polity", "dynasty"}
+# Entity kinds an entry may list in `institutions`.
+INSTITUTION_KINDS = {"institution"}
 
 
 def parse_simple_yaml(frontmatter: str) -> dict:
@@ -136,6 +138,20 @@ def check_registry(errors: list[str]):
             if pid not in ent_by_id:
                 errors.append(f"register '{src.get('id')}': unknown people id '{pid}'")
 
+    # Institution records (e.g. utani) list the parties they bind.
+    for ent in ents:
+        for pair in ent.get("pairs", []) or []:
+            for side in ("a", "b"):
+                party = pair.get(side)
+                if party not in ent_by_id:
+                    errors.append(
+                        f"entity '{ent.get('id')}': pair references unknown entity '{party}'"
+                    )
+            if pair.get("source") not in src_ids:
+                errors.append(
+                    f"entity '{ent.get('id')}': pair cites unknown source '{pair.get('source')}'"
+                )
+
     return src_ids, ent_by_id
 
 
@@ -213,6 +229,20 @@ def validate_file(md_path: Path, schema: dict, src_ids: set, ent_by_id: dict) ->
                 elif ent.get("kind") not in SOCIETY_KINDS:
                     errors.append(
                         f"'{sid}' is a {ent.get('kind')}, but societies[] expects one of {sorted(SOCIETY_KINDS)}"
+                    )
+
+    if "institutions" in meta:
+        insts = meta["institutions"]
+        if not isinstance(insts, list):
+            errors.append("'institutions' must be a list of entity ids")
+        else:
+            for iid in insts:
+                ent = ent_by_id.get(iid)
+                if ent is None:
+                    errors.append(f"Unknown institution id '{iid}' (see taxonomy/entities.json)")
+                elif ent.get("kind") not in INSTITUTION_KINDS:
+                    errors.append(
+                        f"'{iid}' is a {ent.get('kind')}, but institutions[] expects one of {sorted(INSTITUTION_KINDS)}"
                     )
 
     # --- provenance discipline --------------------------------------------------------

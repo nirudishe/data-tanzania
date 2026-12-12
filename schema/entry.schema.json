@@ -52,7 +52,8 @@
       "type": "array",
       "items": {
         "type": "string"
-      }
+      },
+      "description": "Entity ids of kind people, polity or dynasty (see taxonomy/entities.json)."
     },
     "era_label": {
       "type": "string"
@@ -104,6 +105,26 @@
     "last_updated": {
       "type": "string",
       "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "institutions": {
+      "type": "array",
+      "description": "Entity ids of kind institution, e.g. utani.",
+      "items": {
+        "type": "string"
+      }
+    },
+    "source_ids": {
+      "type": "array",
+      "description": "Ids drawn from sources/register.json.",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9-]+$"
+      }
+    },
+    "provenance": {
+      "type": "string",
+      "description": "How the entry's content was produced. Comma or plus separated. Model recall caps an entry at status: seed.",
+      "pattern": "^(fetched|bibliographic|model-recall)([+,](fetched|bibliographic|model-recall))*$"
     }
   }
 }

@@ -2,7 +2,7 @@
   "schema_version": "0.1.0",
   "generated": "2026-12-12",
   "note": "Controlled vocabulary for societies[], polities, dynasties and sites. Sites deliberately carry region/district only, per the no-lootable-GPS rule. Canonical id = modern endonym where one exists; colonial and German spellings are aliases.",
-  "count": 28,
+  "count": 53,
   "entities": [
     {
       "id": "kilindi",
@@ -25,6 +25,191 @@
       "notes": "Ruling dynasty of the Usambara kingdom, traced to Mbegha."
     },
     {
+      "id": "utani",
+      "kind": "institution",
+      "name_en": "Utani (joking relationship)",
+      "name_sw": "Utani",
+      "endonym": "Utani",
+      "aliases": [
+        "utani",
+        "watani",
+        "mtani",
+        "joking relationship",
+        "outani"
+      ],
+      "region": [
+        "Tanzania"
+      ],
+      "sources": [
+        "ndagala-2016",
+        "moreau-1944",
+        "moreau-1941",
+        "rigby-1968",
+        "christensen-1963",
+        "tsuruta-2006"
+      ],
+      "status": "registered",
+      "notes": "Reciprocal joking alliance between ethnic groups, clans or generations. Carries real obligations: hospitality, burial of a partner who dies in your country, and permitted seizure of goods.",
+      "pairs": [
+        {
+          "a": "hehe",
+          "b": "ngoni",
+          "basis": "equality in military prowess",
+          "source": "ndagala-2016"
+        },
+        {
+          "a": "hehe",
+          "b": "zaramo",
+          "basis": "Ngoni network",
+          "source": "ndagala-2016"
+        },
+        {
+          "a": "hehe",
+          "b": "pogoro",
+          "basis": "Ngoni network",
+          "source": "ndagala-2016"
+        },
+        {
+          "a": "nyamwezi",
+          "b": "zaramo",
+          "basis": "caravan route; domination and care",
+          "source": "ndagala-2016"
+        },
+        {
+          "a": "nyamwezi",
+          "b": "luguru",
+          "basis": "caravan route",
+          "source": "ndagala-2016"
+        },
+        {
+          "a": "nyamwezi",
+          "b": "chagga",
+          "basis": "caravan network",
+          "source": "ndagala-2016"
+        },
+        {
+          "a": "nyamwezi",
+          "b": "fipa",
+          "basis": "caravan network",
+          "source": "ndagala-2016"
+        },
+        {
+          "a": "nyamwezi",
+          "b": "hehe",
+          "basis": "caravan network",
+          "source": "ndagala-2016"
+        },
+        {
+          "a": "nyamwezi",
+          "b": "kaguru",
+          "basis": "caravan network",
+          "source": "ndagala-2016"
+        },
+        {
+          "a": "gogo",
+          "b": "ngoni",
+          "basis": "Rigby 1968",
+          "source": "rigby-1968"
+        },
+        {
+          "a": "gogo",
+          "b": "nyakyusa",
+          "basis": "Rigby 1968",
+          "source": "rigby-1968"
+        },
+        {
+          "a": "gogo",
+          "b": "mbunga",
+          "basis": "Rigby 1968",
+          "source": "rigby-1968"
+        },
+        {
+          "a": "gogo",
+          "b": "sumbwa",
+          "basis": "Rigby 1968",
+          "source": "rigby-1968"
+        },
+        {
+          "a": "gogo",
+          "b": "nyamwezi",
+          "basis": "Rigby 1968",
+          "source": "rigby-1968"
+        },
+        {
+          "a": "gogo",
+          "b": "zigua",
+          "basis": "Rigby 1968",
+          "source": "rigby-1968"
+        },
+        {
+          "a": "gogo",
+          "b": "nyiramba",
+          "basis": "Rigby 1968",
+          "source": "rigby-1968"
+        },
+        {
+          "a": "chagga",
+          "b": "pare",
+          "basis": "Chalamila 1974",
+          "source": "ndagala-2016"
+        },
+        {
+          "a": "bondei",
+          "b": "nyamwezi",
+          "basis": "migrant labour",
+          "source": "ndagala-2016"
+        },
+        {
+          "a": "ha",
+          "b": "makonde",
+          "basis": "labour migration",
+          "source": "ndagala-2016"
+        },
+        {
+          "a": "luo",
+          "b": "haya",
+          "basis": "regional expansion since the 1970s",
+          "source": "ndagala-2016"
+        }
+      ],
+      "notes_lacunae": "Iraqw have no inter-ethnic utani (Doriye 1974). Kaguru practice clan-level, not ethnic-level, utani."
+    },
+    {
+      "id": "bena",
+      "kind": "people",
+      "name_en": "Bena",
+      "name_sw": "Wabena",
+      "endonym": "Wabena",
+      "aliases": [
+        "Wabena"
+      ],
+      "region": [
+        "Njombe"
+      ],
+      "sources": [
+        "lucas-1974-utani"
+      ],
+      "status": "registered"
+    },
+    {
+      "id": "bondei",
+      "kind": "people",
+      "name_en": "Bondei",
+      "name_sw": "Wabondei",
+      "endonym": "Wabondei",
+      "aliases": [
+        "Wabondei"
+      ],
+      "region": [
+        "Tanga",
+        "Muheza"
+      ],
+      "sources": [
+        "ndagala-2016"
+      ],
+      "status": "registered"
+    },
+    {
       "id": "chagga",
       "kind": "people",
       "name_en": "Chagga",
@@ -44,6 +229,24 @@
       ],
       "status": "registered",
       "notes": "Many small chiefdoms on Kilimanjaro; irrigation-furrow agriculture."
+    },
+    {
+      "id": "doe",
+      "kind": "people",
+      "name_en": "Doe",
+      "name_sw": "Wadoe",
+      "endonym": "Wadoe",
+      "aliases": [
+        "Wadoe"
+      ],
+      "region": [
+        "Pwani",
+        "Bagamoyo"
+      ],
+      "sources": [
+        "ndagala-2016"
+      ],
+      "status": "registered"
     },
     {
       "id": "fipa",
@@ -83,6 +286,52 @@
         "schaegelen-1938"
       ],
       "status": "registered"
+    },
+    {
+      "id": "ha",
+      "kind": "people",
+      "name_en": "Ha",
+      "name_sw": "Waha",
+      "endonym": "Waha",
+      "aliases": [
+        "Waha"
+      ],
+      "region": [
+        "Kigoma",
+        "Kasulu"
+      ],
+      "sources": [
+        "ndagala-2016"
+      ],
+      "status": "registered"
+    },
+    {
+      "id": "hadza",
+      "kind": "people",
+      "name_en": "Hadza",
+      "name_sw": "Wahadza",
+      "endonym": "Hadzabe",
+      "aliases": [
+        "Hadzabe",
+        "Hadzapi",
+        "Hatsa",
+        "Tindiga",
+        "Watindiga",
+        "Wakindiga",
+        "Kangeju"
+      ],
+      "region": [
+        "Karatu",
+        "Lake Eyasi",
+        "Mbulu"
+      ],
+      "sources": [
+        "woodburn-1968",
+        "woodburn-1979",
+        "tucker-bryan-1956"
+      ],
+      "status": "registered",
+      "notes": "Forager society around Lake Eyasi; language isolate. No coordinate may be recorded for camps."
     },
     {
       "id": "haya",
@@ -146,6 +395,27 @@
       "status": "registered"
     },
     {
+      "id": "kaguru",
+      "kind": "people",
+      "name_en": "Kaguru",
+      "name_sw": "Wakaguru",
+      "endonym": "Wakaguru",
+      "aliases": [
+        "Wakaguru",
+        "Kaguru"
+      ],
+      "region": [
+        "Morogoro",
+        "Kilosa"
+      ],
+      "sources": [
+        "beidelman-1963",
+        "beidelman-1967"
+      ],
+      "status": "registered",
+      "notes": "Matrilineal; documented clan-level utani by Beidelman."
+    },
+    {
       "id": "kimbu",
       "kind": "people",
       "name_en": "Kimbu",
@@ -165,6 +435,24 @@
       "status": "registered"
     },
     {
+      "id": "kwere",
+      "kind": "people",
+      "name_en": "Kwere",
+      "name_sw": "Wakwere",
+      "endonym": "Wakwere",
+      "aliases": [
+        "Wakwere"
+      ],
+      "region": [
+        "Pwani",
+        "Chalinze"
+      ],
+      "sources": [
+        "ndagala-2016"
+      ],
+      "status": "registered"
+    },
+    {
       "id": "luguru",
       "kind": "people",
       "name_en": "Luguru",
@@ -178,6 +466,25 @@
       ],
       "sources": [
         "beidelman-1967"
+      ],
+      "status": "registered"
+    },
+    {
+      "id": "luo",
+      "kind": "people",
+      "name_en": "Luo",
+      "name_sw": "Waluo",
+      "endonym": "Waluo",
+      "aliases": [
+        "Waluo",
+        "Jaluo"
+      ],
+      "region": [
+        "Mara",
+        "Tarime"
+      ],
+      "sources": [
+        "ndagala-2016"
       ],
       "status": "registered"
     },
@@ -203,6 +510,26 @@
         "ehret-1971"
       ],
       "status": "registered"
+    },
+    {
+      "id": "makonde",
+      "kind": "people",
+      "name_en": "Makonde",
+      "name_sw": "Wamakonde",
+      "endonym": "Wamakonde",
+      "aliases": [
+        "Wamakonde",
+        "Makonde"
+      ],
+      "region": [
+        "Mtwara",
+        "Newala"
+      ],
+      "sources": [
+        "ndagala-2016"
+      ],
+      "status": "registered",
+      "notes": "Matrilineal carving and initiation traditions; linked to the Ha through labour migration utani."
     },
     {
       "id": "makua",
@@ -244,6 +571,102 @@
       "status": "registered"
     },
     {
+      "id": "mbunga",
+      "kind": "people",
+      "name_en": "Mbunga",
+      "name_sw": "Wambunga",
+      "endonym": "Wambunga",
+      "aliases": [
+        "Wambunga"
+      ],
+      "region": [
+        "Morogoro",
+        "Kilombero"
+      ],
+      "sources": [
+        "ndagala-2016"
+      ],
+      "status": "registered"
+    },
+    {
+      "id": "mwera",
+      "kind": "people",
+      "name_en": "Mwera",
+      "name_sw": "Wamwera",
+      "endonym": "Wamwera",
+      "aliases": [
+        "Wamwera"
+      ],
+      "region": [
+        "Ruvuma",
+        "Mtwara"
+      ],
+      "sources": [
+        "ndagala-2016"
+      ],
+      "status": "registered"
+    },
+    {
+      "id": "ngindo",
+      "kind": "people",
+      "name_en": "Ngindo",
+      "name_sw": "Wangindo",
+      "endonym": "Wangindo",
+      "aliases": [
+        "Wangindo"
+      ],
+      "region": [
+        "Rufiji",
+        "Liwale"
+      ],
+      "sources": [
+        "ndagala-2016"
+      ],
+      "status": "registered"
+    },
+    {
+      "id": "ngoni",
+      "kind": "people",
+      "name_en": "Ngoni",
+      "name_sw": "Wangoni",
+      "endonym": "Wangoni",
+      "aliases": [
+        "Wangoni",
+        "Angoni",
+        "Maseko Ngoni",
+        "Songea Ngoni"
+      ],
+      "region": [
+        "Ruvuma",
+        "Songea"
+      ],
+      "sources": [
+        "ndagala-2016",
+        "moreau-1944"
+      ],
+      "status": "registered",
+      "notes": "Ngoni groups settled in southern Tanzania after the 19th-century migrations; the widest utani network in the country."
+    },
+    {
+      "id": "ngulu",
+      "kind": "people",
+      "name_en": "Ngulu",
+      "name_sw": "Wangulu",
+      "endonym": "Wangulu",
+      "aliases": [
+        "Wangulu"
+      ],
+      "region": [
+        "Morogoro",
+        "Tanga"
+      ],
+      "sources": [
+        "ndagala-2016",
+        "beidelman-1967"
+      ],
+      "status": "registered"
+    },
+    {
       "id": "nyakyusa",
       "kind": "people",
       "name_en": "Nyakyusa",
@@ -265,6 +688,24 @@
       ],
       "status": "registered",
       "notes": "Age-village organisation; not to be merged with Ngonde of Malawi."
+    },
+    {
+      "id": "nyambo",
+      "kind": "people",
+      "name_en": "Nyambo",
+      "name_sw": "Wanyambo",
+      "endonym": "Wanyambo",
+      "aliases": [
+        "Wanyambo"
+      ],
+      "region": [
+        "Kagera",
+        "Karagwe"
+      ],
+      "sources": [
+        "ndagala-2016"
+      ],
+      "status": "registered"
     },
     {
       "id": "nyamwezi",
@@ -304,6 +745,42 @@
       "status": "registered"
     },
     {
+      "id": "nyiramba",
+      "kind": "people",
+      "name_en": "Nyiramba",
+      "name_sw": "Wanyiramba",
+      "endonym": "Wanyiramba",
+      "aliases": [
+        "Wanyiramba",
+        "Niramba"
+      ],
+      "region": [
+        "Singida",
+        "Manyoni"
+      ],
+      "sources": [
+        "rigby-1968"
+      ],
+      "status": "registered"
+    },
+    {
+      "id": "pangwa",
+      "kind": "people",
+      "name_en": "Pangwa",
+      "name_sw": "Wapangwa",
+      "endonym": "Wapangwa",
+      "aliases": [
+        "Wapangwa"
+      ],
+      "region": [
+        "Njombe"
+      ],
+      "sources": [
+        "ndagala-2016"
+      ],
+      "status": "registered"
+    },
+    {
       "id": "pare",
       "kind": "people",
       "name_en": "Pare",
@@ -324,6 +801,44 @@
       "notes": "North Pare chieftaincies: Ugweno, Usangi, Suji."
     },
     {
+      "id": "pogoro",
+      "kind": "people",
+      "name_en": "Pogoro",
+      "name_sw": "Wapogoro",
+      "endonym": "Wapogoro",
+      "aliases": [
+        "Wapogoro"
+      ],
+      "region": [
+        "Njombe",
+        "Ulanga"
+      ],
+      "sources": [
+        "ndagala-2016"
+      ],
+      "status": "registered"
+    },
+    {
+      "id": "rangi",
+      "kind": "people",
+      "name_en": "Rangi",
+      "name_sw": "Walangi",
+      "endonym": "Walangi",
+      "aliases": [
+        "Walangi",
+        "Wairangi",
+        "Langi"
+      ],
+      "region": [
+        "Dodoma",
+        "Singida"
+      ],
+      "sources": [
+        "ndagala-2016"
+      ],
+      "status": "registered"
+    },
+    {
       "id": "sandawe",
       "kind": "people",
       "name_en": "Sandawe",
@@ -339,6 +854,24 @@
       "sources": [],
       "status": "registered",
       "notes": "Click-language community; no source in the current register."
+    },
+    {
+      "id": "sangu",
+      "kind": "people",
+      "name_en": "Sangu",
+      "name_sw": "Wasangu",
+      "endonym": "Wasangu",
+      "aliases": [
+        "Wasangu"
+      ],
+      "region": [
+        "Mbeya",
+        "Chunya"
+      ],
+      "sources": [
+        "ndagala-2016"
+      ],
+      "status": "registered"
     },
     {
       "id": "shambaa",
@@ -383,6 +916,24 @@
       "notes": "Ntemi chiefship and ritual office."
     },
     {
+      "id": "sumbwa",
+      "kind": "people",
+      "name_en": "Sumbwa",
+      "name_sw": "Wasumbwa",
+      "endonym": "Wasumbwa",
+      "aliases": [
+        "Wasumbwa"
+      ],
+      "region": [
+        "Kahama",
+        "Shinyanga"
+      ],
+      "sources": [
+        "rigby-1968"
+      ],
+      "status": "registered"
+    },
+    {
       "id": "tatoga",
       "kind": "people",
       "name_en": "Tatoga (Datooga)",
@@ -407,6 +958,44 @@
       "notes": "Southern Nilotic; alias set varies by district and by colonial source."
     },
     {
+      "id": "vinza",
+      "kind": "people",
+      "name_en": "Vinza",
+      "name_sw": "Wavinza",
+      "endonym": "Wavinza",
+      "aliases": [
+        "Wavinza"
+      ],
+      "region": [
+        "Kigoma",
+        "Uvinza"
+      ],
+      "sources": [
+        "ndagala-2016"
+      ],
+      "status": "registered",
+      "notes": "Associated with the Uvinza salt area; keep distinct from the site entity."
+    },
+    {
+      "id": "yao",
+      "kind": "people",
+      "name_en": "Yao",
+      "name_sw": "Wayao",
+      "endonym": "Wayao",
+      "aliases": [
+        "Wayao",
+        "Wajao"
+      ],
+      "region": [
+        "Ruvuma",
+        "Mtwara"
+      ],
+      "sources": [
+        "ndagala-2016"
+      ],
+      "status": "registered"
+    },
+    {
       "id": "zaramo",
       "kind": "people",
       "name_en": "Zaramo",
@@ -421,6 +1010,24 @@
       ],
       "sources": [
         "beidelman-1967"
+      ],
+      "status": "registered"
+    },
+    {
+      "id": "zigua",
+      "kind": "people",
+      "name_en": "Zigua",
+      "name_sw": "Wazigua",
+      "endonym": "Wazigua",
+      "aliases": [
+        "Wazigua"
+      ],
+      "region": [
+        "Tanga",
+        "Handeni"
+      ],
+      "sources": [
+        "rigby-1968"
       ],
       "status": "registered"
     },
