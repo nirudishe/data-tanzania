@@ -1,0 +1,479 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="UTF-8">
+<title>Directory of Tanzanian Ethnic Groups &amp; Ancestral Origins</title>
+<style>
+    @page { size: 210mm 297mm; margin: 0; }
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    html { background-color: #ffffff; }
+    @media (prefers-color-scheme: dark) {
+        html { background-color: #1f1f1f; }
+    }
+    body {
+        padding: 24px 0;
+        margin: 0 auto;
+        max-width: 1160px !important;
+        border: none !important;
+        background: transparent !important;
+        font-family: 'Georgia', 'Times New Roman', serif;
+        color: #1e293b;
+        font-size: 11pt;
+        line-height: 1.5;
+    }
+    .page {
+        width: 210mm;
+        height: 297mm;
+        margin: 0 auto 12px auto;
+        padding: 18mm 18mm 12mm 18mm;
+        background-color: #ffffff;
+        border: 1px solid rgba(0, 0, 0, 0.12);
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        position: relative;
+        overflow: hidden;
+    }
+    @media screen and (max-width: 600px) {
+        body {
+            padding: 16px 0;
+        }
+        .page {
+            width: 100%;
+            margin: 0 auto 8px auto;
+            border: none;
+            padding: 12px 20px;
+        }
+    }
+    .page-content {
+        flex: 1 1 0;
+        min-height: 0;
+        overflow: hidden;
+    }
+    .page-content > * + * {
+        margin-top: 20px;
+    }
+    .page-content > :is(h1, h2, h3, h4) + * {
+        margin-top: 8px;
+    }
+    .page-footer {
+        flex-shrink: 0;
+        margin-top: auto;
+        padding-top: 4mm;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        font-size: 8.5pt;
+        color: #64748b;
+        border-top: 1px solid #e2e8f0;
+    }
+    @media print {
+        *, *::before, *::after {
+            box-shadow: none !important;
+            text-shadow: none !important;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+        body { padding: 0; background: none; }
+        .page {
+            margin: 0;
+            border: none;
+            break-after: page;
+            page-break-after: always;
+        }
+        .page:last-child { break-after: auto; page-break-after: auto; }
+    }
+    [contenteditable]:focus { outline: none; }
+
+    /* Document Styling */
+    .masthead {
+        border-bottom: 2.5px solid #0f5132;
+        padding-bottom: 12px;
+        margin-bottom: 16px;
+    }
+    .masthead-kicker {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        font-size: 9.5pt;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: #0284c7;
+        margin: 0 0 4px 0;
+    }
+    .masthead h1 {
+        font-family: 'Georgia', 'Times New Roman', serif;
+        font-size: 20pt;
+        font-weight: 700;
+        line-height: 1.2;
+        color: #0f172a;
+        margin: 0 0 6px 0;
+    }
+    .masthead-sub {
+        font-size: 10.5pt;
+        color: #475569;
+        margin: 0;
+    }
+    h2 {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        font-size: 13pt;
+        font-weight: 700;
+        color: #0f5132;
+        border-bottom: 1px solid #cbd5e1;
+        padding-bottom: 4px;
+        margin: 22px 0 10px 0;
+        letter-spacing: 0.01em;
+    }
+    p {
+        margin: 0 0 12px 0;
+        text-align: left;
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        font-size: 9.5pt;
+        line-height: 1.35;
+        margin-top: 8px;
+        margin-bottom: 16px;
+        overflow-wrap: break-word;
+    }
+    thead {
+        display: table-header-group;
+    }
+    th {
+        background-color: #0f5132;
+        color: #ffffff;
+        font-weight: 600;
+        text-align: left;
+        padding: 7px 9px;
+        border: 1px solid #0f5132;
+        font-size: 9.5pt;
+    }
+    td {
+        padding: 6px 9px;
+        border-bottom: 1px solid #e2e8f0;
+        border-left: 1px solid #f1f5f9;
+        border-right: 1px solid #f1f5f9;
+        vertical-align: top;
+        color: #1e293b;
+    }
+    tbody tr:nth-child(even) {
+        background-color: #f8fafc;
+    }
+    .col-num {
+        width: 7%;
+        color: #64748b;
+        font-variant-numeric: tabular-nums;
+    }
+    .col-tribe {
+        width: 28%;
+        font-weight: 600;
+        color: #0f172a;
+    }
+    .col-region {
+        width: 41%;
+    }
+    .col-family {
+        width: 24%;
+        color: #334155;
+    }
+    .history-list {
+        margin: 8px 0 0 0;
+        padding-left: 18px;
+    }
+    .history-list li {
+        margin-bottom: 10px;
+        line-height: 1.5;
+    }
+    .history-list strong {
+        color: #0f5132;
+    }
+</style>
+<style data-bard-injected="true">
+@media screen {
+    html {
+        background-color: #ffffff;
+    }
+    body {
+        padding: 8px 0 24px 0;
+    }
+}
+@media screen and (prefers-color-scheme: dark) {
+    html {
+        background-color: #1f1f1f;
+    }
+}
+@media screen and (max-width: 600px) {
+    body {
+        padding: 4px 0 16px 0;
+        margin: 0 auto;
+    }
+}
+</style></head>
+<body>
+<div contenteditable="true">
+<section class="page">
+  <div class="page-content">
+    <header class="masthead">
+      <div class="masthead-kicker">Ethnographic &amp; Historical Reference</div>
+      <h1>Ethnic Groups of Tanzania &amp; Their Ancestral Origins</h1>
+      <p class="masthead-sub">A comprehensive directory of 132 Tanzanian tribes, ancestral home regions, and ethnolinguistic classifications</p>
+    </header>
+
+    <p>Tanzania is home to over 125 distinct ethnic groups (tribes), historically shaped by four major waves of human migration: indigenous Khoisan-speaking hunter-gatherers, Southern Cushitic farmers and herders from the Ethiopian highlands, Bantu-speaking agriculturalists from West-Central Africa, and Nilotic pastoralists from the Nile Valley.</p>
+
+    <p>Following independence in 1961, the government discontinued tracking ethnicity in official censuses to foster national unity under Kiswahili. Consequently, the traditional &#34;120+ tribes&#34; record is preserved through historical archives, ethnographic studies, and linguistic classifications.</p>
+
+    <h2>Directory of Tanzanian Ethnic Groups (1–132)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th scope="col" class="col-num">#</th>
+          <th scope="col" class="col-tribe">Tribe (Ethnic Group)</th>
+          <th scope="col" class="col-region">Ancestral Region(s)</th>
+          <th scope="col" class="col-family">Ethnolinguistic Family</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td class="col-num">1</td><td class="col-tribe">Akie</td><td class="col-region">Manyara (Simanjiro, Kiteto) &amp; Tanga</td><td class="col-family">Khoisan / Nilotic-influenced</td></tr>
+        <tr><td class="col-num">2</td><td class="col-tribe">Alagwa</td><td class="col-region">Dodoma (Kondoa)</td><td class="col-family">Cushitic</td></tr>
+        <tr><td class="col-num">3</td><td class="col-tribe">Arusha</td><td class="col-region">Arusha (Arusha District)</td><td class="col-family">Nilotic</td></tr>
+        <tr><td class="col-num">4</td><td class="col-tribe">Assa (Asa)</td><td class="col-region">Manyara (Kiteto)</td><td class="col-family">Cushitic</td></tr>
+        <tr><td class="col-num">5</td><td class="col-tribe">Barabaig</td><td class="col-region">Manyara (Hanang) &amp; Singida</td><td class="col-family">Nilotic</td></tr>
+        <tr><td class="col-num">6</td><td class="col-tribe">Bembe</td><td class="col-region">Kigoma &amp; Katavi</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">7</td><td class="col-tribe">Bena</td><td class="col-region">Njombe &amp; Iringa</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">8</td><td class="col-tribe">Bende</td><td class="col-region">Katavi (Mpanda)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">9</td><td class="col-tribe">Bondei</td><td class="col-region">Tanga (Muheza, Pangani)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">10</td><td class="col-tribe">Bungu</td><td class="col-region">Mbeya &amp; Songwe (Chunya)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">11</td><td class="col-tribe">Burunge</td><td class="col-region">Dodoma (Kondoa)</td><td class="col-family">Cushitic</td></tr>
+        <tr><td class="col-num">12</td><td class="col-tribe">Chagga</td><td class="col-region">Kilimanjaro (Moshi, Hai, Rombo, Siha)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">13</td><td class="col-tribe">Datooga (Datoga)</td><td class="col-region">Manyara, Singida &amp; Arusha</td><td class="col-family">Nilotic</td></tr>
+        <tr><td class="col-num">14</td><td class="col-tribe">Dhaiso</td><td class="col-region">Tanga (Muheza)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">15</td><td class="col-tribe">Digo</td><td class="col-region">Tanga (Tanga, Mkinga)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">16</td><td class="col-tribe">Doe</td><td class="col-region">Pwani (Chalinze, Bagamoyo)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">17</td><td class="col-tribe">Fipa</td><td class="col-region">Rukwa (Sumbawanga, Nkasi)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">18</td><td class="col-tribe">Gogo</td><td class="col-region">Dodoma (Chamwino, Bahi, Kongwa, Mpwapwa)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">19</td><td class="col-tribe">Goma</td><td class="col-region">Kigoma (Kigoma-Ujiji)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">20</td><td class="col-tribe">Gorowa</td><td class="col-region">Manyara (Babati) &amp; Dodoma (Kondoa)</td><td class="col-family">Cushitic</td></tr>
+        <tr><td class="col-num">21</td><td class="col-tribe">Gweno</td><td class="col-region">Kilimanjaro (Mwanga / North Pare)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">22</td><td class="col-tribe">Ha</td><td class="col-region">Kigoma (Kasulu, Kibondo, Kakonko)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">23</td><td class="col-tribe">Hadimu</td><td class="col-region">Zanzibar (Unguja South &amp; Central)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">24</td><td class="col-tribe">Hadza (Hadzabe)</td><td class="col-region">Arusha (Karatu / Lake Eyasi) &amp; Singida</td><td class="col-family">Language Isolate (Click)</td></tr>
+        <tr><td class="col-num">25</td><td class="col-tribe">Hangaza</td><td class="col-region">Kagera (Ngara)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">26</td><td class="col-tribe">Haya</td><td class="col-region">Kagera (Bukoba, Muleba, Missenyi)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">27</td><td class="col-tribe">Hehe</td><td class="col-region">Iringa (Iringa, Kilolo, Mufindi)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">28</td><td class="col-tribe">Holoholo</td><td class="col-region">Kigoma (Uvinza)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">29</td><td class="col-tribe">Ikizu</td><td class="col-region">Mara (Bunda)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">30</td><td class="col-tribe">Ikoma</td><td class="col-region">Mara (Serengeti, Butiama)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">31</td><td class="col-tribe">Iramba (Nyiramba)</td><td class="col-region">Singida (Iramba, Mkalama)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">32</td><td class="col-tribe">Iraqw</td><td class="col-region">Manyara (Mbulu, Hanang, Babati) &amp; Arusha</td><td class="col-family">Cushitic</td></tr>
+        <tr><td class="col-num">33</td><td class="col-tribe">Isanzu</td><td class="col-region">Singida (Mkalama)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">34</td><td class="col-tribe">Issenye</td><td class="col-region">Mara (Serengeti)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">35</td><td class="col-tribe">Jiji</td><td class="col-region">Kigoma (Kigoma-Ujiji)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">36</td><td class="col-tribe">Jita</td><td class="col-region">Mara (Musoma, Rorya, Bunda)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">37</td><td class="col-tribe">Kabwa</td><td class="col-region">Mara (Musoma)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">38</td><td class="col-tribe">Kaguru</td><td class="col-region">Morogoro (Gairo, Kilosa)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">39</td><td class="col-tribe">Kahe</td><td class="col-region">Kilimanjaro (Moshi)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">40</td><td class="col-tribe">Kami</td><td class="col-region">Morogoro &amp; Pwani (Kisarawe)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">41</td><td class="col-tribe">Kara (Regi)</td><td class="col-region">Mwanza (Ukerewe / Ukara Island)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">42</td><td class="col-tribe">Kerewe</td><td class="col-region">Mwanza (Ukerewe Island)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">43</td><td class="col-tribe">Kimbu</td><td class="col-region">Tabora &amp; Mbeya (Chunya)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">44</td><td class="col-tribe">Kinga</td><td class="col-region">Njombe (Makete)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">45</td><td class="col-tribe">Kisi</td><td class="col-region">Njombe (Ludewa, Makete)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">46</td><td class="col-tribe">Konongo</td><td class="col-region">Katavi (Mpanda) &amp; Tabora</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">47</td><td class="col-tribe">Kuria</td><td class="col-region">Mara (Tarime, Rorya)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">48</td><td class="col-tribe">Kutu</td><td class="col-region">Morogoro (Morogoro Rural)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">49</td><td class="col-tribe">Kw&#39;adza</td><td class="col-region">Manyara (Mbulu)</td><td class="col-family">Cushitic</td></tr>
+        <tr><td class="col-num">50</td><td class="col-tribe">Kwaya</td><td class="col-region">Mara (Musoma Rural)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">51</td><td class="col-tribe">Kwere</td><td class="col-region">Pwani (Bagamoyo, Chalinze)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">52</td><td class="col-tribe">Lambya</td><td class="col-region">Songwe (Ileje, Momba)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">53</td><td class="col-tribe">Luguru</td><td class="col-region">Morogoro (Morogoro, Mvomero)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">54</td><td class="col-tribe">Lungu</td><td class="col-region">Rukwa (Kalambo)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">55</td><td class="col-tribe">Luo (Joluo)</td><td class="col-region">Mara (Rorya, Tarime, Musoma)</td><td class="col-family">Nilotic</td></tr>
+        <tr><td class="col-num">56</td><td class="col-tribe">Maasai</td><td class="col-region">Arusha &amp; Manyara (Ngorongoro, Monduli, Longido, Simanjiro)</td><td class="col-family">Nilotic</td></tr>
+        <tr><td class="col-num">57</td><td class="col-tribe">Machinga</td><td class="col-region">Lindi (Kilwa, Lindi)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">58</td><td class="col-tribe">Magoma</td><td class="col-region">Njombe (Makete)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">59</td><td class="col-tribe">Mahanji</td><td class="col-region">Njombe (Makete)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">60</td><td class="col-tribe">Makonde</td><td class="col-region">Mtwara (Newala, Tandahimba, Mtwara) &amp; Lindi</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">61</td><td class="col-tribe">Makua</td><td class="col-region">Mtwara (Masasi, Newala) &amp; Ruvuma</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">62</td><td class="col-tribe">Malila</td><td class="col-region">Mbeya &amp; Songwe (Mbeya Rural, Momba)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">63</td><td class="col-tribe">Mambwe</td><td class="col-region">Rukwa (Kalambo)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">64</td><td class="col-tribe">Manda</td><td class="col-region">Njombe (Ludewa) &amp; Ruvuma</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">65</td><td class="col-tribe">Manyema</td><td class="col-region">Kigoma (Kigoma-Ujiji)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">66</td><td class="col-tribe">Matengo</td><td class="col-region">Ruvuma (Mbinga, Nyasa)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">67</td><td class="col-tribe">Matumbi</td><td class="col-region">Lindi (Kilwa, Rufiji border)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">68</td><td class="col-tribe">Maviha</td><td class="col-region">Mtwara</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">69</td><td class="col-tribe">Mbugu (Ma&#39;a)</td><td class="col-region">Tanga (Lushoto / Usambara Mountains)</td><td class="col-family">Mixed Bantu-Cushitic</td></tr>
+        <tr><td class="col-num">70</td><td class="col-tribe">Mbugwe</td><td class="col-region">Manyara (Babati)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">71</td><td class="col-tribe">Mbunga</td><td class="col-region">Morogoro (Kilombero, Ulanga)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">72</td><td class="col-tribe">Meru (Rwa)</td><td class="col-region">Arusha (Meru District)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">73</td><td class="col-tribe">Mosiro</td><td class="col-region">Manyara (Simanjiro)</td><td class="col-family">Nilotic</td></tr>
+        <tr><td class="col-num">74</td><td class="col-tribe">Mpoto</td><td class="col-region">Ruvuma (Nyasa / Lake Nyasa shore)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">75</td><td class="col-tribe">Mwanga (Namwanga)</td><td class="col-region">Songwe (Momba, Tunduma)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">76</td><td class="col-tribe">Mwera</td><td class="col-region">Lindi (Nachingwea, Ruangwa, Lindi) &amp; Ruvuma</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">77</td><td class="col-tribe">Nata</td><td class="col-region">Mara (Serengeti)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">78</td><td class="col-tribe">Ndali</td><td class="col-region">Songwe (Ileje)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">79</td><td class="col-tribe">Ndamba</td><td class="col-region">Morogoro (Kilombero)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">80</td><td class="col-tribe">Ndendeule</td><td class="col-region">Ruvuma (Namtumbo, Songea)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">81</td><td class="col-tribe">Ndengereko</td><td class="col-region">Pwani (Rufiji, Mkuranga) &amp; Dar es Salaam</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">82</td><td class="col-tribe">Ndonde</td><td class="col-region">Lindi (Nachingwea, Liwale)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">83</td><td class="col-tribe">Ngasa (Ongamo)</td><td class="col-region">Kilimanjaro (Rombo)</td><td class="col-family">Nilotic</td></tr>
+        <tr><td class="col-num">84</td><td class="col-tribe">Ngindo</td><td class="col-region">Lindi (Liwale) &amp; Morogoro</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">85</td><td class="col-tribe">Ngoni</td><td class="col-region">Ruvuma (Songea)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">86</td><td class="col-tribe">Ngurimi</td><td class="col-region">Mara (Serengeti)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">87</td><td class="col-tribe">Nilamba</td><td class="col-region">Singida (Iramba)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">88</td><td class="col-tribe">Nindi</td><td class="col-region">Ruvuma (Mbinga)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">89</td><td class="col-tribe">Nyakyusa</td><td class="col-region">Mbeya (Rungwe, Kyela, Busokelo)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">90</td><td class="col-tribe">Nyambo</td><td class="col-region">Kagera (Karagwe, Kyerwa)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">91</td><td class="col-tribe">Nyamwanga</td><td class="col-region">Songwe (Momba)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">92</td><td class="col-tribe">Nyamwezi</td><td class="col-region">Tabora (Nzega, Igunga, Uyui, Urambo)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">93</td><td class="col-tribe">Nyanyembe</td><td class="col-region">Tabora</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">94</td><td class="col-tribe">Nyaturu (Turu)</td><td class="col-region">Singida (Singida Urban &amp; Rural, Ikungi)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">95</td><td class="col-tribe">Nyiha</td><td class="col-region">Songwe (Mbozi) &amp; Mbeya</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">96</td><td class="col-tribe">Pangwa</td><td class="col-region">Njombe (Ludewa)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">97</td><td class="col-tribe">Parakuyo (Kwavi)</td><td class="col-region">Morogoro, Pwani, Tanga &amp; Iringa</td><td class="col-family">Nilotic</td></tr>
+        <tr><td class="col-num">98</td><td class="col-tribe">Pare (Asu)</td><td class="col-region">Kilimanjaro (Same, Mwanga)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">99</td><td class="col-tribe">Pimbwe</td><td class="col-region">Katavi (Mlele)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">100</td><td class="col-tribe">Pogolo (Pogoro)</td><td class="col-region">Morogoro (Ulanga, Malinyi)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">101</td><td class="col-tribe">Rangi</td><td class="col-region">Dodoma (Kondoa, Chemba)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">102</td><td class="col-tribe">Rufiji</td><td class="col-region">Pwani (Rufiji)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">103</td><td class="col-tribe">Rungwa</td><td class="col-region">Katavi &amp; Rukwa</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">104</td><td class="col-tribe">Safwa</td><td class="col-region">Mbeya (Mbeya Rural &amp; Urban)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">105</td><td class="col-tribe">Sagara</td><td class="col-region">Morogoro (Kilosa) &amp; Dodoma</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">106</td><td class="col-tribe">Sandawe</td><td class="col-region">Dodoma (Chemba, Kondoa)</td><td class="col-family">Khoisan / Language Isolate (Click)</td></tr>
+        <tr><td class="col-num">107</td><td class="col-tribe">Sangu</td><td class="col-region">Mbeya (Mbarali / Usangu Plains)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">108</td><td class="col-tribe">Segeju</td><td class="col-region">Tanga (Tanga, Mkinga)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">109</td><td class="col-tribe">Shambaa (Sambaa)</td><td class="col-region">Tanga (Lushoto, Korogwe)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">110</td><td class="col-tribe">Shirazi</td><td class="col-region">Zanzibar &amp; Coastal Regions</td><td class="col-family">Afro-Persian / Bantu</td></tr>
+        <tr><td class="col-num">111</td><td class="col-tribe">Shubi</td><td class="col-region">Kagera (Ngara, Biharamulo)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">112</td><td class="col-tribe">Sizaki</td><td class="col-region">Mara (Bunda)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">113</td><td class="col-tribe">Sonjo (Temi)</td><td class="col-region">Arusha (Ngorongoro / Sale)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">114</td><td class="col-tribe">Suba</td><td class="col-region">Mara (Rorya, Tarime)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">115</td><td class="col-tribe">Sukuma</td><td class="col-region">Mwanza, Shinyanga, Simiyu &amp; Geita</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">116</td><td class="col-tribe">Sumbwa</td><td class="col-region">Geita (Bukombe, Mbogwe) &amp; Shinyanga (Kahama)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">117</td><td class="col-tribe">Swahili</td><td class="col-region">Zanzibar, Dar es Salaam, Pwani, Tanga, Lindi &amp; Mtwara</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">118</td><td class="col-tribe">Taveta</td><td class="col-region">Kilimanjaro (Moshi / Kenya border)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">119</td><td class="col-tribe">Taturu</td><td class="col-region">Singida &amp; Mara</td><td class="col-family">Nilotic</td></tr>
+        <tr><td class="col-num">120</td><td class="col-tribe">Tongwe</td><td class="col-region">Kigoma (Uvinza) &amp; Katavi</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">121</td><td class="col-tribe">Tumbatu</td><td class="col-region">Zanzibar (Tumbatu Island &amp; Unguja North)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">122</td><td class="col-tribe">Tumbuka</td><td class="col-region">Ruvuma &amp; Mbeya borderlands</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">123</td><td class="col-tribe">Vidunda</td><td class="col-region">Morogoro (Kilosa)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">124</td><td class="col-tribe">Vinza</td><td class="col-region">Kigoma (Uvinza)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">125</td><td class="col-tribe">Wanda</td><td class="col-region">Songwe (Momba / Lake Rukwa)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">126</td><td class="col-tribe">Wanji</td><td class="col-region">Njombe (Makete)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">127</td><td class="col-tribe">Yao</td><td class="col-region">Ruvuma (Tunduru) &amp; Mtwara (Masasi)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">128</td><td class="col-tribe">Zanaki</td><td class="col-region">Mara (Butiama)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">129</td><td class="col-tribe">Zaramo</td><td class="col-region">Pwani (Kisarawe, Mkuranga) &amp; Dar es Salaam</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">130</td><td class="col-tribe">Zigua (Zigula)</td><td class="col-region">Tanga (Handeni, Kilindi, Korogwe) &amp; Pwani</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">131</td><td class="col-tribe">Zinza</td><td class="col-region">Geita (Geita, Chato) &amp; Mwanza (Sengerema)</td><td class="col-family">Bantu</td></tr>
+        <tr><td class="col-num">132</td><td class="col-tribe">Zyoba</td><td class="col-region">Kigoma</td><td class="col-family">Bantu</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Historical Context Behind These Origins</h2>
+    <ul class="history-list">
+      <li><strong>The Earliest Inhabitants (Khoisan / Click-Speakers):</strong> The <strong>Hadza</strong> and <strong>Sandawe</strong> (alongside forest hunter-gatherers like the <strong>Akie</strong>) preserve the oldest ancestral roots in the Rift Valley, predating both farming and herding migrations.</li>
+      <li><strong>Southern Cushitic Migration (~3,000–4,000 years ago):</strong> Groups such as the <strong>Iraqw</strong>, <strong>Gorowa</strong>, <strong>Alagwa</strong>, and <strong>Burunge</strong> migrated southward from the Ethiopian highlands, introducing early agriculture and cattle keeping to north-central Tanzania.</li>
+      <li><strong>The Bantu Expansion (~500 BCE – 1000 CE):</strong> Making up roughly 95% of Tanzania&#39;s population today, Bantu-speaking ironworkers and farmers arrived in multiple waves from the Great Lakes and Congo basin, settling the fertile slopes of Kilimanjaro (<strong>Chagga</strong>), the shores of Lake Victoria (<strong>Sukuma</strong>, <strong>Haya</strong>), the central plateau (<strong>Nyamwezi</strong>, <strong>Gogo</strong>), and the coast (<strong>Zaramo</strong>, <strong>Swahili</strong>).</li>
+      <li><strong>Nilotic &amp; Ngoni Migrations (17th – 19th Centuries):</strong> The <strong>Maasai</strong>, <strong>Barabaig</strong>, and <strong>Luo</strong> moved south from the Nile Valley into the northern plains and Mara region. In the 1840s, the <strong>Ngoni</strong> migrated north from Southern Africa during the <em>Mfecane</em> upheaval, settling in the Ruvuma region.</li>
+    </ul>
+  </div>
+  <footer class="page-footer">
+    <span>Directory of Tanzanian Ethnic Groups &amp; Ancestral Origins</span>
+    <span>Page 1 of 1</span>
+  </footer>
+</section>
+</div>
+
+<script data-bard-injected="true" data-bard-page-paginator="true">'use strict';(function(){function E(a){return a.classList&&a.classList.contains("page")&&!(a.parentElement&&a.parentElement.closest(".page"))}function u(){return Array.from(r.querySelectorAll(".page")).filter(E)}function v(a){return a.querySelector(":scope > .page-content")}function t(a){return a.scrollHeight-a.clientHeight<=1}function F(a){return a&&a.children.length&&a.clientHeight?(a.lastElementChild.getBoundingClientRect().bottom-a.getBoundingClientRect().top)/a.clientHeight:0}function Q(a,b){var c=
+[[1E3,"m"],[900,"cm"],[500,"d"],[400,"cd"],[100,"c"],[90,"xc"],[50,"l"],[40,"xl"],[10,"x"],[9,"ix"],[5,"v"],[4,"iv"],[1,"i"]],d="";for(let [e,f]of c)for(;a>=e;)d+=f,a-=e;return b?d.toUpperCase():d}function R(a){var b=[];a=[...a];var c=0,d=0,e=[];for(var f of a)e.push(d),d+=f.length;for(e.push(d);c<a.length;)if(f=x.get(a[c])){d=c;for(var g=0;d<a.length&&x.get(a[d])&&x.get(a[d]).nu===f.nu;)g=g*10+x.get(a[d]).v,d++;b.push({start:e[c],end:e[d],value:g,kind:"dec",nu:f.nu});c=d}else if(!/[ivxlcdm]/i.test(a[c])||
+c!==0&&/\p{L}/u.test(a[c-1]))c++;else{for(g=c;g<a.length&&/[ivxlcdm]/i.test(a[g]);)g++;let h=a.slice(c,g).join("");if((g===a.length||!/\p{L}/u.test(a[g]))&&S.test(h)&&h.length>0){f=b;d=f.push;c=e[c];var k=e[g];let m={i:1,v:5,x:10,l:50,c:100,d:500,m:1E3},l=0,n=h.toLowerCase();for(let q=0;q<n.length;q++){let p=m[n[q]];l+=p<(m[n[q+1]]||0)?-p:p}d.call(f,{start:c,end:k,value:l,kind:"roman",upper:h===h.toUpperCase()})}c=g}return b}function z(a){return a.querySelector(":scope > .page-footer, :scope > footer")}
+function G(a){a=r.createTreeWalker(a,NodeFilter.SHOW_TEXT);for(var b=[],c="",d;d=a.nextNode();){let e=d.nodeValue,f=0;for(let g of R(e))c+=e.slice(f,g.start)+"#",f=g.end,b.push(Object.assign(g,{node:d}));c+=e.slice(f)}return{toks:b,skeleton:c.replace(/\s+/g," ").trim()}}function A(a,b,c){return b==="right"?a.length-1-c:c}function H(a,b){if(!b||b.node!==a.node)return null;var c=a.node.nodeValue;return a.start<b.start?c.slice(a.end,b.start):c.slice(b.end,a.start)}function I(a){return a!==null&&a.length<=
+12&&!/[\u2014\u2013\u2022|]|page|p\u00e1g|seite|sec|part/i.test(a)}function T(a){var b=[];a.forEach((f,g)=>{(f=z(f))&&b.push(Object.assign({pos:g},G(f)))});if(!b.length||b.some(f=>f.toks.length===0))return null;var c=Math.min(...b.map(f=>f.toks.length)),d=b.length===1?[1]:[1,-1];for(let f of["right","left"])for(let g=0;g<c;g++){let k=b.map(l=>l.toks[A(l.toks,f,g)]);if(!k.every(l=>l.kind===k[0].kind&&l.nu===k[0].nu))continue;let h=k.map((l,n)=>l.value-(b[n].pos+1));if(!h.every(l=>l===h[0]))continue;
+let m=h[0];if(b.length===1&&m!==0)continue;if(b.length===1){var e=A(b[0].toks,f,g);let l=b[0].toks[e-1],n=b[0].toks[e+1];if(l&&l.value===1&&(!n||n.value!==1)&&I(H(l,b[0].toks[e])))continue}c=0;e=null;for(let l of d){if(!b.every(q=>{var p=A(q.toks,f,g)+l;return(q=q.toks[p])&&q.value===a.length+m}))continue;let n=b.map(q=>{var p=A(q.toks,f,g);return H(q.toks[p],q.toks[p+l])});if(n.every(q=>q!==null&&q===n[0])&&I(n[0])){c=l;e=n[0];break}}return{align:f,r:g,totalRel:c,k:m,sep:e,kind:k[0].kind,nu:k[0].nu||
+null}}return null}function U(a){var b=u(),c=b.length+a.k,d=0;b.forEach((e,f)=>{e=z(e);if(!e)return;({toks:e}=G(e));var g=A(e,a.align,a.r);if(e[g]){f=[[e[g],f+1+a.k]];a.totalRel&&e[g+a.totalRel]&&f.push([e[g+a.totalRel],c]);f.sort((k,h)=>h[0].start-k[0].start);for(let [k,h]of f)f=k.node.nodeValue,e=f.slice(0,k.start),g=k.kind==="roman"?Q(h,k.upper):(new Intl.NumberFormat("en-u-nu-"+k.nu,{useGrouping:!1})).format(h),e=e+g+f.slice(k.end),e!==f&&(k.node.nodeValue=e,d++)}});return d}function V(a){return a.tHead?
+a.tHead:(a=(a=a.tBodies[0])&&a.rows[0])&&Array.from(a.cells).every(b=>b.tagName==="TH")?a:null}function W(a){for(var b=0;b<8&&a;b++){if(a.tagName==="TABLE")return(b=a.tBodies[0])&&b.rows.length>1?{kind:"table",table:a,body:b}:null;if(a.children.length>1){b=a.firstElementChild.getBoundingClientRect();if(a.lastElementChild.getBoundingClientRect().top>=b.bottom-4)return{kind:"container",el:a};if(Array.from(a.children).some(c=>{if(c.children.length<=1)return!1;var d=c.firstElementChild.getBoundingClientRect();
+return c.lastElementChild.getBoundingClientRect().top>=d.bottom-4}))return{kind:"multicol",el:a};break}a=a.firstElementChild}return null}function B(a,b,c){for(var d=[];b&&b!==a;b=b.parentElement)d.unshift(b);if(!d.length)return{top:c,inner:c};b=a=null;for(let e of d)d=e.cloneNode(!1),d.removeAttribute("id"),a?b.appendChild(d):(a=d,c.insertBefore(d,c.firstChild)),b=d;return{top:a,inner:b}}function w(a){return a?X.test(a.tagName)?!0:a.children.length<=3&&a.querySelector("h1, h2, h3, h4, h5, h6")?a.getBoundingClientRect().height<=
+64:!1:!1}function Y(a,b,c,d){var e=0;for(let g=0;g<2E3&&!t(c)&&a.children.length>0;g++){let k=a.lastElementChild,h=a.children.length===1;var f;(f=h)||(f=c,f=(k.getBoundingClientRect().top-f.getBoundingClientRect().top)/f.clientHeight<.85);if(f){f=J(a,k,b,c);if(f.m){e+=f.m;if(d&&f.kind)for(let m of f.kind.split("+"))d.add(m);continue}if(h)break}b.insertBefore(k,b.firstChild);e++;for(d&&d.add("nested");a.children.length>1&&w(a.lastElementChild);)b.insertBefore(a.lastElementChild,b.firstChild),e++}return e}
+function J(a,b,c,d){d=d||a;var e=W(b);if(!e)return{m:0};if(e.kind==="table"){var f=V(e.table),g=f&&f.parentElement===e.body?2:1;let {top:n,inner:q}=B(a,e.table.parentElement,c);var k=e.table.cloneNode(!1);k.removeAttribute("id");e.table.tHead&&k.appendChild(e.table.tHead.cloneNode(!0));b=e.body.cloneNode(!1);var h=null;f&&f.parentElement===e.body&&(h=f.cloneNode(!0),b.appendChild(h));k.appendChild(b);for(f=0;!t(d)&&e.body.rows.length>g;)b.insertBefore(e.body.rows[e.body.rows.length-1],h?h.nextSibling:
+b.firstChild),f++;if(f&&(t(d)||a.children.length===1))return q.insertBefore(k,q.firstChild),{m:f,kind:"table-rows"};if(f)for(d=h?1:0;b.rows.length>d;)e.body.appendChild(b.rows[d]);n!==c&&n.remove();return{m:0}}if(e.kind==="multicol"){b=Array.from(e.el.children);let {top:n,inner:q}=B(a,e.el,c);e=b.map(p=>{p=p.cloneNode(!1);p.removeAttribute("id");q.appendChild(p);return p});g=0;a=a.children.length===1||Array.from(a.children).slice(0,-1).every(w);for(k=0;k<2E3&&!t(d);k++){h=-1;f=-Infinity;for(let p=
+0;p<b.length;p++){if(b[p].children.length<=(a?1:0))continue;let K=b[p].lastElementChild.getBoundingClientRect().bottom;K>f&&(f=K,h=p)}if(h<0)break;f=b[h];h=e[h];h.insertBefore(f.lastElementChild,h.firstChild);for(g++;f.children.length>0&&w(f.lastElementChild);)h.insertBefore(f.lastElementChild,h.firstChild),g++}k=b.some(p=>p.children.length>0);if(g&&k&&(t(d)||a))return{m:g,kind:"multicol"};if(g)for(d=0;d<b.length;d++)for(;e[d].firstElementChild;)b[d].appendChild(e[d].firstElementChild);n!==c&&n.remove();
+return{m:0}}var {top:m,inner:l}=B(a,e.el,c);g=new Set;b=Y(e.el,l,d,g);a=a.children.length===1||Array.from(a.children).slice(0,-1).every(w);if(b&&(t(d)||a))return e.el.tagName==="OL"&&(c=parseInt(e.el.getAttribute("start")||"1",10),l.setAttribute("start",String(c+e.el.children.length))),c=g.size?Array.from(g).join("+"):"nested",{m:b,kind:c};if(b)for(;l.firstElementChild;)e.el.appendChild(l.firstElementChild);m!==c&&m.remove();return{m:0}}function Z(a){var b=v(a),c=a.cloneNode(!1);c.removeAttribute("id");
+c.setAttribute("data-paginated","true");var d=b.cloneNode(!1);d.removeAttribute("id");c.appendChild(d);var e=z(a);e&&c.appendChild(e.cloneNode(!0));a.parentNode.insertBefore(c,a.nextSibling);a=0;e=new Set;for(let f=0;f<2E3&&!t(b)&&b.lastElementChild;f++){let g=b.lastElementChild,k=b.children.length===1||Array.from(b.children).slice(0,-1).every(w);if(k||(g.getBoundingClientRect().top-b.getBoundingClientRect().top)/b.clientHeight<.85){let h=J(b,g,d,b);if(h.m){a+=h.m;for(let m of h.kind.split("+"))e.add(m);
+continue}if(k)break}d.insertBefore(g,d.firstChild);a++;for(e.add("blocks");b.children.length>1&&w(b.lastElementChild);)d.insertBefore(b.lastElementChild,d.firstChild),a++}return a===0||d.childNodes.length===0?(c.remove(),{split:!1,kind:"unsplittable"}):{split:!0,kind:Array.from(e).join("+"),stillOverflowsPx:b.scrollHeight-b.clientHeight}}function L(a,b){var c=v(a);if(!c)return 0;for(var d=0;F(c)<.6;){let f=u()[b+1];var e=a;if(!(e&&f&&e.parentNode===f.parentNode&&e.getAttribute("class")===f.getAttribute("class")&&
+!!z(e)===!!z(f)&&v(e)&&v(f)))break;for(e=v(f);e.firstChild;)c.appendChild(e.firstChild);f.remove();d++}return d}function C(a){var b=v(a);if(!b||b.scrollHeight-b.clientHeight>165)return!1;var c=r.defaultView||window,d=c.getComputedStyle(a),e=a.style.paddingTop,f=a.style.paddingBottom,g=b.style.lineHeight,k=Array.from(b.children).slice(1),h=k.map(l=>l.style.marginTop);parseFloat(d.paddingTop)>46&&(a.style.paddingTop="12mm");parseFloat(d.paddingBottom)>31&&(a.style.paddingBottom="8mm");k.forEach(l=>
+{!w(l.previousElementSibling)&&parseFloat(c.getComputedStyle(l).marginTop)>10&&(l.style.marginTop="10px")});if(t(b))return!0;d=Array.from(b.querySelectorAll("th, td"));var m=d.map(l=>[l.style.paddingTop,l.style.paddingBottom]);b.style.lineHeight="1.32";d.forEach(l=>{var n=c.getComputedStyle(l);parseFloat(n.paddingTop)>4&&(l.style.paddingTop="4px");parseFloat(n.paddingBottom)>4&&(l.style.paddingBottom="4px")});if(t(b))return!0;b.style.lineHeight=g;d.forEach((l,n)=>{l.style.paddingTop=m[n][0];l.style.paddingBottom=
+m[n][1]});a.style.paddingTop=e;a.style.paddingBottom=f;k.forEach((l,n)=>{l.style.marginTop=h[n]});return!1}async function D(){r.fonts&&r.fonts.ready&&await r.fonts.ready;await Promise.all(Array.from(r.images).map(a=>a.complete?null:new Promise(b=>{a.onload=a.onerror=b})))}function aa(){var a=0;for(let b of Array.from(r.querySelectorAll(".page-content"))){let c=b.clientWidth;if(c)for(let d of Array.from(b.querySelectorAll("table"))){let e=!1,f=()=>d.getBoundingClientRect().width>c+1||d.scrollWidth>
+c+1,g=()=>{var k=Array.from(d.querySelectorAll("th"));return k.length<3||!k.some(h=>(r.defaultView||window).getComputedStyle(h).whiteSpace==="nowrap")?!1:Array.from(d.rows[0]?d.rows[0].cells:[]).some(h=>h.getBoundingClientRect().width<130&&h.innerText.trim().length>20)};if(f()||g())d.querySelectorAll("th").forEach(k=>{k.style.whiteSpace="normal"}),e=!0;f()&&(d.querySelectorAll("td").forEach(k=>{(r.defaultView||window).getComputedStyle(k).whiteSpace==="nowrap"&&k.innerText.trim().length>12&&(k.style.whiteSpace=
+"normal")}),e=!0);f()&&(d.style.width="100%",d.style.tableLayout="fixed",d.querySelectorAll("th, td").forEach(k=>{k.style.overflowWrap="break-word";k.style.wordBreak="break-word"}),e=!0);e&&a++}}return a}async function M(a){r=a||document;await D();a=aa();var b=u();a={pagesBefore:b.length,splits:[],merged:0,tablesFitted:a,unsplittable:0,scheme:null,footersRewritten:0};if(!b.length)return a;b=T(b);a.scheme=b;var c=0;for(let f=0;f<u().length&&c<60;f++){let g=u()[f],k=v(g);if(!k)continue;t(k)&&F(k)<.6&&
+(a.merged+=L(g,f));if(t(k))continue;if(f===u().length-1&&C(g)){a.squeezed=(a.squeezed||0)+1;continue}var d=Z(g);if(d.split){c++;a.splits.push({page:f+1,kind:d.kind});if(d=u()[f+1])a.merged+=L(d,f+1);!t(k)&&C(g)&&(a.squeezed=(a.squeezed||0)+1)}else C(g)?a.squeezed=(a.squeezed||0)+1:a.unsplittable++}var e=u();e.forEach((f,g)=>{g===e.length-1?(f.style.breakAfter="auto",f.style.pageBreakAfter="auto"):(f.style.removeProperty("break-after"),f.style.removeProperty("page-break-after"))});a.pagesAfter=e.length;
+(c||a.merged)&&b&&(a.footersRewritten=U(b));return a}function N(a){for(let b of Array.from(a||[])){if(b.type===CSSRule.MEDIA_RULE){a=b.media.mediaText;let c=a.split(",").map(d=>{d=d.trim();return/^(only\s+)?print\b/i.test(d)?d.replace(/^(only\s+)?print/i,"all"):/^(only\s+)?screen\b/i.test(d)||/^not\s+print\b/i.test(d)?"not all":d}).join(", ");c!==a&&(b.media.mediaText=c)}b.cssRules&&N(b.cssRules)}}function ba(a){for(let b of Array.from(a.styleSheets)){let c;try{c=b.cssRules}catch(d){continue}N(c)}}
+async function ca(a=300,b=2E3){r=document;await D();await new Promise(c=>{function d(){clearTimeout(e);clearTimeout(f);g.disconnect();c()}var e=setTimeout(d,a),f=setTimeout(d,b),g=new MutationObserver(()=>{clearTimeout(e);e=setTimeout(d,a)});g.observe(document.documentElement,{subtree:!0,attributes:!0,attributeFilter:["src","style"]})});await D()}function da(a){r=document;var b=u();if(!b.length)return!1;var c=b[0].parentNode;if(!b.every(f=>f.parentNode===c))return!1;a=Array.from(a.querySelectorAll(".page")).filter(E);
+if(!a.length)return!1;var d=b[b.length-1].nextSibling,e=document.createDocumentFragment();for(let f of a)e.appendChild(document.importNode(f,!0));b.forEach(f=>f.remove());c.insertBefore(e,d);return!0}function ea(a){var b=a.querySelector('style[data-bard-print-reset="true"]');b||(b=a.createElement("style"),b.setAttribute("data-bard-injected","true"),b.setAttribute("data-bard-print-reset","true"),b.textContent=":where(table) { font-size: inherit; line-height: inherit; font-weight: inherit; font-style: inherit; font-variant: inherit; } :where(.page) { width: 210mm; height: 297mm; } @media print { html, body { padding: 0 !important; margin: 0 !important; border: none !important; background: none !important; } .page { margin: 0 !important; border: none !important; break-after: page; page-break-after: always; } .page:last-of-type { break-after: auto !important; page-break-after: auto !important; } }",
+(a.head||a.documentElement).appendChild(b))}function O(a){var b=Array.from(a.querySelectorAll("style")).map(e=>e.textContent||"").join("\n").match(/@page\s*\{[^}]*\bsize\s*:\s*([^;!}]+)/i);if(b){var c=b[1].trim().replace(/\s+/g," "),d=b="";/^(?:a4\s+)?landscape$/i.test(c)?(b="297mm",d="210mm"):/^(?:a4\s+)?portrait$/i.test(c)||/^a4$/i.test(c)?(b="210mm",d="297mm"):/^letter\s+landscape$/i.test(c)?(b="11in",d="8.5in"):/^letter(?:\s+portrait)?$/i.test(c)?(b="8.5in",d="11in"):(c=c.split(" "),c.length===
+2&&/^[\d.]+(mm|cm|in|pt|px)$/i.test(c[0])&&/^[\d.]+(mm|cm|in|pt|px)$/i.test(c[1])&&(b=c[0],d=c[1]));b&&d&&(c=a.querySelector('style[data-bard-page-size-sync="true"]'),c||(c=a.createElement("style"),c.setAttribute("data-bard-injected","true"),c.setAttribute("data-bard-page-size-sync","true"),(a.head||a.documentElement).appendChild(c)),c.textContent=`.page { width: ${b} !important; height: ${d} !important; }`)}}async function fa(){ea(document);O(document);var a=document.createElement("iframe");a.setAttribute("aria-hidden",
+"true");a.setAttribute("tabindex","-1");a.style.cssText="position:fixed;left:-10000px;top:0;width:794px;height:1123px;border:0;visibility:hidden;pointer-events:none;";document.body.appendChild(a);try{let b=null;try{b=a.contentDocument}catch(h){b=null}if(!b){let h=performance.now(),m=await M(document);m.ms=Math.round(performance.now()-h);m.measuredInFrame=!1;m.applied=!!(m.splits.length||m.merged||m.squeezed||m.tablesFitted);return m}let c=document.documentElement.cloneNode(!0);c.querySelectorAll("script").forEach(h=>
+h.remove());c.removeAttribute("data-bard-pagination-done");b.replaceChild(b.adoptNode(c),b.documentElement);let d=Array.from(b.querySelectorAll('link[rel="stylesheet"]'));await Promise.all(d.map(h=>h.sheet?Promise.resolve():new Promise(m=>{h.addEventListener("load",m,{once:!0});h.addEventListener("error",m,{once:!0});setTimeout(m,1500)})));ba(b);O(b);let e=b.querySelector(".page");if(e&&b.defaultView){let h=b.defaultView.getComputedStyle(e),m=Math.round(parseFloat(h.width))||794,l=Math.round(parseFloat(h.height))||
+1123;m>100&&l>100&&(a.style.width=m+"px",a.style.height=l+"px")}let f=performance.now(),g=await M(b);g.ms=Math.round(performance.now()-f);g.measuredInFrame=!0;(g.splits.length||g.merged||g.squeezed||g.tablesFitted)&&da(b)&&(g.applied=!0);r=document;let k=u();k.forEach((h,m)=>{m===k.length-1?(h.style.breakAfter="auto",h.style.pageBreakAfter="auto"):(h.style.removeProperty("break-after"),h.style.removeProperty("page-break-after"))});return g}finally{a.remove(),r=document}}async function P(){var a=document.documentElement;
+try{if(r=document,u().length){await ca();var b=await fa(),c={};for(let e of b.splits)for(let f of e.kind.split("+"))c[f]=(c[f]||0)+1;b.merged&&(c["underflow-merge"]=b.merged);var d={pagesBefore:b.pagesBefore,pagesAfter:b.pagesAfter===void 0?b.pagesBefore:b.pagesAfter,splits:b.splits.length,kinds:c,unsplittable:b.unsplittable,footerScheme:!!b.scheme,footersRewritten:b.footersRewritten,applied:!!b.applied,measuredInFrame:!!b.measuredInFrame,ms:b.ms};window.__bardPagePaginatorReport=d;console.info("[bard-page-paginator]",
+JSON.stringify(d));a.setAttribute("data-bard-pagination-done","1")}else a.setAttribute("data-bard-pagination-done","skipped")}catch(e){console.error("[bard-page-paginator] failed",e),a.setAttribute("data-bard-pagination-done","error")}}if(!window.__bardPagePaginatorStarted){window.__bardPagePaginatorStarted=!0;var r=document,X=/^H[1-6]$/,y="latn arab arabext beng deva fullwide gujr guru khmr knda laoo mlym mymr orya tamldec telu thai tibt hanidec".split(" "),x=new Map;for(let a of y){let b;try{b=
+new Intl.NumberFormat("en-u-nu-"+a,{useGrouping:!1})}catch(c){continue}for(y=0;y<=9;y++){let c=b.format(y);[...c].length!==1||x.has(c)||x.set(c,{nu:a,v:y})}}var S=/^(m{0,3})(cm|cd|d?c{0,3})(xc|xl|l?x{0,3})(ix|iv|v?i{0,3})$/i;document.readyState==="complete"?P():window.addEventListener("load",P,{once:!0})}})();
+</script><script data-bard-injected="true">
+(function() {
+  async function fetchFifeImageBlobUsingAlr(urlString) {
+    if (urlString.startsWith('blob:') || urlString.startsWith('data:')) {
+      throw new Error('Input URL is already a blob or data URL.');
+    }
+    var url = new URL(urlString, window.location.href);
+    url.searchParams.set('alr', 'yes');
+    for (var i = 0; i < 5; i++) {
+      var response = await fetch(url.toString(), {credentials: 'include'});
+      if (!response.ok) {
+        throw new Error('Fetch received not OK response: ' + response.status);
+      }
+      var contentType = response.headers.get('content-type');
+      if (!contentType || !contentType.startsWith('text/plain')) {
+        var blob = await response.blob();
+        if (blob.size > 0 && blob.type.startsWith('image/')) {
+          return blob;
+        }
+        throw new Error('Fetched blob is not a valid image.');
+      }
+      url = new URL(await response.text());
+    }
+    throw new Error('Exceeded maximum number of redirects.');
+  }
+
+  async function updateImageSourcesUsingAlr() {
+    var imgs = Array.from(document.querySelectorAll('img'));
+    await Promise.all(imgs.map(async function(img) {
+      if (img.src && img.src.includes('googleusercontent')) {
+        try {
+          var blob = await fetchFifeImageBlobUsingAlr(img.src);
+          img.src = URL.createObjectURL(blob);
+        } catch (e) {}
+      }
+    }));
+
+    var elements = document.querySelectorAll('[style*="googleusercontent"]');
+    var urlRegex = /url\((['"]?)(https?:\/\/.*?googleusercontent.*?)\1\)/;
+    await Promise.all(Array.from(elements).map(async function(el) {
+      var bg = el.style.backgroundImage;
+      var match = bg ? bg.match(urlRegex) : null;
+      if (match && match[2]) {
+        try {
+          var blob = await fetchFifeImageBlobUsingAlr(match[2]);
+          var blobUrl = URL.createObjectURL(blob);
+          el.style.backgroundImage = bg.replace(match[2], blobUrl);
+        } catch (e) {}
+      }
+    }));
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', updateImageSourcesUsingAlr);
+  } else {
+    updateImageSourcesUsingAlr();
+  }
+})();
+</script></body></html>

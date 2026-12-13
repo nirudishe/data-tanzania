@@ -1,8 +1,8 @@
 {
   "schema_version": "0.1.0",
-  "generated": "2026-12-12",
-  "note": "Controlled vocabulary for societies[], polities, dynasties and sites. Sites deliberately carry region/district only, per the no-lootable-GPS rule. Canonical id = modern endonym where one exists; colonial and German spellings are aliases.",
-  "count": 53,
+  "generated": "2026-12-13",
+  "note": "Controlled vocabulary for societies[], polities, dynasties and sites. People records carry ethnolinguistic_family, migration_wave and district-level ancestral mapping; sites deliberately carry region/district only, per the no-lootable-GPS rule. Canonical id = modern endonym where one exists; colonial and German spellings are aliases. Subgroups and dependent polities link through parent_entity or aliases rather than duplicate people rows.",
+  "count": 137,
   "entities": [
     {
       "id": "kilindi",
@@ -189,7 +189,12 @@
       "sources": [
         "lucas-1974-utani"
       ],
-      "status": "registered"
+      "status": "registered",
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "districts": [
+        "Njombe"
+      ]
     },
     {
       "id": "bondei",
@@ -207,7 +212,13 @@
       "sources": [
         "ndagala-2016"
       ],
-      "status": "registered"
+      "status": "registered",
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "districts": [
+        "Muheza",
+        "Pangani"
+      ]
     },
     {
       "id": "chagga",
@@ -228,7 +239,15 @@
         "dundas-1924"
       ],
       "status": "registered",
-      "notes": "Many small chiefdoms on Kilimanjaro; irrigation-furrow agriculture."
+      "notes": "Many small chiefdoms on Kilimanjaro; irrigation-furrow agriculture.",
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "districts": [
+        "Moshi",
+        "Hai",
+        "Rombo",
+        "Siha"
+      ]
     },
     {
       "id": "doe",
@@ -246,7 +265,13 @@
       "sources": [
         "ndagala-2016"
       ],
-      "status": "registered"
+      "status": "registered",
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "districts": [
+        "Chalinze",
+        "Bagamoyo"
+      ]
     },
     {
       "id": "fipa",
@@ -264,7 +289,13 @@
       "sources": [
         "oliver-1977-cha3-ch9"
       ],
-      "status": "registered"
+      "status": "registered",
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "districts": [
+        "Sumbawanga",
+        "Nkasi"
+      ]
     },
     {
       "id": "gogo",
@@ -285,7 +316,15 @@
         "claus-1911",
         "schaegelen-1938"
       ],
-      "status": "registered"
+      "status": "registered",
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "districts": [
+        "Chamwino",
+        "Bahi",
+        "Kongwa",
+        "Mpwapwa"
+      ]
     },
     {
       "id": "ha",
@@ -303,7 +342,14 @@
       "sources": [
         "ndagala-2016"
       ],
-      "status": "registered"
+      "status": "registered",
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "districts": [
+        "Kasulu",
+        "Kibondo",
+        "Kakonko"
+      ]
     },
     {
       "id": "hadza",
@@ -331,7 +377,13 @@
         "tucker-bryan-1956"
       ],
       "status": "registered",
-      "notes": "Forager society around Lake Eyasi; language isolate. No coordinate may be recorded for camps."
+      "notes": "Forager society around Lake Eyasi; language isolate. No coordinate may be recorded for camps.",
+      "ethnolinguistic_family": "Language Isolate",
+      "migration_wave": "indigenous-forager",
+      "districts": [
+        "Karatu",
+        "Lake Eyasi"
+      ]
     },
     {
       "id": "haya",
@@ -355,7 +407,14 @@
         "dhertefelt-1962"
       ],
       "status": "registered",
-      "notes": "Umbrella for the Buhaya kingdoms of the Kagera corridor, including Kiziba and Karagwe."
+      "notes": "Umbrella for the Buhaya kingdoms of the Kagera corridor, including Kiziba and Karagwe.",
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "districts": [
+        "Bukoba",
+        "Muleba",
+        "Missenyi"
+      ]
     },
     {
       "id": "hehe",
@@ -373,7 +432,14 @@
         "nigmann-1908"
       ],
       "status": "registered",
-      "notes": "State consolidation under Munyigumba and Mkwawa, 1870s-1890s."
+      "notes": "State consolidation under Munyigumba and Mkwawa, 1870s-1890s.",
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "districts": [
+        "Iringa",
+        "Kilolo",
+        "Mufindi"
+      ]
     },
     {
       "id": "iraqw",
@@ -392,7 +458,14 @@
       "sources": [
         "reche-1914"
       ],
-      "status": "registered"
+      "status": "registered",
+      "ethnolinguistic_family": "Cushitic",
+      "migration_wave": "southern-cushitic",
+      "districts": [
+        "Mbulu",
+        "Hanang",
+        "Babati"
+      ]
     },
     {
       "id": "kaguru",
@@ -413,7 +486,13 @@
         "beidelman-1967"
       ],
       "status": "registered",
-      "notes": "Matrilineal; documented clan-level utani by Beidelman."
+      "notes": "Matrilineal; documented clan-level utani by Beidelman.",
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "districts": [
+        "Gairo",
+        "Kilosa"
+      ]
     },
     {
       "id": "kimbu",
@@ -432,7 +511,12 @@
       "sources": [
         "shorter-1972"
       ],
-      "status": "registered"
+      "status": "registered",
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "districts": [
+        "Chunya"
+      ]
     },
     {
       "id": "kwere",
@@ -450,7 +534,13 @@
       "sources": [
         "ndagala-2016"
       ],
-      "status": "registered"
+      "status": "registered",
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "districts": [
+        "Bagamoyo",
+        "Chalinze"
+      ]
     },
     {
       "id": "luguru",
@@ -467,7 +557,13 @@
       "sources": [
         "beidelman-1967"
       ],
-      "status": "registered"
+      "status": "registered",
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "districts": [
+        "Morogoro",
+        "Mvomero"
+      ]
     },
     {
       "id": "luo",
@@ -477,7 +573,8 @@
       "endonym": "Waluo",
       "aliases": [
         "Waluo",
-        "Jaluo"
+        "Jaluo",
+        "Joluo"
       ],
       "region": [
         "Mara",
@@ -486,7 +583,14 @@
       "sources": [
         "ndagala-2016"
       ],
-      "status": "registered"
+      "status": "registered",
+      "ethnolinguistic_family": "Nilotic",
+      "migration_wave": "nilotic-ngoni",
+      "districts": [
+        "Rorya",
+        "Tarime",
+        "Musoma"
+      ]
     },
     {
       "id": "maasai",
@@ -509,7 +613,15 @@
         "huntingford-1953-south",
         "ehret-1971"
       ],
-      "status": "registered"
+      "status": "registered",
+      "ethnolinguistic_family": "Nilotic",
+      "migration_wave": "nilotic-ngoni",
+      "districts": [
+        "Ngorongoro",
+        "Monduli",
+        "Longido",
+        "Simanjiro"
+      ]
     },
     {
       "id": "makonde",
@@ -529,7 +641,14 @@
         "ndagala-2016"
       ],
       "status": "registered",
-      "notes": "Matrilineal carving and initiation traditions; linked to the Ha through labour migration utani."
+      "notes": "Matrilineal carving and initiation traditions; linked to the Ha through labour migration utani.",
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "districts": [
+        "Newala",
+        "Tandahimba",
+        "Mtwara"
+      ]
     },
     {
       "id": "makua",
@@ -549,7 +668,13 @@
         "beidelman-1967",
         "prins-1952"
       ],
-      "status": "registered"
+      "status": "registered",
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "districts": [
+        "Masasi",
+        "Newala"
+      ]
     },
     {
       "id": "matumbi",
@@ -568,7 +693,13 @@
         "beidelman-1967",
         "prins-1952"
       ],
-      "status": "registered"
+      "status": "registered",
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "districts": [
+        "Kilwa",
+        "Rufiji border"
+      ]
     },
     {
       "id": "mbunga",
@@ -586,7 +717,13 @@
       "sources": [
         "ndagala-2016"
       ],
-      "status": "registered"
+      "status": "registered",
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "districts": [
+        "Kilombero",
+        "Ulanga"
+      ]
     },
     {
       "id": "mwera",
@@ -604,7 +741,14 @@
       "sources": [
         "ndagala-2016"
       ],
-      "status": "registered"
+      "status": "registered",
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "districts": [
+        "Nachingwea",
+        "Ruangwa",
+        "Lindi"
+      ]
     },
     {
       "id": "ngindo",
@@ -622,7 +766,12 @@
       "sources": [
         "ndagala-2016"
       ],
-      "status": "registered"
+      "status": "registered",
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "districts": [
+        "Liwale"
+      ]
     },
     {
       "id": "ngoni",
@@ -645,7 +794,12 @@
         "moreau-1944"
       ],
       "status": "registered",
-      "notes": "Ngoni groups settled in southern Tanzania after the 19th-century migrations; the widest utani network in the country."
+      "notes": "Ngoni groups settled in southern Tanzania after the 19th-century migrations; the widest utani network in the country.",
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "nilotic-ngoni",
+      "districts": [
+        "Songea"
+      ]
     },
     {
       "id": "ngulu",
@@ -664,7 +818,13 @@
         "ndagala-2016",
         "beidelman-1967"
       ],
-      "status": "registered"
+      "status": "registered",
+      "districts": [
+        "Morogoro",
+        "Tanga"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion"
     },
     {
       "id": "nyakyusa",
@@ -687,7 +847,14 @@
         "fulleborn-1906"
       ],
       "status": "registered",
-      "notes": "Age-village organisation; not to be merged with Ngonde of Malawi."
+      "notes": "Age-village organisation; not to be merged with Ngonde of Malawi.",
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "districts": [
+        "Rungwe",
+        "Kyela",
+        "Busokelo"
+      ]
     },
     {
       "id": "nyambo",
@@ -705,7 +872,13 @@
       "sources": [
         "ndagala-2016"
       ],
-      "status": "registered"
+      "status": "registered",
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "districts": [
+        "Karagwe",
+        "Kyerwa"
+      ]
     },
     {
       "id": "nyamwezi",
@@ -726,7 +899,15 @@
         "oliver-1977-cha3-ch9"
       ],
       "status": "registered",
-      "notes": "Caravan trade intermediaries in the 19th century."
+      "notes": "Caravan trade intermediaries in the 19th century.",
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "districts": [
+        "Nzega",
+        "Igunga",
+        "Uyui",
+        "Urambo"
+      ]
     },
     {
       "id": "nyaturu",
@@ -736,13 +917,20 @@
       "endonym": "Wanyaturu",
       "aliases": [
         "Wanyaturu",
-        "Turumbeta"
+        "Turumbeta",
+        "Turu"
       ],
       "region": [
         "Singida"
       ],
       "sources": [],
-      "status": "registered"
+      "status": "registered",
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "districts": [
+        "Singida Urban & Rural",
+        "Ikungi"
+      ]
     },
     {
       "id": "nyiramba",
@@ -752,7 +940,9 @@
       "endonym": "Wanyiramba",
       "aliases": [
         "Wanyiramba",
-        "Niramba"
+        "Niramba",
+        "Iramba",
+        "Nilamba"
       ],
       "region": [
         "Singida",
@@ -761,7 +951,13 @@
       "sources": [
         "rigby-1968"
       ],
-      "status": "registered"
+      "status": "registered",
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "districts": [
+        "Iramba",
+        "Mkalama"
+      ]
     },
     {
       "id": "pangwa",
@@ -778,7 +974,12 @@
       "sources": [
         "ndagala-2016"
       ],
-      "status": "registered"
+      "status": "registered",
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "districts": [
+        "Ludewa"
+      ]
     },
     {
       "id": "pare",
@@ -788,7 +989,8 @@
       "endonym": "Wapare",
       "aliases": [
         "Wapare",
-        "VaPare"
+        "VaPare",
+        "Asu"
       ],
       "region": [
         "Pare",
@@ -798,7 +1000,13 @@
         "kimambo-1969"
       ],
       "status": "registered",
-      "notes": "North Pare chieftaincies: Ugweno, Usangi, Suji."
+      "notes": "North Pare chieftaincies: Ugweno, Usangi, Suji.",
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "districts": [
+        "Same",
+        "Mwanga"
+      ]
     },
     {
       "id": "pogoro",
@@ -807,7 +1015,8 @@
       "name_sw": "Wapogoro",
       "endonym": "Wapogoro",
       "aliases": [
-        "Wapogoro"
+        "Wapogoro",
+        "Pogolo"
       ],
       "region": [
         "Njombe",
@@ -816,7 +1025,13 @@
       "sources": [
         "ndagala-2016"
       ],
-      "status": "registered"
+      "status": "registered",
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "districts": [
+        "Ulanga",
+        "Malinyi"
+      ]
     },
     {
       "id": "rangi",
@@ -836,7 +1051,13 @@
       "sources": [
         "ndagala-2016"
       ],
-      "status": "registered"
+      "status": "registered",
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "districts": [
+        "Kondoa",
+        "Chemba"
+      ]
     },
     {
       "id": "sandawe",
@@ -853,7 +1074,13 @@
       ],
       "sources": [],
       "status": "registered",
-      "notes": "Click-language community; no source in the current register."
+      "notes": "Click-language community; no source in the current register.",
+      "ethnolinguistic_family": "Khoisan",
+      "migration_wave": "indigenous-forager",
+      "districts": [
+        "Chemba",
+        "Kondoa"
+      ]
     },
     {
       "id": "sangu",
@@ -871,7 +1098,13 @@
       "sources": [
         "ndagala-2016"
       ],
-      "status": "registered"
+      "status": "registered",
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "districts": [
+        "Mbarali",
+        "Usangu Plains"
+      ]
     },
     {
       "id": "shambaa",
@@ -893,7 +1126,13 @@
         "feierman-1974"
       ],
       "status": "registered",
-      "notes": "Usambara kingdom ruled by the Kilindi dynasty."
+      "notes": "Usambara kingdom ruled by the Kilindi dynasty.",
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "districts": [
+        "Lushoto",
+        "Korogwe"
+      ]
     },
     {
       "id": "sukuma",
@@ -913,7 +1152,14 @@
         "cory-1951"
       ],
       "status": "registered",
-      "notes": "Ntemi chiefship and ritual office."
+      "notes": "Ntemi chiefship and ritual office.",
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "districts": [
+        "Mwanza",
+        "Shinyanga",
+        "Geita"
+      ]
     },
     {
       "id": "sumbwa",
@@ -931,7 +1177,14 @@
       "sources": [
         "rigby-1968"
       ],
-      "status": "registered"
+      "status": "registered",
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "districts": [
+        "Bukombe",
+        "Mbogwe",
+        "Kahama"
+      ]
     },
     {
       "id": "tatoga",
@@ -943,7 +1196,8 @@
         "Watatoga",
         "Barabaig",
         "Taturu",
-        "Datooga"
+        "Datooga",
+        "Datoga"
       ],
       "region": [
         "Hanang",
@@ -955,7 +1209,12 @@
         "crazzolara-1950"
       ],
       "status": "registered",
-      "notes": "Southern Nilotic; alias set varies by district and by colonial source."
+      "notes": "Southern Nilotic; alias set varies by district and by colonial source.",
+      "ethnolinguistic_family": "Nilotic",
+      "migration_wave": "nilotic-ngoni",
+      "districts": [
+        "Hanang"
+      ]
     },
     {
       "id": "vinza",
@@ -974,7 +1233,12 @@
         "ndagala-2016"
       ],
       "status": "registered",
-      "notes": "Associated with the Uvinza salt area; keep distinct from the site entity."
+      "notes": "Associated with the Uvinza salt area; keep distinct from the site entity.",
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "districts": [
+        "Uvinza"
+      ]
     },
     {
       "id": "yao",
@@ -993,7 +1257,13 @@
       "sources": [
         "ndagala-2016"
       ],
-      "status": "registered"
+      "status": "registered",
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "districts": [
+        "Tunduru",
+        "Masasi"
+      ]
     },
     {
       "id": "zaramo",
@@ -1011,7 +1281,13 @@
       "sources": [
         "beidelman-1967"
       ],
-      "status": "registered"
+      "status": "registered",
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "districts": [
+        "Kisarawe",
+        "Mkuranga"
+      ]
     },
     {
       "id": "zigua",
@@ -1020,7 +1296,8 @@
       "name_sw": "Wazigua",
       "endonym": "Wazigua",
       "aliases": [
-        "Wazigua"
+        "Wazigua",
+        "Zigula"
       ],
       "region": [
         "Tanga",
@@ -1029,7 +1306,14 @@
       "sources": [
         "rigby-1968"
       ],
-      "status": "registered"
+      "status": "registered",
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "districts": [
+        "Handeni",
+        "Kilindi",
+        "Korogwe"
+      ]
     },
     {
       "id": "buha",
@@ -1092,7 +1376,8 @@
       "endonym": "Unyanyembe",
       "aliases": [
         "Unyanyembe",
-        "Nyamwezi confederacy"
+        "Nyamwezi confederacy",
+        "Nyanyembe"
       ],
       "region": [
         "Tabora"
@@ -1101,7 +1386,8 @@
         "roberts-1968"
       ],
       "status": "registered",
-      "notes": "19th-century Nyamwezi polity centred on Tabora."
+      "notes": "19th-century Nyamwezi polity centred on Tabora.",
+      "parent_entity": "nyamwezi"
     },
     {
       "id": "engaruka",
@@ -1158,6 +1444,1683 @@
       ],
       "status": "registered",
       "notes": "Salt springs and settlement complex. Region only: no coordinates."
+    },
+    {
+      "id": "akie",
+      "kind": "people",
+      "name_en": "Akie",
+      "name_sw": "Waakie",
+      "endonym": "Akie",
+      "aliases": [],
+      "region": [
+        "Manyara",
+        "Tanga"
+      ],
+      "districts": [
+        "Simanjiro",
+        "Kiteto"
+      ],
+      "ethnolinguistic_family": "Khoisan",
+      "migration_wave": "indigenous-forager",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "alagwa",
+      "kind": "people",
+      "name_en": "Alagwa",
+      "name_sw": "WaAlagwa",
+      "endonym": "Alagwa",
+      "aliases": [],
+      "region": [
+        "Dodoma"
+      ],
+      "districts": [
+        "Kondoa"
+      ],
+      "ethnolinguistic_family": "Cushitic",
+      "migration_wave": "southern-cushitic",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "arusha",
+      "kind": "people",
+      "name_en": "Arusha",
+      "name_sw": "WaArusha",
+      "endonym": "Arusha",
+      "aliases": [],
+      "region": [
+        "Arusha"
+      ],
+      "districts": [
+        "Arusha"
+      ],
+      "ethnolinguistic_family": "Nilotic",
+      "migration_wave": "nilotic-ngoni",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "assa",
+      "kind": "people",
+      "name_en": "Assa",
+      "name_sw": "Waassa",
+      "endonym": "Assa",
+      "aliases": [
+        "Asa"
+      ],
+      "region": [
+        "Manyara"
+      ],
+      "districts": [
+        "Kiteto"
+      ],
+      "ethnolinguistic_family": "Cushitic",
+      "migration_wave": "southern-cushitic",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "bembe",
+      "kind": "people",
+      "name_en": "Bembe",
+      "name_sw": "WaBembe",
+      "endonym": "Bembe",
+      "aliases": [],
+      "region": [
+        "Kigoma",
+        "Katavi"
+      ],
+      "districts": [
+        "Kigoma",
+        "Katavi"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "bende",
+      "kind": "people",
+      "name_en": "Bende",
+      "name_sw": "WaBende",
+      "endonym": "Bende",
+      "aliases": [],
+      "region": [
+        "Katavi"
+      ],
+      "districts": [
+        "Mpanda"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "bungu",
+      "kind": "people",
+      "name_en": "Bungu",
+      "name_sw": "WaBungu",
+      "endonym": "Bungu",
+      "aliases": [],
+      "region": [
+        "Mbeya",
+        "Songwe"
+      ],
+      "districts": [
+        "Chunya"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "burunge",
+      "kind": "people",
+      "name_en": "Burunge",
+      "name_sw": "WaBurunge",
+      "endonym": "Burunge",
+      "aliases": [],
+      "region": [
+        "Dodoma"
+      ],
+      "districts": [
+        "Kondoa"
+      ],
+      "ethnolinguistic_family": "Cushitic",
+      "migration_wave": "southern-cushitic",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "dhaiso",
+      "kind": "people",
+      "name_en": "Dhaiso",
+      "name_sw": "WaDhaiso",
+      "endonym": "Dhaiso",
+      "aliases": [],
+      "region": [
+        "Tanga"
+      ],
+      "districts": [
+        "Muheza"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "digo",
+      "kind": "people",
+      "name_en": "Digo",
+      "name_sw": "WaDigo",
+      "endonym": "Digo",
+      "aliases": [],
+      "region": [
+        "Tanga"
+      ],
+      "districts": [
+        "Tanga",
+        "Mkinga"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "goma",
+      "kind": "people",
+      "name_en": "Goma",
+      "name_sw": "WaGoma",
+      "endonym": "Goma",
+      "aliases": [],
+      "region": [
+        "Kigoma"
+      ],
+      "districts": [
+        "Kigoma-Ujiji"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "gorowa",
+      "kind": "people",
+      "name_en": "Gorowa",
+      "name_sw": "WaGorowa",
+      "endonym": "Gorowa",
+      "aliases": [],
+      "region": [
+        "Manyara",
+        "Dodoma"
+      ],
+      "districts": [
+        "Babati",
+        "Kondoa"
+      ],
+      "ethnolinguistic_family": "Cushitic",
+      "migration_wave": "southern-cushitic",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "gweno",
+      "kind": "people",
+      "name_en": "Gweno",
+      "name_sw": "WaGweno",
+      "endonym": "Gweno",
+      "aliases": [],
+      "region": [
+        "Kilimanjaro"
+      ],
+      "districts": [
+        "Mwanga",
+        "North Pare"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "hadimu",
+      "kind": "people",
+      "name_en": "Hadimu",
+      "name_sw": "Wahadimu",
+      "endonym": "Hadimu",
+      "aliases": [],
+      "region": [
+        "Zanzibar"
+      ],
+      "districts": [
+        "Unguja South & Central"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "coastal-indian-ocean",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "hangaza",
+      "kind": "people",
+      "name_en": "Hangaza",
+      "name_sw": "WaHangaza",
+      "endonym": "Hangaza",
+      "aliases": [],
+      "region": [
+        "Kagera"
+      ],
+      "districts": [
+        "Ngara"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "holoholo",
+      "kind": "people",
+      "name_en": "Holoholo",
+      "name_sw": "WaHoloholo",
+      "endonym": "Holoholo",
+      "aliases": [],
+      "region": [
+        "Kigoma"
+      ],
+      "districts": [
+        "Uvinza"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "ikizu",
+      "kind": "people",
+      "name_en": "Ikizu",
+      "name_sw": "WaIkizu",
+      "endonym": "Ikizu",
+      "aliases": [],
+      "region": [
+        "Mara"
+      ],
+      "districts": [
+        "Bunda"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "ikoma",
+      "kind": "people",
+      "name_en": "Ikoma",
+      "name_sw": "WaIkoma",
+      "endonym": "Ikoma",
+      "aliases": [],
+      "region": [
+        "Mara"
+      ],
+      "districts": [
+        "Serengeti",
+        "Butiama"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "isanzu",
+      "kind": "people",
+      "name_en": "Isanzu",
+      "name_sw": "WaIsanzu",
+      "endonym": "Isanzu",
+      "aliases": [],
+      "region": [
+        "Singida"
+      ],
+      "districts": [
+        "Mkalama"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "issenye",
+      "kind": "people",
+      "name_en": "Issenye",
+      "name_sw": "WaIssenye",
+      "endonym": "Issenye",
+      "aliases": [],
+      "region": [
+        "Mara"
+      ],
+      "districts": [
+        "Serengeti"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "jiji",
+      "kind": "people",
+      "name_en": "Jiji",
+      "name_sw": "WaJiji",
+      "endonym": "Jiji",
+      "aliases": [],
+      "region": [
+        "Kigoma"
+      ],
+      "districts": [
+        "Kigoma-Ujiji"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "jita",
+      "kind": "people",
+      "name_en": "Jita",
+      "name_sw": "WaJita",
+      "endonym": "Jita",
+      "aliases": [],
+      "region": [
+        "Mara"
+      ],
+      "districts": [
+        "Musoma",
+        "Rorya",
+        "Bunda"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "kabwa",
+      "kind": "people",
+      "name_en": "Kabwa",
+      "name_sw": "WaKabwa",
+      "endonym": "Kabwa",
+      "aliases": [],
+      "region": [
+        "Mara"
+      ],
+      "districts": [
+        "Musoma"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "kahe",
+      "kind": "people",
+      "name_en": "Kahe",
+      "name_sw": "WaKahe",
+      "endonym": "Kahe",
+      "aliases": [],
+      "region": [
+        "Kilimanjaro"
+      ],
+      "districts": [
+        "Moshi"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "kami",
+      "kind": "people",
+      "name_en": "Kami",
+      "name_sw": "WaKami",
+      "endonym": "Kami",
+      "aliases": [],
+      "region": [
+        "Morogoro",
+        "Pwani"
+      ],
+      "districts": [
+        "Kisarawe"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "kara",
+      "kind": "people",
+      "name_en": "Kara",
+      "name_sw": "Wakara",
+      "endonym": "Kara",
+      "aliases": [
+        "Regi"
+      ],
+      "region": [
+        "Mwanza"
+      ],
+      "districts": [
+        "Ukerewe",
+        "Ukara Island"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "kerewe",
+      "kind": "people",
+      "name_en": "Kerewe",
+      "name_sw": "WaKerewe",
+      "endonym": "Kerewe",
+      "aliases": [],
+      "region": [
+        "Mwanza"
+      ],
+      "districts": [
+        "Ukerewe Island"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "kinga",
+      "kind": "people",
+      "name_en": "Kinga",
+      "name_sw": "WaKinga",
+      "endonym": "Kinga",
+      "aliases": [],
+      "region": [
+        "Njombe"
+      ],
+      "districts": [
+        "Makete"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "kisi",
+      "kind": "people",
+      "name_en": "Kisi",
+      "name_sw": "WaKisi",
+      "endonym": "Kisi",
+      "aliases": [],
+      "region": [
+        "Njombe"
+      ],
+      "districts": [
+        "Ludewa",
+        "Makete"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "konongo",
+      "kind": "people",
+      "name_en": "Konongo",
+      "name_sw": "WaKonongo",
+      "endonym": "Konongo",
+      "aliases": [],
+      "region": [
+        "Katavi",
+        "Tabora"
+      ],
+      "districts": [
+        "Mpanda"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "kuria",
+      "kind": "people",
+      "name_en": "Kuria",
+      "name_sw": "WaKuria",
+      "endonym": "Kuria",
+      "aliases": [],
+      "region": [
+        "Mara"
+      ],
+      "districts": [
+        "Tarime",
+        "Rorya"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "kutu",
+      "kind": "people",
+      "name_en": "Kutu",
+      "name_sw": "WaKutu",
+      "endonym": "Kutu",
+      "aliases": [],
+      "region": [
+        "Morogoro"
+      ],
+      "districts": [
+        "Morogoro Rural"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "kwadza",
+      "kind": "people",
+      "name_en": "Kw'adza",
+      "name_sw": "WaKw'adza",
+      "endonym": "Kw'adza",
+      "aliases": [],
+      "region": [
+        "Manyara"
+      ],
+      "districts": [
+        "Mbulu"
+      ],
+      "ethnolinguistic_family": "Cushitic",
+      "migration_wave": "southern-cushitic",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "kwaya",
+      "kind": "people",
+      "name_en": "Kwaya",
+      "name_sw": "WaKwaya",
+      "endonym": "Kwaya",
+      "aliases": [],
+      "region": [
+        "Mara"
+      ],
+      "districts": [
+        "Musoma Rural"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "lambya",
+      "kind": "people",
+      "name_en": "Lambya",
+      "name_sw": "WaLambya",
+      "endonym": "Lambya",
+      "aliases": [],
+      "region": [
+        "Songwe"
+      ],
+      "districts": [
+        "Ileje",
+        "Momba"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "lungu",
+      "kind": "people",
+      "name_en": "Lungu",
+      "name_sw": "WaLungu",
+      "endonym": "Lungu",
+      "aliases": [],
+      "region": [
+        "Rukwa"
+      ],
+      "districts": [
+        "Kalambo"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "machinga",
+      "kind": "people",
+      "name_en": "Machinga",
+      "name_sw": "WaMachinga",
+      "endonym": "Machinga",
+      "aliases": [],
+      "region": [
+        "Lindi"
+      ],
+      "districts": [
+        "Kilwa",
+        "Lindi"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "magoma",
+      "kind": "people",
+      "name_en": "Magoma",
+      "name_sw": "WaMagoma",
+      "endonym": "Magoma",
+      "aliases": [],
+      "region": [
+        "Njombe"
+      ],
+      "districts": [
+        "Makete"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "mahanji",
+      "kind": "people",
+      "name_en": "Mahanji",
+      "name_sw": "WaMahanji",
+      "endonym": "Mahanji",
+      "aliases": [],
+      "region": [
+        "Njombe"
+      ],
+      "districts": [
+        "Makete"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "malila",
+      "kind": "people",
+      "name_en": "Malila",
+      "name_sw": "WaMalila",
+      "endonym": "Malila",
+      "aliases": [],
+      "region": [
+        "Mbeya",
+        "Songwe"
+      ],
+      "districts": [
+        "Mbeya Rural",
+        "Momba"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "mambwe",
+      "kind": "people",
+      "name_en": "Mambwe",
+      "name_sw": "WaMambwe",
+      "endonym": "Mambwe",
+      "aliases": [],
+      "region": [
+        "Rukwa"
+      ],
+      "districts": [
+        "Kalambo"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "manda",
+      "kind": "people",
+      "name_en": "Manda",
+      "name_sw": "WaManda",
+      "endonym": "Manda",
+      "aliases": [],
+      "region": [
+        "Njombe",
+        "Ruvuma"
+      ],
+      "districts": [
+        "Ludewa"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "manyema",
+      "kind": "people",
+      "name_en": "Manyema",
+      "name_sw": "WaManyema",
+      "endonym": "Manyema",
+      "aliases": [],
+      "region": [
+        "Kigoma"
+      ],
+      "districts": [
+        "Kigoma-Ujiji"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "matengo",
+      "kind": "people",
+      "name_en": "Matengo",
+      "name_sw": "WaMatengo",
+      "endonym": "Matengo",
+      "aliases": [],
+      "region": [
+        "Ruvuma"
+      ],
+      "districts": [
+        "Mbinga",
+        "Nyasa"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "maviha",
+      "kind": "people",
+      "name_en": "Maviha",
+      "name_sw": "WaMaviha",
+      "endonym": "Maviha",
+      "aliases": [],
+      "region": [
+        "Mtwara"
+      ],
+      "districts": [
+        "Mtwara"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "mbugu",
+      "kind": "people",
+      "name_en": "Mbugu",
+      "name_sw": "Wambugu",
+      "endonym": "Mbugu",
+      "aliases": [
+        "Ma'a"
+      ],
+      "region": [
+        "Tanga"
+      ],
+      "districts": [
+        "Lushoto",
+        "Usambara Mountains"
+      ],
+      "ethnolinguistic_family": "Mixed Bantu-Cushitic",
+      "migration_wave": "southern-cushitic",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "mbugwe",
+      "kind": "people",
+      "name_en": "Mbugwe",
+      "name_sw": "WaMbugwe",
+      "endonym": "Mbugwe",
+      "aliases": [],
+      "region": [
+        "Manyara"
+      ],
+      "districts": [
+        "Babati"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "meru",
+      "kind": "people",
+      "name_en": "Meru",
+      "name_sw": "Wameru",
+      "endonym": "Meru",
+      "aliases": [
+        "Rwa"
+      ],
+      "region": [
+        "Arusha"
+      ],
+      "districts": [
+        "Meru"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "mosiro",
+      "kind": "people",
+      "name_en": "Mosiro",
+      "name_sw": "WaMosiro",
+      "endonym": "Mosiro",
+      "aliases": [],
+      "region": [
+        "Manyara"
+      ],
+      "districts": [
+        "Simanjiro"
+      ],
+      "ethnolinguistic_family": "Nilotic",
+      "migration_wave": "nilotic-ngoni",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "mpoto",
+      "kind": "people",
+      "name_en": "Mpoto",
+      "name_sw": "WaMpoto",
+      "endonym": "Mpoto",
+      "aliases": [],
+      "region": [
+        "Ruvuma"
+      ],
+      "districts": [
+        "Nyasa",
+        "Lake Nyasa shore"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "mwanga",
+      "kind": "people",
+      "name_en": "Mwanga",
+      "name_sw": "Wamwanga",
+      "endonym": "Mwanga",
+      "aliases": [
+        "Namwanga",
+        "Nyamwanga"
+      ],
+      "region": [
+        "Songwe"
+      ],
+      "districts": [
+        "Momba",
+        "Tunduma"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "nata",
+      "kind": "people",
+      "name_en": "Nata",
+      "name_sw": "WaNata",
+      "endonym": "Nata",
+      "aliases": [],
+      "region": [
+        "Mara"
+      ],
+      "districts": [
+        "Serengeti"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "ndali",
+      "kind": "people",
+      "name_en": "Ndali",
+      "name_sw": "WaNdali",
+      "endonym": "Ndali",
+      "aliases": [],
+      "region": [
+        "Songwe"
+      ],
+      "districts": [
+        "Ileje"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "ndamba",
+      "kind": "people",
+      "name_en": "Ndamba",
+      "name_sw": "WaNdamba",
+      "endonym": "Ndamba",
+      "aliases": [],
+      "region": [
+        "Morogoro"
+      ],
+      "districts": [
+        "Kilombero"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "ndendeule",
+      "kind": "people",
+      "name_en": "Ndendeule",
+      "name_sw": "WaNdendeule",
+      "endonym": "Ndendeule",
+      "aliases": [],
+      "region": [
+        "Ruvuma"
+      ],
+      "districts": [
+        "Namtumbo",
+        "Songea"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "ndengereko",
+      "kind": "people",
+      "name_en": "Ndengereko",
+      "name_sw": "WaNdengereko",
+      "endonym": "Ndengereko",
+      "aliases": [],
+      "region": [
+        "Pwani",
+        "Dar es Salaam"
+      ],
+      "districts": [
+        "Rufiji",
+        "Mkuranga"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "ndonde",
+      "kind": "people",
+      "name_en": "Ndonde",
+      "name_sw": "WaNdonde",
+      "endonym": "Ndonde",
+      "aliases": [],
+      "region": [
+        "Lindi"
+      ],
+      "districts": [
+        "Nachingwea",
+        "Liwale"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "ngasa",
+      "kind": "people",
+      "name_en": "Ngasa",
+      "name_sw": "WaNgasa",
+      "endonym": "Ngasa",
+      "aliases": [
+        "Ongamo"
+      ],
+      "region": [
+        "Kilimanjaro"
+      ],
+      "districts": [
+        "Rombo"
+      ],
+      "ethnolinguistic_family": "Nilotic",
+      "migration_wave": "nilotic-ngoni",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "ngurimi",
+      "kind": "people",
+      "name_en": "Ngurimi",
+      "name_sw": "WaNgurimi",
+      "endonym": "Ngurimi",
+      "aliases": [],
+      "region": [
+        "Mara"
+      ],
+      "districts": [
+        "Serengeti"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "nindi",
+      "kind": "people",
+      "name_en": "Nindi",
+      "name_sw": "WaNindi",
+      "endonym": "Nindi",
+      "aliases": [],
+      "region": [
+        "Ruvuma"
+      ],
+      "districts": [
+        "Mbinga"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "nyiha",
+      "kind": "people",
+      "name_en": "Nyiha",
+      "name_sw": "WaNyiha",
+      "endonym": "Nyiha",
+      "aliases": [],
+      "region": [
+        "Songwe",
+        "Mbeya"
+      ],
+      "districts": [
+        "Mbozi"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "parakuyo",
+      "kind": "people",
+      "name_en": "Parakuyo",
+      "name_sw": "WaParakuyo",
+      "endonym": "Parakuyo",
+      "aliases": [
+        "Kwavi"
+      ],
+      "region": [
+        "Morogoro",
+        "Pwani",
+        "Tanga",
+        "Iringa"
+      ],
+      "districts": [
+        "Morogoro",
+        "Pwani",
+        "Tanga",
+        "Iringa"
+      ],
+      "ethnolinguistic_family": "Nilotic",
+      "migration_wave": "nilotic-ngoni",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "pimbwe",
+      "kind": "people",
+      "name_en": "Pimbwe",
+      "name_sw": "WaPimbwe",
+      "endonym": "Pimbwe",
+      "aliases": [],
+      "region": [
+        "Katavi"
+      ],
+      "districts": [
+        "Mlele"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "rufiji",
+      "kind": "people",
+      "name_en": "Rufiji",
+      "name_sw": "WaRufiji",
+      "endonym": "Rufiji",
+      "aliases": [],
+      "region": [
+        "Pwani"
+      ],
+      "districts": [
+        "Rufiji"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "rungwa",
+      "kind": "people",
+      "name_en": "Rungwa",
+      "name_sw": "WaRungwa",
+      "endonym": "Rungwa",
+      "aliases": [],
+      "region": [
+        "Katavi",
+        "Rukwa"
+      ],
+      "districts": [
+        "Katavi",
+        "Rukwa"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "safwa",
+      "kind": "people",
+      "name_en": "Safwa",
+      "name_sw": "WaSafwa",
+      "endonym": "Safwa",
+      "aliases": [],
+      "region": [
+        "Mbeya"
+      ],
+      "districts": [
+        "Mbeya Rural & Urban"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "sagara",
+      "kind": "people",
+      "name_en": "Sagara",
+      "name_sw": "WaSagara",
+      "endonym": "Sagara",
+      "aliases": [],
+      "region": [
+        "Morogoro",
+        "Dodoma"
+      ],
+      "districts": [
+        "Kilosa"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "segeju",
+      "kind": "people",
+      "name_en": "Segeju",
+      "name_sw": "WaSegeju",
+      "endonym": "Segeju",
+      "aliases": [],
+      "region": [
+        "Tanga"
+      ],
+      "districts": [
+        "Tanga",
+        "Mkinga"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "shirazi",
+      "kind": "people",
+      "name_en": "Shirazi",
+      "name_sw": "Washirazi",
+      "endonym": "Shirazi",
+      "aliases": [],
+      "region": [
+        "Zanzibar",
+        "Coastal Regions"
+      ],
+      "districts": [
+        "Zanzibar",
+        "Coastal Regions"
+      ],
+      "ethnolinguistic_family": "Afro-Persian / Bantu",
+      "migration_wave": "coastal-indian-ocean",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "shubi",
+      "kind": "people",
+      "name_en": "Shubi",
+      "name_sw": "WaShubi",
+      "endonym": "Shubi",
+      "aliases": [],
+      "region": [
+        "Kagera"
+      ],
+      "districts": [
+        "Ngara",
+        "Biharamulo"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "sizaki",
+      "kind": "people",
+      "name_en": "Sizaki",
+      "name_sw": "WaSizaki",
+      "endonym": "Sizaki",
+      "aliases": [],
+      "region": [
+        "Mara"
+      ],
+      "districts": [
+        "Bunda"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "sonjo",
+      "kind": "people",
+      "name_en": "Sonjo",
+      "name_sw": "Wasonjo",
+      "endonym": "Sonjo",
+      "aliases": [
+        "Temi"
+      ],
+      "region": [
+        "Arusha"
+      ],
+      "districts": [
+        "Ngorongoro",
+        "Sale"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "suba",
+      "kind": "people",
+      "name_en": "Suba",
+      "name_sw": "WaSuba",
+      "endonym": "Suba",
+      "aliases": [],
+      "region": [
+        "Mara"
+      ],
+      "districts": [
+        "Rorya",
+        "Tarime"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "swahili",
+      "kind": "people",
+      "name_en": "Swahili",
+      "name_sw": "Waswahili",
+      "endonym": "Swahili",
+      "aliases": [],
+      "region": [
+        "Zanzibar",
+        "Dar es Salaam",
+        "Pwani",
+        "Tanga",
+        "Lindi",
+        "Mtwara"
+      ],
+      "districts": [
+        "Zanzibar",
+        "Dar es Salaam",
+        "Pwani",
+        "Tanga",
+        "Lindi",
+        "Mtwara"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "coastal-indian-ocean",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "taveta",
+      "kind": "people",
+      "name_en": "Taveta",
+      "name_sw": "WaTaveta",
+      "endonym": "Taveta",
+      "aliases": [],
+      "region": [
+        "Kilimanjaro"
+      ],
+      "districts": [
+        "Moshi",
+        "Kenya border"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "tongwe",
+      "kind": "people",
+      "name_en": "Tongwe",
+      "name_sw": "WaTongwe",
+      "endonym": "Tongwe",
+      "aliases": [],
+      "region": [
+        "Kigoma",
+        "Katavi"
+      ],
+      "districts": [
+        "Uvinza"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "tumbatu",
+      "kind": "people",
+      "name_en": "Tumbatu",
+      "name_sw": "Watumbatu",
+      "endonym": "Tumbatu",
+      "aliases": [],
+      "region": [
+        "Zanzibar"
+      ],
+      "districts": [
+        "Tumbatu Island & Unguja North"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "coastal-indian-ocean",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "tumbuka",
+      "kind": "people",
+      "name_en": "Tumbuka",
+      "name_sw": "WaTumbuka",
+      "endonym": "Tumbuka",
+      "aliases": [],
+      "region": [
+        "Ruvuma",
+        "Mbeya"
+      ],
+      "districts": [
+        "Ruvuma",
+        "Mbeya"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "vidunda",
+      "kind": "people",
+      "name_en": "Vidunda",
+      "name_sw": "WaVidunda",
+      "endonym": "Vidunda",
+      "aliases": [],
+      "region": [
+        "Morogoro"
+      ],
+      "districts": [
+        "Kilosa"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "wanda",
+      "kind": "people",
+      "name_en": "Wanda",
+      "name_sw": "WaWanda",
+      "endonym": "Wanda",
+      "aliases": [],
+      "region": [
+        "Songwe"
+      ],
+      "districts": [
+        "Momba",
+        "Lake Rukwa"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "wanji",
+      "kind": "people",
+      "name_en": "Wanji",
+      "name_sw": "WaWanji",
+      "endonym": "Wanji",
+      "aliases": [],
+      "region": [
+        "Njombe"
+      ],
+      "districts": [
+        "Makete"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "zanaki",
+      "kind": "people",
+      "name_en": "Zanaki",
+      "name_sw": "Wazanaki",
+      "endonym": "Zanaki",
+      "aliases": [],
+      "region": [
+        "Mara"
+      ],
+      "districts": [
+        "Butiama"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "zinza",
+      "kind": "people",
+      "name_en": "Zinza",
+      "name_sw": "WaZinza",
+      "endonym": "Zinza",
+      "aliases": [],
+      "region": [
+        "Geita",
+        "Mwanza"
+      ],
+      "districts": [
+        "Geita",
+        "Chato",
+        "Sengerema"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
+    },
+    {
+      "id": "zyoba",
+      "kind": "people",
+      "name_en": "Zyoba",
+      "name_sw": "WaZyoba",
+      "endonym": "Zyoba",
+      "aliases": [],
+      "region": [
+        "Kigoma"
+      ],
+      "districts": [
+        "Kigoma"
+      ],
+      "ethnolinguistic_family": "Bantu",
+      "migration_wave": "bantu-expansion",
+      "sources": [],
+      "status": "registered",
+      "notes": "Registered from the Directory of Tanzanian Ethnic Groups & Ancestral Origins; awaits a verified entry or source-register record."
     }
   ]
 }
