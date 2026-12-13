@@ -93,6 +93,47 @@
             "retired"
           ]
         },
+        "ethnolinguistic_family": {
+          "type": "string",
+          "description": "Broad linguistic/ancestral family used for coverage and feed matching. Optional and backward-compatible.",
+          "enum": [
+            "Bantu",
+            "Cushitic",
+            "Nilotic",
+            "Khoisan",
+            "Language Isolate",
+            "Mixed Bantu-Cushitic",
+            "Afro-Persian / Bantu",
+            "Unknown"
+          ]
+        },
+        "migration_wave": {
+          "type": "string",
+          "description": "Long-run settlement wave associated with the society. Optional and backward-compatible.",
+          "enum": [
+            "indigenous-forager",
+            "southern-cushitic",
+            "bantu-expansion",
+            "nilotic-ngoni",
+            "coastal-indian-ocean",
+            "unknown"
+          ]
+        },
+        "districts": {
+          "type": "array",
+          "description": "District-level ancestral mapping. Never coordinates or camp locations; respects the no-lootable-GPS rule.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "parent_entity": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Optional parent entity id for a subgroup, chiefdom or dependent polity. Does not flatten the child record into the parent.",
+          "pattern": "^[a-z0-9-]+$"
+        },
         "notes": {
           "type": "string"
         },

@@ -1,0 +1,12 @@
+# Generated build artifacts (rebuilt in CI)
+dist/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db

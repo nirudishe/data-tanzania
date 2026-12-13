@@ -1,11 +1,7 @@
-name: Validate Historical Entries
+name: Validate and build data
 
 on:
   pull_request:
-    paths:
-      - "pillars/**/*.md"
-      - "schema/**"
-      - "scripts/**"
   push:
     branches: [main]
 
@@ -21,5 +17,54 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Run Nirudishe entry validator
+      - name: Validate sources, entities and entries
         run: python3 scripts/validate_entries.py
+
+      - name: Build SQLite, coverage and feed graph
+        run: python3 scripts/build_dataset.py
+
+      - name: Verify generated artifacts
+        run: |
+          test -s dist/nirudishe.sqlite
+          test -s dist/coverage.json
+          test -s dist/feed_graph.json
+          test -s COVERAGE.md
+          python3 - <<'PY'
+          import json
+          import sqlite3
+
+          with open("dist/coverage.json", encoding="utf-8") as handle:
+              coverage = json.load(handle)
+          with open("dist/feed_graph.json", encoding="utf-8") as handle:
+              graph = json.load(handle)
+
+          connection = sqlite3.connect("file:dist/nirudishe.sqlite?mode=ro", uri=True)
+          tables = {
+              row[0]
+              for row in connection.execute(
+                  "SELECT name FROM sqlite_master WHERE type IN ('table','view')"
+              )
+          }
+          connection.close()
+
+          expected = {"entries", "entities", "sources", "utani_pairs", "entries_fts"}
+          missing = expected - tables
+          if missing:
+              raise SystemExit(f"SQLite is missing tables: {sorted(missing)}")
+          if not coverage.get("matrix"):
+              raise SystemExit("coverage.json has no matrix")
+          if not graph.get("nodes"):
+              raise SystemExit("feed_graph.json has no nodes")
+          print(
+              f"Artifacts OK: {len(coverage['matrix'])} societies, "
+              f"{len(graph['nodes'])} feed nodes, {len(graph['edges'])} edges"
+          )
+          PY
+
+      - name: Upload build artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: nirudishe-dist
+          path: dist/
+          if-no-files-found: error
+          retention-days: 14
