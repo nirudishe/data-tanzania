@@ -33,6 +33,7 @@
 ### C. Specific Archival & Archaeological Leads to Follow Up
 - [ ] Locate and extract the **June 1908 *Missions-Blätter der St. Benediktus-Genossenschaft*** primary report on the **Chanzi** oracle above the Kilombero (cited in Iliffe 1979, pp. 30, 208).
 - [ ] Track Chami's post-1994 publications (e.g., Juani/Mafia, Rufiji Delta, Limbo/Kwale follow-ups) to check whether the *Rhapta* / River Luhute (Rufute) and Kiwangwa Late Stone Age escarpment leads were later excavated.
+- [x] Audit every entry that cites `iliffe-1979` against the book (`docs/source-audits/iliffe-1979-audit.md`).
 - [ ] Audit `status: seed` entries from the original repo snapshot and upgrade them to `active-research` once verified against primary sources (`provenance: fetched`).
 
 ### D. Repository & Sync Hygiene
