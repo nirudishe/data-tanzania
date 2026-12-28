@@ -270,8 +270,29 @@ The AD 630 and AD 956 dates come from this repository's entries based on Chami (
 | Sandawe borrowing from Nyaturu; Tatoga rain clan | 6–9 | 9 | Supported | Cite 9 |
 | "Missing thousand years" quoted as Iliffe's phrase | 7 | 7 | Not in source | Replaced with his own words |
 
+## Entry: precolonial-ecological-identities-vs-colonial-tribes
+
+**File:** `pillars/09-language-oral-archives/precolonial-ecological-identities-vs-colonial-tribes.md`
+**Audited:** 2026-12-28
+**Result:** passed. The corrections below were applied on 2026-12-28.
+
+| Claim | Cited | Found | Verdict | Correction |
+| :--- | :--- | :--- | :--- | :--- |
+| Early nineteenth-century Tanganyika was not made up of discrete tribes | 8–10, 318 | 8–9, 318 | Supported | Iliffe's exception for pastoralists (p. 20) added |
+| Names described ecology or direction | 9 | 9 | Overstated | True of the east. In the west most names were political or directional. Both now stated |
+| Shambaa, Bondei; Ngulu, Kaguru, Luguru, Vidunda | 9 | 9 | Supported | The botanical phrase is credited to Feierman. "Highlanders" added |
+| Tribes built by "colonial administrators and local intermediaries" for taxation | 318–341 | 318, 324 | Overstated | Iliffe gives Africans a central part: "Africans built tribes to belong to". The taxation motive is not stated and is removed |
+| Frontier settlement; Makonde, Ngindo, Ndendeule, Bende; 1616 traveller | 8 | 8 | Supported | "Sparsely populated" becomes "virtually uninhabited" |
+| Slow mingling rather than mass migration | 8–9 | 8–9 | Supported | Iliffe says great migrations were possible but rare |
+| Hehe, Nyamwezi and Shambaa identities | 318 | 318 | Supported | "Coastal" strangers removed. Not in source |
+| Travel taught northerners they were called Sukuma | 318 | 9 | Wrong page | The name is explained on p. 9 as "northerners", with no link to travel |
+| Indirect Rule "required" every African to belong to one tribe | 318–341 | 323 | Overstated | Administrators "believed" it, and many knew it did not fit |
+| Fluid identities enabled *utani* alliances and shared ritual landscapes | none | 10 | Uncited | Replaced with Iliffe's example of Turu becoming Sandawe |
+| Every registered society has an `identity_note` | none | n/a | Overstated | The field exists but is not filled for every society |
+| `year_start: 1600`, `year_end: 1935` | none | 8, 324 | Not in source | 1800 to 1945. Iliffe's account opens around 1800 and describes twenty years of reorganisation after 1925 |
+
+Pages 325–341 were searched, not read in full. The entry now cites pp. 318 and 323–325 instead of the whole chapter.
+
 ## Entries awaiting audit
 
-These cite `iliffe-1979` and stay at `seed` until audited:
-
-- `precolonial-ecological-identities-vs-colonial-tribes`
+None. Every entry that cited `iliffe-1979` on 2026-12-28 has been audited. List any new entry here until it is checked.
