@@ -8,7 +8,7 @@
 
 Each entry that cites `iliffe-1979` is checked claim by claim against the printed page. Page numbers are those printed in the book.
 
-An entry citing `iliffe-1979` stays at `status: seed` until it has its own section below, headed `## Entry: <entry id>`, and the corrections in that section have been applied.
+An entry citing `iliffe-1979` stays at `status: seed` until it has its own section below, headed `## Entry: <entry id>`, and the corrections in that section have been applied. The section then records `**Result:** passed`, which the validator checks.
 
 **Verdicts:** *Supported* means the cited page says it. *Wrong page* means the book says it elsewhere. *Overstated* means the entry claims more than the book does. *Not in source* means no support was found on the pages cited. *Uncited* means the entry does not attribute the claim to the book.
 

@@ -41,6 +41,7 @@ source_ids:
 - `societies` must use ids from `taxonomy/entities.json`.
 - `institutions` must use ids of `kind: institution` from `taxonomy/entities.json`.
 - An entry whose provenance includes `model-recall` may never be promoted to `peer-reviewed` or `living`; the validator rejects it.
+- An entry citing `iliffe-1979` stays at `seed` until `docs/source-audits/iliffe-1979-audit.md` records that it passed; the validator rejects it otherwise.
 
 ## Continuous Development Lifecycle
 Every entry carries a `status` field so readers and researchers always know how mature a record is:
