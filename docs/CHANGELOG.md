@@ -1,5 +1,10 @@
 # Changelog — `nirudishe/data-tanzania`
 
+## [Iliffe (1979) audit] - 2026-12-28
+- Started `docs/source-audits/iliffe-1979-audit.md`, which checks each entry's claims against the printed page.
+- Returned the 11 entries that cite `iliffe-1979` and have not been audited to `status: seed`.
+- Added the `consulted-copy` access value for in-copyright works checked against a copy that is not stored here.
+
 ## [Step 2 — GitHub becomes the master copy] - 2026-12-28
 - Merged the Drive release of 2026-12-16 (Step 1 and Step 2 batches 1–3) with the ethnographic-directory work already on `main` (#3). The two had diverged since batch 2 (utani).
 - `taxonomy/entities.json`: merged field by field to 144 entities. `mwanga` and `nyamwanga` were the same people and are now one record, `nyamwanga`.

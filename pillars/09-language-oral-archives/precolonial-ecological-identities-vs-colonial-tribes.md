@@ -23,7 +23,7 @@ societies:
 era_label: "Pre-1800 through 1930s CE (Historiographical & Oral-Archive Framework)"
 year_start: 1600
 year_end: 1935
-status: active-research
+status: seed
 evidence_tiers:
   - secondary-synthesis
   - linguistic
@@ -37,7 +37,7 @@ development_themes:
 provenance: fetched
 source_ids:
   - iliffe-1979
-last_updated: "2026-12-16"
+last_updated: "2026-12-28"
 ---
 
 ## Overview (English)

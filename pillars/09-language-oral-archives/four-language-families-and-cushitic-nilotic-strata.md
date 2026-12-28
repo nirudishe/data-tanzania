@@ -22,7 +22,7 @@ societies:
 era_label: "Late Stone Age through 1st millennium CE"
 year_start: -2000
 year_end: 1000
-status: active-research
+status: seed
 evidence_tiers:
   - linguistic
   - secondary-synthesis
@@ -36,7 +36,7 @@ development_themes:
 provenance: fetched
 source_ids:
   - iliffe-1979
-last_updated: "2026-12-16"
+last_updated: "2026-12-28"
 ---
 
 ## Overview (English)

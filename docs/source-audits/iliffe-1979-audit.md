@@ -1,0 +1,58 @@
+# Source audit: Iliffe, *A Modern History of Tanganyika* (1979)
+
+**Register id:** `iliffe-1979`
+**Copy consulted:** complete 632-page scan with a text layer. The book is in copyright, so the copy is not stored in this repository.
+**Audit started:** 2026-12-28
+
+## How this audit works
+
+Each entry that cites `iliffe-1979` is checked claim by claim against the printed page. Page numbers are those printed in the book.
+
+An entry citing `iliffe-1979` stays at `status: seed` until it has its own section below, headed `## Entry: <entry id>`, and the corrections in that section have been applied.
+
+**Verdicts:** *Supported* means the cited page says it. *Wrong page* means the book says it elsewhere. *Overstated* means the entry claims more than the book does. *Not in source* means no support was found on the pages cited.
+
+## Entry: chanzi-kolelo-tiita-and-lwembe-territorial-shrines
+
+**File:** `pillars/04-spirituality/chanzi-kolelo-tiita-and-lwembe-territorial-shrines.md`
+**Audited:** 2026-12-28
+**Result:** passes once the corrections below are applied.
+
+| Claim | Cited | Found | Verdict | Correction |
+| :--- | :--- | :--- | :--- | :--- |
+| Four groups of territorial shrines served everyone in their region whatever their ethnic identity | 29–30 | 29–30 | Overstated | "at least four" becomes "four" |
+| Shrines "may be very old indeed" and are "much in need of research" | 29 | 29 | Supported | None |
+| `year_start: 1500` | none | none | Not in source | `null`. The book says only that the shrines existed in the nineteenth century and may be much older |
+| Tiita was the most northerly shrine and combined rainmaking with a god symbolised by the sun | 29 | 29 | Supported | None |
+| Kibesa, Uluguru and Ngulu shrines; Bokero and Kolelo; black beasts; resident medium | 29 | 29 | Supported | None |
+| Chanzi, "the beginner", was associated with underground water movement | 30 | 30 | Overstated | Restore Iliffe's "apparently" |
+| Chanzi operated "similarly to Kolelo" | 30 | 30 | Not in source | Remove. Iliffe compares some Lake Nyasa shrines to Chanzi's or Kolelo's, not Chanzi's to Kolelo's |
+| Kinga priests at Lwembe claimed to antedate the Kinga chiefs, helped select chiefs and collected tribute | 30 | 30 | Supported | None |
+| Mkwawa destroyed the priestly clan of the Chanzi oracle | 82 | 82 | Supported | None |
+| Bokero/Kolelo cult and the Maji Maji rising | 168–170, 203 | 169–170, 204 | Wrong page | Cite 169–170, 204. Page 168 covers the outbreak and does not mention the cult |
+| Nyakyusa and Kinga leaders met at Lwembe in 1897 | 203, 207 | 204 | Wrong page | Cite 204 |
+| Medicine from Tiita and Gidamausa of Dongobesh; Nyiramba, Mbugwe and Nyaturu rising of 1908 | 203, 207 | 204 | Wrong page | Cite 204. Iliffe gives the date as eleven years after 1897 |
+| The rising came "before" the Tiita shrine ceased to "sing" | 203, 207 | 208 | Overstated | Cite 208 and remove "before". Iliffe does not date the violation or link it to the rising |
+| Mkwawa's fall made Chanzi's shrine again a place of pilgrimage | 207–208 | 207–208 | Supported | None |
+| Lwembe's priest died shortly before 1914 and no successor could be compelled to accept seclusion | 203, 207 | 208 | Wrong page | Cite 208 |
+| Overview (English and Kiswahili): later resistance to German rule | 203 | 204 | Wrong page | Cite 204 |
+| Ch. 2 title given as "Religious and intellectual life" | n/a | Contents | Not in source | Ch. 2 "Tanganyika in 1800", section "The problem of evil" |
+| Ch. 7 title given as "Indigenous religions" | n/a | Contents | Overstated | That is a section. Ch. 7 is "Religious and cultural change before 1914" |
+
+Ch. 6, "The Maji Maji rebellion, 1905–7", is cited in the text but missing from the entry's Sources section. Add it with pp. 169–170.
+
+## Entries awaiting audit
+
+These cite `iliffe-1979` and stay at `seed` until audited:
+
+- `mbegha-and-kimweri-usambara`
+- `mirambo-of-urambo`
+- `nyungu-ya-mawe-ukimbu`
+- `ugweno-shana-suya-founders`
+- `precolonial-agriculture-and-crafts`
+- `creator-and-rain-shrines`
+- `kubandwa-buswezi-spirit-cults`
+- `sandawe-simbo-and-ancient-spirit-possession`
+- `kilwa-kisiwani-swahili-stone-towns`
+- `four-language-families-and-cushitic-nilotic-strata`
+- `precolonial-ecological-identities-vs-colonial-tribes`

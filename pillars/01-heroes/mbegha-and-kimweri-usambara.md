@@ -13,7 +13,7 @@ societies:
 era_label: "18th Century through 1862 CE"
 year_start: 1740
 year_end: 1869
-status: active-research
+status: seed
 evidence_tiers:
   - secondary-synthesis
   - oral-tradition
@@ -27,7 +27,7 @@ provenance: fetched
 source_ids:
   - iliffe-1979
   - feierman-1974
-last_updated: "2026-12-13"
+last_updated: "2026-12-28"
 ---
 
 ## Overview (English)
