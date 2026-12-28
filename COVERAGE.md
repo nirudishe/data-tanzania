@@ -2,12 +2,12 @@
 
 # Coverage Matrix
 
-Generated: **2026-12-13**
+Generated: **2026-12-28**
 
-- Entries: **26**
+- Entries: **45**
 - Registered societies (people, polities, dynasties): **133**
-- Societies with no entry in any pillar: **109**
-- Open archaeology leads: **4**
+- Societies with no entry in any pillar: **79**
+- Open archaeology leads: **22**
 
 ## Underrepresented groups
 
@@ -17,39 +17,42 @@ The matrix tracks the full register, not only the groups that already have entri
 
 | Family | Societies | With >=1 entry | Pillar mentions | Priority |
 | :--- | ---: | ---: | ---: | :---: |
-| Afro-Persian / Bantu | 1 | 0 | 0 | yes |
-| Bantu | 110 | 15 | 21 |  |
-| Cushitic | 6 | 1 | 1 | yes |
-| Khoisan | 2 | 1 | 1 | yes |
-| Language Isolate | 1 | 1 | 2 | yes |
-| Mixed Bantu-Cushitic | 1 | 0 | 0 | yes |
-| Nilotic | 7 | 2 | 2 |  |
-| Unknown | 5 | 4 | 5 |  |
+| Afro-Persian / Bantu | 1 | 1 | 2 |  |
+| Bantu | 110 | 39 | 103 |  |
+| Cushitic | 6 | 5 | 8 | yes |
+| Khoisan / Language Isolate (Click) | 1 | 1 | 2 | yes |
+| Khoisan / Nilotic-influenced | 1 | 0 | 0 | yes |
+| Language Isolate (Click) | 1 | 1 | 2 | yes |
+| Mixed Bantu-Cushitic | 1 | 1 | 2 | yes |
+| Nilotic | 7 | 2 | 5 |  |
+| Unknown | 5 | 4 | 7 |  |
 
 ### Migration waves
 
 | Wave | Societies | With >=1 entry | Pillar mentions | Priority |
 | :--- | ---: | ---: | ---: | :---: |
-| bantu-expansion | 106 | 14 | 19 |  |
-| coastal-indian-ocean | 4 | 0 | 0 | yes |
-| indigenous-forager | 3 | 2 | 3 | yes |
-| nilotic-ngoni | 8 | 3 | 4 |  |
-| southern-cushitic | 7 | 1 | 1 | yes |
-| unknown | 5 | 4 | 5 |  |
+| bantu-expansion | 106 | 37 | 94 |  |
+| coastal-indian-ocean | 4 | 2 | 9 |  |
+| indigenous-forager-click | 3 | 2 | 4 | yes |
+| mixed-contact | 1 | 1 | 2 |  |
+| nilotic-pastoralist | 7 | 2 | 5 |  |
+| southern-cushitic | 6 | 5 | 8 | yes |
+| southern-ngoni-19c | 1 | 1 | 2 |  |
+| unknown | 5 | 4 | 7 |  |
 
 ## Entries per pillar
 
 | Pillar | Entries |
 | :--- | ---: |
-| 01-heroes — Heroes | 0 |
-| 02-geography — Geography | 2 |
-| 03-technology — Technology | 1 |
-| 04-spirituality — Spirituality | 0 |
-| 05-tradition — Tradition | 6 |
-| 06-governance — Governance & Polities | 11 |
-| 07-trade-economy — Trade & Economy | 3 |
-| 08-architecture — Architecture & Settlements | 2 |
-| 09-language-oral-archives — Language & Oral Archives | 1 |
+| 01-heroes — Heroes | 4 |
+| 02-geography — Geography | 3 |
+| 03-technology — Technology | 3 |
+| 04-spirituality — Spirituality | 4 |
+| 05-tradition — Tradition | 7 |
+| 06-governance — Governance & Polities | 12 |
+| 07-trade-economy — Trade & Economy | 4 |
+| 08-architecture — Architecture & Settlements | 4 |
+| 09-language-oral-archives — Language & Oral Archives | 4 |
 
 ## 0/9 gaps
 
@@ -57,23 +60,15 @@ These registered societies have no entry in any of the nine pillars. They are th
 
 | Society | Family | Migration wave | Region |
 | :--- | :--- | :--- | :--- |
-| Akie (`akie`) | Khoisan | indigenous-forager | Manyara, Tanga |
-| Alagwa (`alagwa`) | Cushitic | southern-cushitic | Dodoma |
-| Arusha (`arusha`) | Nilotic | nilotic-ngoni | Arusha |
-| Assa (`assa`) | Cushitic | southern-cushitic | Manyara |
+| Akie (`akie`) | Khoisan / Nilotic-influenced | indigenous-forager-click | Manyara, Tanga |
+| Arusha (`arusha`) | Nilotic | nilotic-pastoralist | Arusha |
 | Bembe (`bembe`) | Bantu | bantu-expansion | Kigoma, Katavi |
-| Bena (`bena`) | Bantu | bantu-expansion | Njombe |
-| Bende (`bende`) | Bantu | bantu-expansion | Katavi |
-| Bondei (`bondei`) | Bantu | bantu-expansion | Tanga, Muheza |
 | Buha (`buha`) | Unknown | unknown | Kigoma |
 | Bungu (`bungu`) | Bantu | bantu-expansion | Mbeya, Songwe |
-| Burunge (`burunge`) | Cushitic | southern-cushitic | Dodoma |
 | Dhaiso (`dhaiso`) | Bantu | bantu-expansion | Tanga |
 | Digo (`digo`) | Bantu | bantu-expansion | Tanga |
 | Doe (`doe`) | Bantu | bantu-expansion | Pwani, Bagamoyo |
 | Goma (`goma`) | Bantu | bantu-expansion | Kigoma |
-| Gorowa (`gorowa`) | Cushitic | southern-cushitic | Manyara, Dodoma |
-| Gweno (`gweno`) | Bantu | bantu-expansion | Kilimanjaro |
 | Ha (`ha`) | Bantu | bantu-expansion | Kigoma, Kasulu |
 | Hadimu (`hadimu`) | Bantu | coastal-indian-ocean | Zanzibar |
 | Hangaza (`hangaza`) | Bantu | bantu-expansion | Kagera |
@@ -87,155 +82,133 @@ These registered societies have no entry in any of the nine pillars. They are th
 | Kabwa (`kabwa`) | Bantu | bantu-expansion | Mara |
 | Kahe (`kahe`) | Bantu | bantu-expansion | Kilimanjaro |
 | Kami (`kami`) | Bantu | bantu-expansion | Morogoro, Pwani |
-| Kara (`kara`) | Bantu | bantu-expansion | Mwanza |
 | Kerewe (`kerewe`) | Bantu | bantu-expansion | Mwanza |
-| Kinga (`kinga`) | Bantu | bantu-expansion | Njombe |
-| Kisi (`kisi`) | Bantu | bantu-expansion | Njombe |
 | Konongo (`konongo`) | Bantu | bantu-expansion | Katavi, Tabora |
 | Kuria (`kuria`) | Bantu | bantu-expansion | Mara |
-| Kutu (`kutu`) | Bantu | bantu-expansion | Morogoro |
 | Kw'adza (`kwadza`) | Cushitic | southern-cushitic | Manyara |
 | Kwaya (`kwaya`) | Bantu | bantu-expansion | Mara |
-| Kwere (`kwere`) | Bantu | bantu-expansion | Pwani, Chalinze |
 | Lambya (`lambya`) | Bantu | bantu-expansion | Songwe |
 | Lungu (`lungu`) | Bantu | bantu-expansion | Rukwa |
-| Luo (`luo`) | Nilotic | nilotic-ngoni | Mara, Tarime |
+| Luo (`luo`) | Nilotic | nilotic-pastoralist | Mara, Tarime |
 | Machinga (`machinga`) | Bantu | bantu-expansion | Lindi |
 | Magoma (`magoma`) | Bantu | bantu-expansion | Njombe |
 | Mahanji (`mahanji`) | Bantu | bantu-expansion | Njombe |
-| Makonde (`makonde`) | Bantu | bantu-expansion | Mtwara, Newala |
-| Makua (`makua`) | Bantu | bantu-expansion | Mtwara, Mozambique |
+| Makua (`makua`) | Bantu | bantu-expansion | Mtwara, Mozambique, Ruvuma |
 | Malila (`malila`) | Bantu | bantu-expansion | Mbeya, Songwe |
 | Mambwe (`mambwe`) | Bantu | bantu-expansion | Rukwa |
 | Manda (`manda`) | Bantu | bantu-expansion | Njombe, Ruvuma |
 | Manyema (`manyema`) | Bantu | bantu-expansion | Kigoma |
 | Matengo (`matengo`) | Bantu | bantu-expansion | Ruvuma |
-| Matumbi (`matumbi`) | Bantu | bantu-expansion | Kilwa, Rufiji |
+| Matumbi (`matumbi`) | Bantu | bantu-expansion | Kilwa, Rufiji, Lindi |
 | Maviha (`maviha`) | Bantu | bantu-expansion | Mtwara |
-| Mbugu (`mbugu`) | Mixed Bantu-Cushitic | southern-cushitic | Tanga |
-| Mbugwe (`mbugwe`) | Bantu | bantu-expansion | Manyara |
 | Mbunga (`mbunga`) | Bantu | bantu-expansion | Morogoro, Kilombero |
-| Meru (`meru`) | Bantu | bantu-expansion | Arusha |
-| Mosiro (`mosiro`) | Nilotic | nilotic-ngoni | Manyara |
+| Mosiro (`mosiro`) | Nilotic | nilotic-pastoralist | Manyara |
 | Mpoto (`mpoto`) | Bantu | bantu-expansion | Ruvuma |
-| Mwanga (`mwanga`) | Bantu | bantu-expansion | Songwe |
-| Mwera (`mwera`) | Bantu | bantu-expansion | Ruvuma, Mtwara |
+| Mwera (`mwera`) | Bantu | bantu-expansion | Ruvuma, Mtwara, Lindi |
 | Nata (`nata`) | Bantu | bantu-expansion | Mara |
 | Ndali (`ndali`) | Bantu | bantu-expansion | Songwe |
 | Ndamba (`ndamba`) | Bantu | bantu-expansion | Morogoro |
-| Ndendeule (`ndendeule`) | Bantu | bantu-expansion | Ruvuma |
-| Ndengereko (`ndengereko`) | Bantu | bantu-expansion | Pwani, Dar es Salaam |
 | Ndonde (`ndonde`) | Bantu | bantu-expansion | Lindi |
-| Ngasa (`ngasa`) | Nilotic | nilotic-ngoni | Kilimanjaro |
-| Ngindo (`ngindo`) | Bantu | bantu-expansion | Rufiji, Liwale |
-| Ngulu (`ngulu`) | Bantu | bantu-expansion | Morogoro, Tanga |
+| Ngasa (`ngasa`) | Nilotic | nilotic-pastoralist | Kilimanjaro |
 | Ngurimi (`ngurimi`) | Bantu | bantu-expansion | Mara |
 | Nindi (`nindi`) | Bantu | bantu-expansion | Ruvuma |
-| Nyambo (`nyambo`) | Bantu | bantu-expansion | Kagera, Karagwe |
-| Nyaturu (`nyaturu`) | Bantu | bantu-expansion | Singida |
+| Nyamwanga (`nyamwanga`) | Bantu | bantu-expansion | Songwe |
 | Nyiha (`nyiha`) | Bantu | bantu-expansion | Songwe, Mbeya |
-| Nyiramba (`nyiramba`) | Bantu | bantu-expansion | Singida, Manyoni |
 | Pangwa (`pangwa`) | Bantu | bantu-expansion | Njombe |
-| Parakuyo (`parakuyo`) | Nilotic | nilotic-ngoni | Morogoro, Pwani, Tanga, Iringa |
+| Parakuyo (`parakuyo`) | Nilotic | nilotic-pastoralist | Morogoro, Pwani, Tanga, Iringa |
 | Pimbwe (`pimbwe`) | Bantu | bantu-expansion | Katavi |
-| Pogoro (`pogoro`) | Bantu | bantu-expansion | Njombe, Ulanga |
 | Rangi (`rangi`) | Bantu | bantu-expansion | Dodoma, Singida |
-| Rufiji (`rufiji`) | Bantu | bantu-expansion | Pwani |
 | Rungwa (`rungwa`) | Bantu | bantu-expansion | Katavi, Rukwa |
 | Safwa (`safwa`) | Bantu | bantu-expansion | Mbeya |
 | Sagara (`sagara`) | Bantu | bantu-expansion | Morogoro, Dodoma |
 | Sangu (`sangu`) | Bantu | bantu-expansion | Mbeya, Chunya |
 | Segeju (`segeju`) | Bantu | bantu-expansion | Tanga |
-| Shirazi (`shirazi`) | Afro-Persian / Bantu | coastal-indian-ocean | Zanzibar, Coastal Regions |
 | Shubi (`shubi`) | Bantu | bantu-expansion | Kagera |
 | Sizaki (`sizaki`) | Bantu | bantu-expansion | Mara |
 | Sonjo (`sonjo`) | Bantu | bantu-expansion | Arusha |
 | Suba (`suba`) | Bantu | bantu-expansion | Mara |
-| Sumbwa (`sumbwa`) | Bantu | bantu-expansion | Kahama, Shinyanga |
-| Swahili (`swahili`) | Bantu | coastal-indian-ocean | Zanzibar, Dar es Salaam, Pwani, Tanga, Lindi, Mtwara |
+| Sumbwa (`sumbwa`) | Bantu | bantu-expansion | Kahama, Shinyanga, Geita |
 | Taveta (`taveta`) | Bantu | bantu-expansion | Kilimanjaro |
 | Tongwe (`tongwe`) | Bantu | bantu-expansion | Kigoma, Katavi |
 | Tumbatu (`tumbatu`) | Bantu | coastal-indian-ocean | Zanzibar |
-| Tumbuka (`tumbuka`) | Bantu | bantu-expansion | Ruvuma, Mbeya |
-| Vidunda (`vidunda`) | Bantu | bantu-expansion | Morogoro |
+| Tumbuka (`tumbuka`) | Bantu | bantu-expansion | Ruvuma, Mbeya borderlands |
 | Vinza (`vinza`) | Bantu | bantu-expansion | Kigoma, Uvinza |
 | Wanda (`wanda`) | Bantu | bantu-expansion | Songwe |
 | Wanji (`wanji`) | Bantu | bantu-expansion | Njombe |
 | Yao (`yao`) | Bantu | bantu-expansion | Ruvuma, Mtwara |
 | Zanaki (`zanaki`) | Bantu | bantu-expansion | Mara |
-| Zigua (`zigua`) | Bantu | bantu-expansion | Tanga, Handeni |
 | Zinza (`zinza`) | Bantu | bantu-expansion | Geita, Mwanza |
 | Zyoba (`zyoba`) | Bantu | bantu-expansion | Kigoma |
 
 ## Full matrix
 
-Cell values are the number of entries in that pillar that name the society. `·` means zero.
+Cell values are the number of entries in that pillar that name the society, or a polity or dynasty belonging to it. `·` means zero.
 
 Columns: P1 Heroes · P2 Geography · P3 Technology · P4 Spirituality · P5 Tradition · P6 Governance & Polities · P7 Trade & Economy · P8 Architecture & Settlements · P9 Language & Oral Archives.
 
 | Society | Family | Wave | P1 | P2 | P3 | P4 | P5 | P6 | P7 | P8 | P9 | Score |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Akie (`akie`) | Khoisan | indigenous-forager | · | · | · | · | · | · | · | · | · | 0/9 |
-| Alagwa (`alagwa`) | Cushitic | southern-cushitic | · | · | · | · | · | · | · | · | · | 0/9 |
-| Arusha (`arusha`) | Nilotic | nilotic-ngoni | · | · | · | · | · | · | · | · | · | 0/9 |
-| Assa (`assa`) | Cushitic | southern-cushitic | · | · | · | · | · | · | · | · | · | 0/9 |
+| Akie (`akie`) | Khoisan / Nilotic-influenced | indigenous-forager-click | · | · | · | · | · | · | · | · | · | 0/9 |
+| Alagwa (`alagwa`) | Cushitic | southern-cushitic | · | · | · | · | · | · | · | · | 1 | 1/9 |
+| Arusha (`arusha`) | Nilotic | nilotic-pastoralist | · | · | · | · | · | · | · | · | · | 0/9 |
+| Assa (`assa`) | Cushitic | southern-cushitic | · | · | · | · | · | · | · | · | 1 | 1/9 |
 | Bembe (`bembe`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
-| Bena (`bena`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
-| Bende (`bende`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
-| Bondei (`bondei`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
+| Bena (`bena`) | Bantu | bantu-expansion | · | · | · | 1 | · | · | · | · | · | 1/9 |
+| Bende (`bende`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | 1 | 1/9 |
+| Bondei (`bondei`) | Bantu | bantu-expansion | 1 | · | · | · | · | · | · | · | 1 | 2/9 |
 | Buha (`buha`) | Unknown | unknown | · | · | · | · | · | · | · | · | · | 0/9 |
 | Bungu (`bungu`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
-| Burunge (`burunge`) | Cushitic | southern-cushitic | · | · | · | · | · | · | · | · | · | 0/9 |
-| Chagga (`chagga`) | Bantu | bantu-expansion | · | · | · | · | · | 1 | · | · | · | 1/9 |
+| Burunge (`burunge`) | Cushitic | southern-cushitic | · | · | · | 1 | · | · | · | · | 1 | 2/9 |
+| Chagga (`chagga`) | Bantu | bantu-expansion | · | · | 1 | · | · | 1 | · | · | 1 | 3/9 |
 | Dhaiso (`dhaiso`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
 | Digo (`digo`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
 | Doe (`doe`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
-| Fipa (`fipa`) | Bantu | bantu-expansion | · | · | · | · | · | 1 | · | · | · | 1/9 |
+| Fipa (`fipa`) | Bantu | bantu-expansion | · | · | 1 | 1 | · | 1 | · | · | · | 3/9 |
 | Gogo (`gogo`) | Bantu | bantu-expansion | · | · | · | · | 1 | · | · | · | · | 1/9 |
 | Goma (`goma`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
-| Gorowa (`gorowa`) | Cushitic | southern-cushitic | · | · | · | · | · | · | · | · | · | 0/9 |
-| Gweno (`gweno`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
+| Gorowa (`gorowa`) | Cushitic | southern-cushitic | · | · | · | · | · | · | · | · | 1 | 1/9 |
+| Gweno (`gweno`) | Bantu | bantu-expansion | 1 | · | · | · | · | · | · | · | · | 1/9 |
 | Ha (`ha`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
 | Hadimu (`hadimu`) | Bantu | coastal-indian-ocean | · | · | · | · | · | · | · | · | · | 0/9 |
-| Hadza (`hadza`) | Language Isolate | indigenous-forager | · | 1 | · | · | · | · | · | · | 1 | 2/9 |
+| Hadza (`hadza`) | Language Isolate (Click) | indigenous-forager-click | · | 1 | · | · | · | · | · | · | 2 | 2/9 |
 | Hangaza (`hangaza`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
-| Haya (`haya`) | Bantu | bantu-expansion | · | · | 1 | · | · | 2 | · | · | · | 2/9 |
-| Hehe (`hehe`) | Bantu | bantu-expansion | · | · | · | · | 1 | 1 | · | · | · | 2/9 |
+| Haya (`haya`) | Bantu | bantu-expansion | · | · | 2 | 1 | · | 2 | · | · | · | 3/9 |
+| Hehe (`hehe`) | Bantu | bantu-expansion | · | · | · | 1 | 1 | 1 | · | · | 1 | 4/9 |
 | Holoholo (`holoholo`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
 | Ikizu (`ikizu`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
 | Ikoma (`ikoma`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
-| Iraqw (`iraqw`) | Cushitic | southern-cushitic | · | · | · | · | · | · | · | 1 | · | 1/9 |
+| Iraqw (`iraqw`) | Cushitic | southern-cushitic | · | · | · | 1 | · | · | · | 1 | 1 | 3/9 |
 | Isanzu (`isanzu`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
 | Issenye (`issenye`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
 | Jiji (`jiji`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
 | Jita (`jita`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
 | Kabwa (`kabwa`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
-| Kaguru (`kaguru`) | Bantu | bantu-expansion | · | · | · | · | 1 | · | · | · | · | 1/9 |
+| Kaguru (`kaguru`) | Bantu | bantu-expansion | · | · | · | · | 1 | · | · | · | 1 | 2/9 |
 | Kahe (`kahe`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
 | Kami (`kami`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
-| Kara (`kara`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
+| Kara (`kara`) | Bantu | bantu-expansion | · | · | 1 | · | · | · | · | · | · | 1/9 |
 | Karagwe (`karagwe`) | Unknown | unknown | · | · | · | · | · | 1 | · | · | · | 1/9 |
 | Kerewe (`kerewe`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
-| Kilindi (`kilindi`) | Unknown | unknown | · | · | · | · | · | 1 | · | · | · | 1/9 |
-| Kimbu (`kimbu`) | Bantu | bantu-expansion | · | · | · | · | · | 1 | · | · | · | 1/9 |
-| Kinga (`kinga`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
-| Kisi (`kisi`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
+| Kilindi (`kilindi`) | Unknown | unknown | 1 | · | · | · | · | 1 | · | · | · | 2/9 |
+| Kimbu (`kimbu`) | Bantu | bantu-expansion | 1 | · | · | · | · | 1 | · | · | · | 2/9 |
+| Kinga (`kinga`) | Bantu | bantu-expansion | · | · | · | 2 | · | · | · | · | · | 1/9 |
+| Kisi (`kisi`) | Bantu | bantu-expansion | · | · | 1 | · | · | · | · | · | · | 1/9 |
 | Kiziba (`kiziba`) | Unknown | unknown | · | · | · | · | · | 1 | · | · | · | 1/9 |
 | Konongo (`konongo`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
 | Kuria (`kuria`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
-| Kutu (`kutu`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
+| Kutu (`kutu`) | Bantu | bantu-expansion | · | · | · | 1 | · | · | · | · | · | 1/9 |
 | Kw'adza (`kwadza`) | Cushitic | southern-cushitic | · | · | · | · | · | · | · | · | · | 0/9 |
 | Kwaya (`kwaya`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
-| Kwere (`kwere`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
+| Kwere (`kwere`) | Bantu | bantu-expansion | · | 1 | 1 | · | 1 | 1 | 1 | 1 | 1 | 7/9 |
 | Lambya (`lambya`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
-| Luguru (`luguru`) | Bantu | bantu-expansion | · | · | · | · | 1 | · | · | · | · | 1/9 |
+| Luguru (`luguru`) | Bantu | bantu-expansion | · | · | · | 2 | 1 | · | · | · | 1 | 3/9 |
 | Lungu (`lungu`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
-| Luo (`luo`) | Nilotic | nilotic-ngoni | · | · | · | · | · | · | · | · | · | 0/9 |
-| Maasai (`maasai`) | Nilotic | nilotic-ngoni | · | · | · | · | 1 | · | · | · | · | 1/9 |
+| Luo (`luo`) | Nilotic | nilotic-pastoralist | · | · | · | · | · | · | · | · | · | 0/9 |
+| Maasai (`maasai`) | Nilotic | nilotic-pastoralist | · | · | · | · | 1 | · | · | · | 1 | 2/9 |
 | Machinga (`machinga`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
 | Magoma (`magoma`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
 | Mahanji (`mahanji`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
-| Makonde (`makonde`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
+| Makonde (`makonde`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | 1 | 1/9 |
 | Makua (`makua`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
 | Malila (`malila`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
 | Mambwe (`mambwe`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
@@ -244,68 +217,68 @@ Columns: P1 Heroes · P2 Geography · P3 Technology · P4 Spirituality · P5 Tra
 | Matengo (`matengo`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
 | Matumbi (`matumbi`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
 | Maviha (`maviha`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
-| Mbugu (`mbugu`) | Mixed Bantu-Cushitic | southern-cushitic | · | · | · | · | · | · | · | · | · | 0/9 |
-| Mbugwe (`mbugwe`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
+| Mbugu (`mbugu`) | Mixed Bantu-Cushitic | mixed-contact | 1 | · | · | · | · | · | · | · | 1 | 2/9 |
+| Mbugwe (`mbugwe`) | Bantu | bantu-expansion | · | · | · | 2 | · | · | · | · | · | 1/9 |
 | Mbunga (`mbunga`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
-| Meru (`meru`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
-| Mosiro (`mosiro`) | Nilotic | nilotic-ngoni | · | · | · | · | · | · | · | · | · | 0/9 |
+| Meru (`meru`) | Bantu | bantu-expansion | · | · | 1 | · | · | · | · | · | 1 | 2/9 |
+| Mosiro (`mosiro`) | Nilotic | nilotic-pastoralist | · | · | · | · | · | · | · | · | · | 0/9 |
 | Mpoto (`mpoto`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
-| Mwanga (`mwanga`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
 | Mwera (`mwera`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
 | Nata (`nata`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
 | Ndali (`ndali`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
 | Ndamba (`ndamba`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
-| Ndendeule (`ndendeule`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
-| Ndengereko (`ndengereko`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
+| Ndendeule (`ndendeule`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | 1 | 1/9 |
+| Ndengereko (`ndengereko`) | Bantu | bantu-expansion | · | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 8/9 |
 | Ndonde (`ndonde`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
-| Ngasa (`ngasa`) | Nilotic | nilotic-ngoni | · | · | · | · | · | · | · | · | · | 0/9 |
-| Ngindo (`ngindo`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
-| Ngoni (`ngoni`) | Bantu | nilotic-ngoni | · | · | · | · | 1 | 1 | · | · | · | 2/9 |
-| Ngulu (`ngulu`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
+| Ngasa (`ngasa`) | Nilotic | nilotic-pastoralist | · | · | · | · | · | · | · | · | · | 0/9 |
+| Ngindo (`ngindo`) | Bantu | bantu-expansion | · | · | · | 2 | · | · | · | · | 1 | 2/9 |
+| Ngoni (`ngoni`) | Bantu | southern-ngoni-19c | · | · | · | · | 1 | 1 | · | · | · | 2/9 |
+| Ngulu (`ngulu`) | Bantu | bantu-expansion | · | · | · | 2 | · | · | · | · | 1 | 2/9 |
 | Ngurimi (`ngurimi`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
 | Nindi (`nindi`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
-| Nyakyusa (`nyakyusa`) | Bantu | bantu-expansion | · | · | · | · | 1 | · | · | · | · | 1/9 |
-| Nyambo (`nyambo`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
-| Nyamwezi (`nyamwezi`) | Bantu | bantu-expansion | · | · | · | · | 1 | 1 | 1 | · | · | 3/9 |
-| Nyaturu (`nyaturu`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
+| Nyakyusa (`nyakyusa`) | Bantu | bantu-expansion | · | · | · | 2 | 1 | · | · | · | · | 2/9 |
+| Nyambo (`nyambo`) | Bantu | bantu-expansion | · | · | · | · | · | 1 | · | · | · | 1/9 |
+| Nyamwanga (`nyamwanga`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
+| Nyamwezi (`nyamwezi`) | Bantu | bantu-expansion | 2 | · | 1 | 1 | 1 | 1 | 1 | · | 1 | 7/9 |
+| Nyaturu (`nyaturu`) | Bantu | bantu-expansion | · | · | · | 3 | · | · | · | · | · | 1/9 |
 | Nyiha (`nyiha`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
-| Nyiramba (`nyiramba`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
+| Nyiramba (`nyiramba`) | Bantu | bantu-expansion | · | · | · | 1 | · | · | · | · | · | 1/9 |
 | Pangwa (`pangwa`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
-| Parakuyo (`parakuyo`) | Nilotic | nilotic-ngoni | · | · | · | · | · | · | · | · | · | 0/9 |
-| Pare (`pare`) | Bantu | bantu-expansion | · | · | · | · | · | 1 | · | · | · | 1/9 |
+| Parakuyo (`parakuyo`) | Nilotic | nilotic-pastoralist | · | · | · | · | · | · | · | · | · | 0/9 |
+| Pare (`pare`) | Bantu | bantu-expansion | 1 | · | 1 | · | · | 1 | · | · | 1 | 4/9 |
 | Pimbwe (`pimbwe`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
-| Pogoro (`pogoro`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
+| Pogoro (`pogoro`) | Bantu | bantu-expansion | · | · | · | 1 | · | · | · | · | · | 1/9 |
 | Rangi (`rangi`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
-| Rufiji (`rufiji`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
+| Rufiji (`rufiji`) | Bantu | bantu-expansion | · | 1 | 1 | 1 | 1 | · | 1 | · | 1 | 6/9 |
 | Rungwa (`rungwa`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
 | Safwa (`safwa`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
 | Sagara (`sagara`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
-| Sandawe (`sandawe`) | Khoisan | indigenous-forager | · | · | · | · | · | · | · | · | 1 | 1/9 |
+| Sandawe (`sandawe`) | Khoisan / Language Isolate (Click) | indigenous-forager-click | · | · | · | 3 | · | · | · | · | 3 | 2/9 |
 | Sangu (`sangu`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
 | Segeju (`segeju`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
-| Shambaa (`shambaa`) | Bantu | bantu-expansion | · | · | · | · | · | 1 | · | · | · | 1/9 |
-| Shirazi (`shirazi`) | Afro-Persian / Bantu | coastal-indian-ocean | · | · | · | · | · | · | · | · | · | 0/9 |
+| Shambaa (`shambaa`) | Bantu | bantu-expansion | 1 | · | 1 | · | · | 1 | · | · | 1 | 4/9 |
+| Shirazi (`shirazi`) | Afro-Persian / Bantu | coastal-indian-ocean | · | · | · | · | · | 1 | · | 1 | · | 2/9 |
 | Shubi (`shubi`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
 | Sizaki (`sizaki`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
 | Sonjo (`sonjo`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
 | Suba (`suba`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
-| Sukuma (`sukuma`) | Bantu | bantu-expansion | · | · | · | · | 1 | · | · | · | · | 1/9 |
+| Sukuma (`sukuma`) | Bantu | bantu-expansion | · | · | 1 | · | 1 | · | · | · | 1 | 3/9 |
 | Sumbwa (`sumbwa`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
-| Swahili (`swahili`) | Bantu | coastal-indian-ocean | · | · | · | · | · | · | · | · | · | 0/9 |
-| Tatoga (Datooga) (`tatoga`) | Nilotic | nilotic-ngoni | · | 1 | · | · | · | · | · | · | · | 1/9 |
+| Swahili (`swahili`) | Bantu | coastal-indian-ocean | · | 1 | 1 | · | 1 | 1 | 1 | 2 | 1 | 7/9 |
+| Tatoga (Datooga) (`tatoga`) | Nilotic | nilotic-pastoralist | · | 1 | · | 3 | · | · | · | · | 1 | 3/9 |
 | Taveta (`taveta`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
 | Tongwe (`tongwe`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
 | Tumbatu (`tumbatu`) | Bantu | coastal-indian-ocean | · | · | · | · | · | · | · | · | · | 0/9 |
 | Tumbuka (`tumbuka`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
-| Unyanyembe (`unyanyembe`) | Unknown | unknown | · | · | · | · | · | 1 | 1 | · | · | 2/9 |
-| Vidunda (`vidunda`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
+| Unyanyembe (`unyanyembe`) | Unknown | unknown | 2 | · | · | · | · | 1 | 1 | · | · | 3/9 |
+| Vidunda (`vidunda`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | 1 | 1/9 |
 | Vinza (`vinza`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
 | Wanda (`wanda`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
 | Wanji (`wanji`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
 | Yao (`yao`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
 | Zanaki (`zanaki`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
-| Zaramo (`zaramo`) | Bantu | bantu-expansion | · | · | · | · | 1 | 1 | · | · | · | 2/9 |
-| Zigua (`zigua`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
+| Zaramo (`zaramo`) | Bantu | bantu-expansion | · | 1 | 1 | 2 | 2 | 2 | 1 | 1 | 1 | 8/9 |
+| Zigua (`zigua`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | 1 | 1/9 |
 | Zinza (`zinza`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
 | Zyoba (`zyoba`) | Bantu | bantu-expansion | · | · | · | · | · | · | · | · | · | 0/9 |
 
@@ -315,10 +288,28 @@ Entries flagged `archaeology_lead: true`. Region-level only: no coordinates are 
 
 | Entry | Pillar | Region | Lead |
 | :--- | :--- | :--- | :--- |
-| [Engaruka: Irrigation, Terracing and a Deserted Settlement](pillars\08-architecture\engaruka-irrigation.md) | 08-architecture | Arusha — Monduli (Rift escarpment) | - Modern dating: Sassoon's sequence has been revised; the entry should not be cited for absolute dates until re-checked. - Palaeoclimate and hydrology of the escarpment streams — did water fail, or did management fail? - Excavation of do... |
-| [Haya High-Temperature Iron Smelting](pillars\03-technology\haya-iron-smelting.md) | 03-technology | Kagera Region (Western Lake Victoria Basin) | - **Regional Survey Needed (Kagera Region)**: Map and radiocarbon-date additional undocumented furnace slag mounds across interior districts to build a tighter chronology of technological variations. - **Ecological Reconstruction**: Anal... |
-| [Ivuna: Early Salt-Working in the Rukwa Basin](pillars\07-trade-economy\ivuna-salt.md) | 07-trade-economy | Rukwa — Ivuna | - Re-excavation and radiocarbon dating of the Ivuna deposits; the 1968 chronology is provisional. - Characterisation of Ivuna salt and pottery against Uvinza material, to test whether the two industries exchanged or competed. - Survey of... |
-| [Uvinza: Salt, Brine and the Kigoma Trade Corridor](pillars\07-trade-economy\uvinza-salt.md) | 07-trade-economy | Kigoma — Uvinza | - Uvinza's salt-working mounds and pottery sequence need re-dating with modern methods; the 1968 chronology is the weak point of the whole entry. - Fuel and vessel sourcing (wood species, pottery fabrics) is unstudied and would show the... |
+| [Azania, Rhapta, Sassanid Trade, Gum Copal, and the Eighth-Century Coastal-Hinterland Rupture](pillars/07-trade-economy/azania-rhapta-sassanid-trade-and-8th-century-rupture.md) | 07-trade-economy | Central Coast and Deep Hinterland (Pwani, Dar es Salaam, Morogoro, Dodoma, and Southern Corridor) | - **Systematic Survey of the Dar es Salaam–Kisiju / Luhute (Rufute) Corridor**: Conduct intensive sub-surface augering and radiocarbon sampling around Kisiju bay and the Luhute (Rufute) estuary to test Chami's identification of *Rhapta*... |
+| [Supra-Ethnic Territorial Shrines: Chanzi, Kolelo/Bokero, Tiita, and Lwembe](pillars/04-spirituality/chanzi-kolelo-tiita-and-lwembe-territorial-shrines.md) | 04-spirituality | Central, Eastern, and Southern Tanganyika (Singida, Morogoro, Pwani, Kilombero, Njombe, Mbeya) | - **Archival & Oral Recovery of the Chanzi Oracle**: Locate and translate the June 1908 issue of *Missions-Blätter der St. Benediktus-Genossenschaft* (cited in Iliffe 1979, pp. 30, 208) and record surviving Kilombero/Ulanga/Uhehe oral tr... |
+| [Coastal Bantu Origins, Sabaki Linguistics, and the Radiocarbon Correction of Swahili Historiography](pillars/09-language-oral-archives/coastal-bantu-origins-and-historiography-of-swahili-genesis.md) | 09-language-oral-archives | Central Coast of Tanzania (Ruvu-Wami-Rufiji corridor and wider East African littoral) | - **Re-Dating Legacy Coastal Collections**: Re-evaluate archived charcoal and Period Ia/Ib assemblages from **Kilwa**, **Manda**, **Ungwana**, and the **Comoros** using modern AMS radiocarbon calibration rather than imported-ceramic rela... |
+| [East African Coastal Marine Terraces, Monsoon Winds, and First-Millennium Subsistence Ecology](pillars/02-geography/coastal-marine-terraces-monsoons-and-subsistence-ecology.md) | 02-geography | East African Coastal Belt (Pwani, Dar es Salaam, Tanga, Zanzibar, and Rufiji-Wami plain) | - **Terrace-Targeted Inland Surveys for Pre-4th-Century Sites**: Because the Mtoni and beach terraces were underwater before the 4th century CE, focus Stone Age and EIW surveys on the higher **Tanga** (18–30 m) and **Sakura** (30–115 m)... |
+| [Pre-1800 Creator Cosmology, Rainmaking Networks, and Territorial Shrines](pillars/04-spirituality/creator-and-rain-shrines.md) | 04-spirituality | Western plateau, Rift Valley, Uluguru, Kilombero, and Lake Nyasa basin | - **Sacred Cave & Shrine Stratigraphy**: Non-invasive archaeological surveys of historical shrine zones in Unyaturu, Uluguru, Kilombero, and the Lake Nyasa basin (with full community consent and no public coordinates) could establish how... |
+| [Engaruka: Irrigation, Terracing and a Deserted Settlement](pillars/08-architecture/engaruka-irrigation.md) | 08-architecture | Arusha — Monduli (Rift escarpment) | - Modern dating: Sassoon's sequence has been revised; the entry should not be cited for absolute dates until re-checked. - Palaeoclimate and hydrology of the escarpment streams — did water fail, or did management fail? - Excavation of do... |
+| [Indigenous Coastal Elites, Gateway Polities, and Political Realignment in the First Millennium CE](pillars/06-governance/first-millennium-coastal-elites-and-gateway-polities.md) | 06-governance | Central Coast and Littoral-Hinterland Corridor (Pwani, Dar es Salaam, Zanzibar, Kilwa) | - **Elite vs. Commoner Spatial Differentiation**: Conduct horizontal excavations across large central-coast TIW sites (**Misasa** 4 ha, **Unguja Ukuu**, **Kilwa** Period Ia) to test for intra-site wealth stratification (concentrations of... |
+| [First-Millennium Coastal Metallurgy, Porcelain-Hard Ceramics, and Village Petrography](pillars/03-technology/first-millennium-coastal-metallurgy-and-ceramics.md) | 03-technology | Central Coast and Hinterland (Pwani: Kisarawe and Bagamoyo districts, Wami-Rufiji belt) | - **Metallurgical Microscopy of Mpiji Lead & Kisiju Copper**: Conduct isotopic provenance testing on the 11 bent lead pieces from 7th-century Mpiji and the copper crucibles/ornaments from Kisiju, Misasa, and Masuguru to determine whether... |
+| [First-Millennium Coastal Settlement Layout and the Transition to Coral-Lime Architecture](pillars/08-architecture/first-millennium-coastal-settlements-and-coral-lime-transition.md) | 08-architecture | Central Coast and Hinterland (Pwani: Bagamoyo and Kisarawe districts) | - **Horizontal House-Plan Excavations at Misasa & Kaole Hill**: Open broad horizontal excavation blocks (beyond 2 × 2 m test trenches) at Misasa's 4 ha black-sand horizon and Kaole Hill's 60–90 cm TIW layer to recover complete post-hole... |
+| [First-Millennium Coastal Material Culture, Ceramic Aesthetics, and Personal Adornment](pillars/05-tradition/first-millennium-tiw-material-culture-and-adornment.md) | 05-tradition | Central Coast and Hinterland (Pwani: Kisarawe and Bagamoyo districts) | - **Ethno-Archaeology of Coastal & Hinterland Pottery**: Compare first-millennium TIW vessel forms, graphite burnishing, and motif placement with documented Zaramo, Kwere, Luguru, and Swahili potting traditions to identify long-term tech... |
+| [Tanzania's Four Continental Language Families: Khoisan, Southern Cushitic, Nilotic, and Bantu Strata](pillars/09-language-oral-archives/four-language-families-and-cushitic-nilotic-strata.md) | 09-language-oral-archives | Nationwide (North-Central Rift Valley, Lake Victoria, Highlands, and Coastal Corridor) | - **Southern Cushitic History & Loanword Mapping**: Ingest Christopher Ehret's (1998) *An African Classical Age* into `data-tanzania` to map Southern Cushitic (*Iraqw*, *Gorowa*, *Burunge*, *Alagwa*, *Assa*, *Mbugu*) lexical reconstructi... |
+| [Haya High-Temperature Iron Smelting](pillars/03-technology/haya-iron-smelting.md) | 03-technology | Kagera Region (Western Lake Victoria Basin) | - **Regional Survey Needed (Kagera Region)**: Map and radiocarbon-date additional undocumented furnace slag mounds across interior districts to build a tighter chronology of technological variations. - **Ecological Reconstruction**: Anal... |
+| [Ivuna: Early Salt-Working in the Rukwa Basin](pillars/07-trade-economy/ivuna-salt.md) | 07-trade-economy | Rukwa — Ivuna | - Re-excavation and radiocarbon dating of the Ivuna deposits; the 1968 chronology is provisional. - Characterisation of Ivuna salt and pottery against Uvinza material, to test whether the two industries exchanged or competed. - Survey of... |
+| [Kilwa Kisiwani and the Medieval Swahili Coastal Towns](pillars/08-architecture/kilwa-kisiwani-swahili-stone-towns.md) | 08-architecture | Lindi Region (Kilwa), Mrima Coast (Rufiji to Pangani), and Zanzibar Archipelago | - **Mrima Coast Pre-1800 Urbanism**: Systematic survey of lesser-studied Mrima stone-town settlements between the Rufiji delta and Pangani estuary to balance the heavy focus on Kilwa. - **Inland–Coast Interface Chronology**: Excavate 12t... |
+| [Kubandwa, Buswezi, and Ancient Spirit-Possession Traditions](pillars/04-spirituality/kubandwa-buswezi-spirit-cults.md) | 04-spirituality | Kagera (Buhaya), Tabora (Unyamwezi), Dodoma (Kondoa), and coastal hinterland | - **Kondoa Rock Art & *Simbo* Chronology**: Cross-study pigment dating and ethnographic motifs linking Sandawe *simbo* dances to ancient rock-art layers. - **Sanctuary & Oral Archive Mapping**: Systematic, consented oral histories in Kag... |
+| [Mbegha and Kimweri ya Nyumbai: Founding and Zenith of Usambara](pillars/01-heroes/mbegha-and-kimweri-usambara.md) | 01-heroes | Tanga Region (Usambara Mountains and Pangani hinterland) | - **Vugha Settlement Survey**: Historical-archaeological survey of old Vugha and highland-lowland boundary markets (e.g., Mazinde corridor) to trace pre-1860s urban layout and trade goods (region-level only; no coordinates). - **Kiva Reb... |
+| [Mirambo of Urambo: Caravan Statecraft and Strategic Vision](pillars/01-heroes/mirambo-of-urambo.md) | 01-heroes | Tabora Region (Western Plateau / Unyamwezi) | - **Urambo Fortified Capital Survey**: Non-invasive mapping of the 200m-square walled enclosure and citadel footprint at Urambo to compare defensive architecture across western Tanganyika (region-level only; no coordinates). - **Tsetse &... |
+| [Nyungu ya Mawe: Provincial Rule and Military Statecraft in Ukimbu](pillars/01-heroes/nyungu-ya-mawe-ukimbu.md) | 01-heroes | Tabora and Mbeya highlands (Ukimbu / Chunya corridor) | - **Ukimbu Trade & Garrison Nodes**: Regional survey of 19th-century ivory-collection stations and fortified *tembe* enclosures across the Tabora–Chunya corridor (region-level only; no coordinates). - **Kimbu Oral Counter-Narratives**: D... |
+| [Pre-1800 Ecological Agriculture, Cotton Looms, and Specialist Crafts](pillars/03-technology/precolonial-agriculture-and-crafts.md) | 03-technology | Nationwide (Lake Victoria basin, North-East highlands, Western plateau, Southern highlands) | - **The "Missing Thousand Years" (500 BCE–1000 CE)**: Iliffe (p. 7) notes over a millennium between Early Iron Age Bantu settlement and oral historical memory where only pottery styles speak—systematic regional pottery and agricultural-t... |
+| [The Sandawe Simbo Ritual, Rock-Art Cosmology, and Early Spirit Possession](pillars/04-spirituality/sandawe-simbo-and-ancient-spirit-possession.md) | 04-spirituality | Central Rift Rim and Eastern/Southern Lowlands (Dodoma, Singida, Pwani, Lindi) | - **Cross-Referencing Kondoa/Usandawe Rock Art with Ethnography**: Pair Mary Leakey's (1983) 186 Kondoa rock-painting sites and Fidelis Masao's Usandawe/Singida rock-art surveys with Sandawe, Burunge, and Nyaturu oral accounts of *simbo*... |
+| [The Shana Ironsmiths and Suya Founders of Ugweno](pillars/01-heroes/ugweno-shana-suya-founders.md) | 01-heroes | Kilimanjaro Region (North Pare Mountains / Mwanga) | - **North Pare Ironworking Chronology**: Radiocarbon dating of early iron-smelting and smithing slag deposits in North Pare to anchor the Shana-clan founding era in absolute centuries. - **Council & Initiation Oral Archives**: Collect an... |
+| [Uvinza: Salt, Brine and the Kigoma Trade Corridor](pillars/07-trade-economy/uvinza-salt.md) | 07-trade-economy | Kigoma — Uvinza | - Uvinza's salt-working mounds and pottery sequence need re-dating with modern methods; the 1968 chronology is the weak point of the whole entry. - Fuel and vessel sourcing (wood species, pottery fabrics) is unstudied and would show the... |
 
 ## Rebuild
 

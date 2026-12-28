@@ -2,6 +2,17 @@
 
 Flagship living historical knowledge base for **Tanzania** under [`@nirudishe`](https://github.com/nirudishe), focused on pre-1880s civilizations, societies, technologies, governance, spirituality, and continuous developmental understanding.
 
+## Quick Navigation
+| Document | Purpose |
+| :--- | :--- |
+| [`COVERAGE.md`](COVERAGE.md) | Generated society × pillar coverage matrix |
+| [`TODO.md`](TODO.md) | Backlog of data tasks, priority books and deferred engineering |
+| [`docs/PROJECT_STRUCTURE.md`](docs/PROJECT_STRUCTURE.md) | Repository layout, and how Drive exports are made from GitHub |
+| [`docs/CONTRIBUTING.md`](docs/CONTRIBUTING.md) | Contributor guide for sources, entities, entries and coordinate safety |
+| [`docs/CHANGELOG.md`](docs/CHANGELOG.md) | Milestone log |
+
+**Snapshot (2026-12-28):** 110 sources · 144 entities (128 peoples, 10 sites, 4 polities, 1 dynasty, 1 institution) · 45 bilingual entries across all 9 pillars · 50 of 128 peoples covered.
+
 ## Directory Structure
 - `pillars/` — Historical entries organized across the 9 Nirudishe pillars.
 - `sources/register.json` — Machine-readable source register: one record per work, with pillar, evidence tier, access status and rights.
