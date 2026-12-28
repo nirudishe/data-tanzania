@@ -16,7 +16,7 @@ An entry citing `iliffe-1979` stays at `status: seed` until it has its own secti
 
 **File:** `pillars/04-spirituality/chanzi-kolelo-tiita-and-lwembe-territorial-shrines.md`
 **Audited:** 2026-12-28
-**Result:** passes once the corrections below are applied.
+**Result:** passed. The corrections below were applied on 2026-12-28.
 
 | Claim | Cited | Found | Verdict | Correction |
 | :--- | :--- | :--- | :--- | :--- |
