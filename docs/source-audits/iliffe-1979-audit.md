@@ -248,9 +248,30 @@ The AD 630 and AD 956 dates come from this repository's entries based on Chami (
 | Iron "guilds" displaced by imports | none | 67 | Not in source | Removed. Iliffe says Buzinza's iron industry was the most successful of the century |
 | "Missing Thousand Years" as Iliffe's phrase | 7 | 7 | Not in source | Replaced with his own words |
 
+## Entry: four-language-families-and-cushitic-nilotic-strata
+
+**File:** `pillars/09-language-oral-archives/four-language-families-and-cushitic-nilotic-strata.md`
+**Audited:** 2026-12-28
+**Result:** passed. The corrections below were applied on 2026-12-28.
+
+| Claim | Cited | Found | Verdict | Correction |
+| :--- | :--- | :--- | :--- | :--- |
+| Only country in Africa where all four families are spoken | 6–8 | 6, 8 | Supported | The classification is noted as Greenberg's, 1963 |
+| `year_start: -2000`, `year_end: 1000` | none | 7 | Not in source | Start `null`: Iliffe says "many centuries before the birth of Christ". End 1800, since the entry runs to the Maasai in the eighteenth century |
+| Hadza and Sandawe as click-language survivors | 6, 8–9 | 6–7 | Overstated | Iliffe names only the Sandawe here. Hadza attribution removed and pointed to its own entry |
+| Cushitic arrival from the north, no iron at first, as far as the Southern Highlands | 6 | 7 | Wrong page | Cite 7. "Probably" restored |
+| Survivors include Iraqw, Gorowa, Burunge, Alagwa, Assa and Mbugu | 6 | 7, 22 | Overstated | Iliffe names the first three on p. 7 and the Mbugu on p. 22. Alagwa and Assa are now marked as registry data |
+| Their history "still remains to be written" | 6 | 7 | Wrong page | Cite 7 |
+| Tatoga, then Maasai by the eighteenth century | 6 | 7 | Wrong page | Cite 7. "Probably in a series of migrations" restored |
+| Bantu settled by about 500 BCE; four groups and a mountain group | 7 | 7 | Supported | Noted as Iliffe's own reading of unfinished research |
+| "Already smelting iron in Buhaya by c. 500 BCE" | 7 | 7, 18 | Wrong page | Page 7 dates settlement; smelting is on p. 18. Reworded to settlement |
+| Diversified "across the first millennium CE" | 6–8 | 7 | Overstated | "Over the centuries" |
+| Cushitic "livestock/subsistence vocabulary" entered Bantu languages | 6–9 | 7 | Overstated | Iliffe says only "Cushitic words" |
+| Sandawe borrowing from Nyaturu; Tatoga rain clan | 6–9 | 9 | Supported | Cite 9 |
+| "Missing thousand years" quoted as Iliffe's phrase | 7 | 7 | Not in source | Replaced with his own words |
+
 ## Entries awaiting audit
 
 These cite `iliffe-1979` and stay at `seed` until audited:
 
-- `four-language-families-and-cushitic-nilotic-strata`
 - `precolonial-ecological-identities-vs-colonial-tribes`
