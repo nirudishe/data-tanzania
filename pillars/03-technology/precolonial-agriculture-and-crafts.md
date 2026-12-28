@@ -19,7 +19,7 @@ societies:
 era_label: "c. 500 BCE through 1800 CE"
 year_start: -500
 year_end: 1800
-status: seed
+status: active-research
 evidence_tiers:
   - secondary-synthesis
   - archaeological
@@ -38,32 +38,32 @@ last_updated: "2026-12-28"
 
 ## Overview (English)
 
-By 1800, Tanganyikan societies had spent more than two millennia—since Early Iron Age Bantu cultivators settled the Bukoba/Buhaya region around **500 BCE**—engineering specialized agricultural and craft systems tailored to every micro-ecology from semi-arid savannah to volcanic highlands and Lake Victoria islands (Iliffe 1979, pp. 7, 14–18). Rather than monoculture, farmers maximized crop diversity and soil management to defeat famine, backed by regional craft networks in iron, pottery, and hand-loomed cotton cloth.
+Archaeology suggests that iron-using Bantu-speaking cultivators were settled in the Bukoba district by about **500 BCE** (Iliffe 1979, p. 7). By the early nineteenth century Tanganyika's varied environments supported many different agricultural systems. The cultivator sought to adapt to the environment and to grow as many crops as possible as a defence against famine (Iliffe 1979, p. 14). Pottery, cloth, iron and salt were the staples of regional trade (Iliffe 1979, pp. 18–19).
 
 ## Muhtasari (Kiswahili)
 
-Kufikia mwaka 1800, jamii za Tanganyika zilikuwa zimetumia zaidi ya milenia mbili—tangu wakulima wa awali wa Zama za Chuma walipoweka makazi huko Buhaya karibu na **500 KK**—kubuni mifumo ya kilimo na ufundi iliyolingana na kila mazingira ya kijiografia (Iliffe 1979, uk. 7, 14–18). Badala ya zao moja, wakulima walipanda mazao mengi tofauti ili kushinda njaa, wakisaidiwa na mafundi wabobezi wa chuma, ufinyanzi, na ufumaji wa nguo za pamba.
+Akiolojia inaashiria kwamba wakulima waliozungumza lugha za Kibantu na kutumia chuma walikuwa wameweka makazi katika wilaya ya Bukoba kufikia takriban **500 KK** (Iliffe 1979, uk. 7). Mwanzoni mwa karne ya 19, mazingira tofauti ya Tanganyika yalikuwa na mifumo mingi tofauti ya kilimo. Mkulima alijaribu kuendana na mazingira na kupanda mazao mengi iwezekanavyo ili kujikinga na njaa (Iliffe 1979, uk. 14). Vyungu, nguo, chuma na chumvi vilikuwa msingi wa biashara ya kikanda (Iliffe 1979, uk. 18–19).
 
 ## Historical Context & Practice
 
-Iliffe documents a remarkable spectrum of pre-1800 technical adaptations across Tanganyika (Iliffe 1979, pp. 14–18):
-- **Intensive Island Agriculture (Ukara)**: On the poor soils of **Ukara Island** in Lake Victoria, **Kara** farmers practiced laborious animal and vegetable manuring and crop rotation so intensive it supported **over 300 people per square kilometre** by the early twentieth century (Iliffe 1979, p. 15).
-- **Mountain Irrigation Furrows**: Highland cultivators of the north-east—**Chagga**, **Meru**, **Pare**, and **Shambaa**—engineered intricate gravity-fed furrow irrigation networks sustaining dense permanent banana groves (Iliffe 1979, p. 15).
-- **Soil & Fallow Engineering**: **Nyamwezi** and **Sukuma** farmers ridged savannah fields; **Fipa** cultivators composted vegetation inside earth-covered mounds on their deforested plateau; savannah grain growers rotated multiple sorghum and millet varieties with legumes and root crops to hedge against drought (Iliffe 1979, pp. 14–15).
-- **Specialist Pottery & Bark/Cotton Textiles**: **Kisi** women on the Lake Nyasa shore bartered specialist clay pots door-to-door across Unyakyusa, while Ngaseni potters traded large beer vessels around upper Kilimanjaro. Bark cloth flourished in Buhaya and Unyakyusa, while locally grown **cotton** was spun on hollow-reed spindles (as in Ufipa) and woven on horizontal wooden looms across western and southeastern Tanganyika—a craft archaeologically attested on the southern coast before the thirteenth century (Iliffe 1979, p. 18).
-- **Iron Metallurgy**: Guarded by specialist clans or endogamous guilds (as among **Tatoga**, **Maasai**, **Meru**, **Ukerewe**, and **Haya**), iron-smelting was already highly developed in Buhaya by **500 BCE** (Iliffe 1979, pp. 7, 18).
+Iliffe describes these systems as they stood around 1800, often using later evidence (Iliffe 1979, pp. 14–19):
+- **Intensive Island Agriculture (Ukara)**: On the poor soils of **Ukara Island** in Lake Victoria, **Kara** farmers laboriously enriched the land with animal and vegetable manure, enough to support **over 300 people per square kilometre** in the early twentieth century (Iliffe 1979, p. 15).
+- **Mountain Irrigation Furrows**: Highland cultivators of the north-east—**Chagga**, **Meru**, **Pare**, and **Shambaa**—had complicated systems of irrigation furrows. Bananas, a permanent crop, were the staple of high-rainfall areas and supported far denser populations than long-fallow farming (Iliffe 1979, p. 15).
+- **Soil & Fallow Engineering**: **Nyamwezi** and **Sukuma** farmers ridged their fields; **Fipa** planted in earth-covered mounds of vegetation on their deforested plateau. In the woodland savannah one practice was to burn the bush, sow grain for a few seasons, then plant less demanding crops, *"possibly root crops"*, before leaving the land fallow for perhaps a generation (Iliffe 1979, pp. 14–15).
+- **Specialist Pottery & Bark/Cotton Textiles**: **Kisi** women of the Lake Nyasa shore bartered pots from house to house in Nyakyusa villages, while the people of Ngaseni traded large beer pots around upper Kilimanjaro. Bark cloth was made in Buhaya and Unyakyusa. Elsewhere locally grown **cotton** was spun (with a hollow-reed spindle in Ufipa) and woven on wooden looms, found in most western villages in the mid-nineteenth century and also in the south-east. Weaving may have spread from the southern coast, where there is archaeological evidence of it from before the thirteenth century (Iliffe 1979, p. 18).
+- **Iron Metallurgy**: Iron-smelting was already highly developed in Buhaya by **500 BCE**. Its knowledge was jealously guarded. Smelters and smiths were often endogamous groups (**Tatoga**, **Maasai**), distinct clans (**Meru**, Ukerewe) or men of chiefly families (Upare, Unyakyusa). Probably the most important industry, in Buzinza, was apparently open to anyone who paid to learn (Iliffe 1979, p. 18).
 
 ## Developmental Trajectory & Inflection Points
 
-- **What Thrived**: Extraordinary ecological literacy—farmers knew micro-soils intimately and engineered sustainable high-density agriculture (Ukara, Kilimanjaro, Usambara) without industrial inputs.
-- **What Shifted or Stalled**: Iliffe highlights a pivotal structural bottleneck: apart from occasional canoes and donkeys, **cattle were not used as pack or draught animals** in pre-colonial Tanganyika, leaving agriculture and inland transport entirely dependent on human muscle, axes, hoes, and digging-sticks—*"a circumstance which has never been adequately explained"* (Iliffe 1979, p. 15). Later, nineteenth-century imports of cheap Western Indian and industrial cloth undercut local cotton weaving guilds.
-- **Open Reflection**: Investigating why animal traction did not spread across tsetse-free corridors—and how local cotton and iron guilds were displaced by imports—sits at the heart of understanding East Africa's long-term technological trajectory.
+- **What Thrived**: Close knowledge of soils and local ecology, gained by long experience, and specialised systems that reduced the risk of famine (Iliffe 1979, pp. 14–15).
+- **What Shifted or Stalled**: Apart from occasional donkeys and canoes, transport and agriculture depended entirely on human labour, because **cattle were not used as pack or draught animals**, *"a circumstance which has never been adequately explained"* (Iliffe 1979, p. 15). In the nineteenth century, indigenous textile industries *"could not compete with imported cloth"*, though long-distance trade stimulated less skilled crafts (Iliffe 1979, p. 67).
+- **Open Reflection**: Why did animal traction not spread, even where there was no tsetse? And why did cloth-making lose to imports while Buzinza's iron industry was the most successful in nineteenth-century Tanganyika (Iliffe 1979, p. 67)?
 
 ## Archaeology & Field Research Leads
 
-- **The "Missing Thousand Years" (500 BCE–1000 CE)**: Iliffe (p. 7) notes over a millennium between Early Iron Age Bantu settlement and oral historical memory where only pottery styles speak—systematic regional pottery and agricultural-terrace dating is urgently needed.
+- **The Undocumented Millennium**: Iliffe (p. 7) notes *"more than a thousand years which still remain unknown to the historian"* between Bantu settlement and the earliest oral traditions. Regional pottery sequences and dating of agricultural terraces could help fill it.
 - **Pre-Colonial Cotton Loom Distribution**: Map archaeological spindle-whorl finds from the southern coast inland to Ufipa and Unyamwezi to trace the diffusion of indigenous textile technology (region-level only; no coordinates).
 
 ## Sources & Attribution
 
-- **[secondary-synthesis]** `iliffe-1979` — Iliffe, J., *A Modern History of Tanganyika* (Cambridge, 1979), Ch. 2 *"Nature and men"* & *"Production, exchange, and social organisation"*, pp. 7, 14–18.
+- **[secondary-synthesis]** `iliffe-1979` — Iliffe, J., *A Modern History of Tanganyika* (Cambridge, 1979), Ch. 2 *"Nature and men"* & *"Production, exchange, and social organisation"*, pp. 7, 14–19; Ch. 3 *"The restructuring of indigenous economies"*, p. 67.

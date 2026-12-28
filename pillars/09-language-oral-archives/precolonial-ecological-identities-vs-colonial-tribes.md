@@ -20,10 +20,10 @@ societies:
   - ndendeule
   - bende
   - sandawe
-era_label: "Pre-1800 through 1930s CE (Historiographical & Oral-Archive Framework)"
-year_start: 1600
-year_end: 1935
-status: seed
+era_label: "c. 1800 through the 1940s CE (Historiographical & Oral-Archive Framework)"
+year_start: 1800
+year_end: 1945
+status: active-research
 evidence_tiers:
   - secondary-synthesis
   - linguistic
@@ -42,22 +42,24 @@ last_updated: "2026-12-28"
 
 ## Overview (English)
 
-A foundational insight for reading Tanzanian oral archives accurately is that **early 19th-century Tanganyika was not composed of discrete, bounded "tribes"** (Iliffe 1979, pp. 8–10, 318). Instead, individuals belonged simultaneously to overlapping families, lineages, clans, and chiefdoms, and collective names most often described **ecological niches or geographic directions** rather than rigid ethnic bloodlines—such as **Shambaa** (*Shambaai*, "where bananas thrive") versus **Bondei** ("people of the valley") (Iliffe 1979, p. 9). Rigid tribal boundaries were largely constructed in the 20th century under British **Indirect Rule**, when colonial administrators and local intermediaries codified fixed "tribal" units for taxation and native authorities (Iliffe 1979, Ch. 10, pp. 318–341).
+A foundational insight for reading Tanzanian oral archives accurately is that **early 19th-century Tanganyika was not inhabited by discrete, compact, identifiable "tribes"** (Iliffe 1979, pp. 8–9, 318). Each person belonged to several groups at once: family, lineage, chiefdom, and perhaps clan and tribe (Iliffe 1979, p. 318). In the east, collective names often described an **environment**, such as **Shambaa** (*Shambaai*, "where bananas thrive") and **Bondei** ("people of the valley"). West of the rift valley most were **political or directional**, such as **Sukuma** ("northerners") (Iliffe 1979, p. 9). Under British **Indirect Rule**, from 1925, *"Europeans and Africans combined to create a new political order based on mythical history"* (Iliffe 1979, p. 324). In Iliffe's words, *"Europeans believed Africans belonged to tribes; Africans built tribes to belong to"* (Iliffe 1979, p. 324).
 
 ## Muhtasari (Kiswahili)
 
-Msingi muhimu wa kusoma kumbukumbu za simulizi za Tanzania kwa usahihi ni kutambua kuwa **Tanganyika ya kabla ya karne ya 19 haikugawanyika katika "makabila" yenye mipaka migumu** (Iliffe 1979, uk. 8–10, 318). Badala yake, watu walikuwa na utambulisho mwingi unaoingiliana, na majina ya makundi mara nyingi yalielezea **mazingira ya kiikolojia au mwelekeo wa kijiografia**—kama **Washambaa** (*Shambaai*, "mahali migomba inapostawi") dhidi ya **Wabondei** ("watu wa bondeni") (Iliffe 1979, uk. 9). Mipaka migumu ya kikabila iliundwa zaidi karne ya 20 chini ya mfumo wa kikoloni wa **Indirect Rule** (Iliffe 1979, Sura ya 10, uk. 318–341).
+Msingi muhimu wa kusoma kumbukumbu za simulizi za Tanzania kwa usahihi ni kutambua kuwa **Tanganyika ya mwanzoni mwa karne ya 19 haikugawanyika katika "makabila" yenye mipaka iliyo wazi** (Iliffe 1979, uk. 8–9, 318). Kila mtu alikuwa sehemu ya makundi kadhaa kwa wakati mmoja. Upande wa mashariki majina ya makundi mara nyingi yalielezea **mazingira**, kama **Washambaa** (*Shambaai*, "mahali migomba inapostawi") na **Wabondei** ("watu wa bondeni"). Magharibi mwa bonde la ufa mengi yalitokana na **utemi au mwelekeo**, kama **Wasukuma** ("watu wa kaskazini") (Iliffe 1979, uk. 9). Chini ya mfumo wa Waingereza wa **Indirect Rule**, kuanzia 1925, Wazungu na Waafrika kwa pamoja waliunda mpangilio mpya wa kisiasa uliojengwa juu ya historia ya kubuni (Iliffe 1979, uk. 324).
 
 ## Ecological Naming, Frontier Settlement, and Colonial Codification
 
-- **Ecological & Botanical Naming in Eastern Tanganyika**: Where mountains met arid plains (*nyika*), collective identity reflected environmental adaptation: **Shambaa** meant *"people who live in a particular botanical environment"* (*Shambaai*, literally *"where bananas thrive"*), while their lowland neighbours were **Bondei**, literally *"people of the valley"*; similarly, ecological zones shaped the **Ngulu**, **Kaguru**, **Luguru**, and **Vidunda** (Iliffe 1979, p. 9).
-- **Fluid Frontiers & Slow Migration**: In 1800, Tanganyika remained a frontier being gradually settled from multiple directions—with vigorous settlement in the south-east (where **Makonde** and other groups joined ancestral **Ngindo** and **Ndendeule** populations in lands a 1616 Portuguese traveller had found sparsely populated) and in the west (ancestors of the **Bende** arriving from modern DRC/Zambia) (Iliffe 1979, p. 8). Rather than sudden mass migrations, oral traditions reflect small families of hunters and shifting cultivators gradually mingling, adapting, and merging imperceptibly into neighbouring groups (Iliffe 1979, pp. 8–9).
-- **Situational Pre-Colonial Identity vs. Indirect Rule (Ch. 10, pp. 318–341)**: Before colonialism, specific circumstances occasionally heightened broader consciousness—warfare forged **Hehe** identity, caravan travel taught westerners that coastal strangers called them **Nyamwezi** (and northerners **Sukuma**), and Kilindi state centralization reshaped Shambaa clans—yet identities stayed porous and overlapping (Iliffe 1979, p. 318). From the 1920s onward, British Indirect Rule required every African to belong to a single "tribe" with a codified chief and territory, hardening fluid ecological and directional labels into fixed administrative categories (Iliffe 1979, pp. 318–341).
+- **Ecological & Botanical Naming in Eastern Tanganyika**: Where mountains met arid plains (*nyika*), people were commonly classed by the environment they had adapted to. Iliffe quotes Feierman that the **Shambaa** are *"people who live in a particular botanical environment"* (*Shambaai*, literally *"where bananas thrive"*). Their lowland neighbours included the **Bondei**, literally *"people of the valley"*. **Ngulu**, **Kaguru**, **Luguru** and **Vidunda** all literally meant *"highlanders"* (Iliffe 1979, p. 9).
+- **Names in the West**: On the open plateau most names were political or showed direction. Those later called **Sukuma** were *"northerners"* to their southern neighbours (Iliffe 1979, p. 9).
+- **The Pastoralist Exception**: Iliffe holds that pastoralists, with their wide-ranging age-sets, *"alone in Tanganyika genuinely constituted tribes"* (Iliffe 1979, p. 20).
+- **Fluid Frontiers & Slow Migration**: In 1800 Tanganyika was still a frontier being settled from all directions. Immigration was probably most vigorous in the south-east, where **Makonde** and other groups from Mozambique joined the ancestors of the **Ngindo** and **Ndendeule** in lands a Portuguese traveller had found virtually uninhabited in 1616, and in the west, where ancestors of the **Bende** were arriving from modern DRC and Zambia. Traditions often picture great migrations, but Iliffe thinks these were rare: more often families of hunters or shifting cultivators spread gradually and mingled with those already there (Iliffe 1979, p. 8). Normally one group merged imperceptibly into another (Iliffe 1979, pp. 8–9).
+- **Situational Pre-Colonial Identity vs. Indirect Rule (Ch. 10)**: Before colonial rule some circumstances strengthened one identity over others: successful warfare stimulated **Hehe** consciousness, travel taught others that strangers called them **Nyamwezi**, and Shambaa clans atrophied under Kilindi rule. Yet groups remained *"so amorphous that to write of them is to oversimplify them"* (Iliffe 1979, p. 318). In the 1920s British administrators believed that every African belonged to a tribe, and one provincial commissioner told his staff that each tribe *"must be under a chief"*, though most knew that many peoples had none (Iliffe 1979, p. 323). Many Africans had their own reasons to build new units they could lead, and Iliffe calls the effort to create a Nyakyusa tribe *"as honest and constructive"* as the later effort to create a Tanganyikan nation (Iliffe 1979, pp. 324–325).
 
 ## Developmental Trajectory & Inflection Points
 
-- **What Thrived**: Fluid, ecology-based identities enabled rapid absorption of newcomers, cross-border *utani* alliances, and shared ritual landscapes across Tanganyika's frontiers.
-- **What Shifted or Stalled**: Colonial ethnographic mapping froze dynamic pre-colonial societies into static tribal lists—a distortion that Nirudishe explicitly guards against by pairing every registered society in `taxonomy/entities.json` with historiographical `identity_note` context.
+- **What Thrived**: Identity could change with place: by moving home and adapting to a new environment a person changed identity, as when Turu became Sandawe (Iliffe 1979, p. 10).
+- **What Shifted or Stalled**: Between the wars the chief emphasis was on tribal identity (Iliffe 1979, p. 318), and later sources often project those units into the past. This repository's own list of peoples carries the same risk; the `identity_note` field in `taxonomy/entities.json` exists to record such context.
 
 ## Archaeology & Field Research Leads
 
@@ -65,4 +67,4 @@ Msingi muhimu wa kusoma kumbukumbu za simulizi za Tanzania kwa usahihi ni kutamb
 
 ## Sources & Attribution
 
-- **[secondary-synthesis]** `iliffe-1979` — Iliffe, J., *A Modern History of Tanganyika* (Cambridge, 1979), Ch. 2 *"Nature and men"*, pp. 8–11; Ch. 10 *"The creation of tribes"*, pp. 318–341.
+- **[secondary-synthesis]** `iliffe-1979` — Iliffe, J., *A Modern History of Tanganyika* (Cambridge, 1979), Ch. 2 *"Nature and men"*, pp. 8–10, and *"Production, exchange, and social organisation"*, p. 20; Ch. 10 *"The creation of tribes"*, pp. 318, 323–325.

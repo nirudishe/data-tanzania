@@ -19,10 +19,10 @@ societies:
   - chagga
   - meru
   - pare
-era_label: "Late Stone Age through 1st millennium CE"
-year_start: -2000
-year_end: 1000
-status: seed
+era_label: "Many centuries BCE through the 18th century CE"
+year_start: null
+year_end: 1800
+status: active-research
 evidence_tiers:
   - linguistic
   - secondary-synthesis
@@ -32,7 +32,7 @@ development_themes:
   - continental-linguistic-crossroads
   - southern-cushitic-substratum
   - bantu-regional-diversification
-  - missing-thousand-years
+  - undocumented-millennium
 provenance: fetched
 source_ids:
   - iliffe-1979
@@ -41,29 +41,31 @@ last_updated: "2026-12-28"
 
 ## Overview (English)
 
-Tanzania is **the only country in Africa** where all four major continental language families—**Khoisan/click isolates**, **Cushitic** (Afro-Asiatic), **Chari-Nile / Nilotic**, and **Bantu** (Niger-Congo)—meet and persist side by side (Iliffe 1979, pp. 6–8). This extraordinary linguistic convergence preserves a living chronological archive of ancient East Africa: indigenous click-speaking foragers, **Southern Cushitic** herder-cultivators who arrived centuries before the Common Era without iron, successive **Nilotic** pastoralist migrations (**Tatoga**, later **Maasai**), and **Bantu** iron-working agriculturalists who diversified into distinct regional clusters across the first millennium CE (Iliffe 1979, pp. 6–8).
+Iliffe describes Tanganyika as **the only country in Africa** where languages of all four of the continent's major families were spoken: **Khoisan** (click languages), **Cushitic**, **Chari-Nile** (including Nilotic), and **Bantu** (Iliffe 1979, pp. 6–8). He follows Greenberg's 1963 classification. He describes them in turn: click-speaking hunters and gatherers; Cushitic herders and cultivators who did not at first use iron; **Nilotic** pastoralists (**Tatoga**, and much later **Maasai**); and iron-using **Bantu** cultivators, who came from the west in the centuries around the birth of Christ, long before the Maasai (Iliffe 1979, pp. 6–7).
 
 ## Muhtasari (Kiswahili)
 
-Tanzania ndiyo **nchi pekee barani Afrika** ambako familia nne kuu za lugha za bara—**lugha za mibonyezo (Khoisan)**, **Kikushiti**, **Kinailoti**, na **Kibantu**—zinakutana na kuishi pamoja (Iliffe 1979, uk. 6–8). Mkutano huu wa kipekee wa lugha ni kumbukumbu hai ya kronolojia ya kale ya Afrika Mashariki: wawindaji-wakusanyaji wa asili, wafugaji-wakulima wa **Kikushiti cha Kusini** walioingia karne nyingi kabla ya Kristo kabla ya matumizi ya chuma, mawimbi ya wafugaji wa **Kinailoti** (**Watatoga**, kisha **Wamasai**), na wakulima wahunzi wa **Kibantu** (Iliffe 1979, uk. 6–8).
+Iliffe anaieleza Tanganyika kuwa **nchi pekee barani Afrika** ambako lugha za familia zote nne kuu za bara zilizungumzwa: **Khoisan (lugha za mibonyezo)**, **Kikushiti**, **Chari-Nile** (pamoja na Kinailoti), na **Kibantu** (Iliffe 1979, uk. 6–8). Anazieleza moja baada ya nyingine: wawindaji na wakusanyaji; wafugaji na wakulima wa Kikushiti ambao mwanzoni hawakutumia chuma; wafugaji wa **Kinailoti** (**Watatoga**, na baadaye sana **Wamasai**); na wakulima wa **Kibantu** waliotumia chuma, waliotoka magharibi katika karne za karibu na kuzaliwa kwa Kristo, muda mrefu kabla ya Wamasai (Iliffe 1979, uk. 6–7).
 
 ## Linguistic Strata & Historical Sequence
 
-- **Wave 1 — Indigenous Click-Language Isolates**: Represented in Tanzania by the **Hadza** and **Sandawe** (on the plateau rim overlooking the central rift valley), whose ancestors were once far more widespread before gradual assimilation with incoming agro-pastoralist and farming peoples (Iliffe 1979, pp. 6, 8–9).
-- **Wave 2 — Southern Cushitic Agro-Pastoralists (Centuries BCE)**: Speaking Afro-Asiatic languages akin to those of Ethiopia, Southern Cushitic communities **herded and cultivated without initially using iron**, arriving from the north many centuries before the Common Era and settling the rift valley as far south as the **Southern Highlands** (Iliffe 1979, p. 6). Although many were later assimilated—leaving **Cushitic loanwords** embedded across central and southern Tanzanian Bantu languages—surviving Southern Cushitic communities include the **Iraqw**, **Gorowa**, **Burunge** (Burungi), **Alagwa**, **Assa**, and **Mbugu** (Ma'a) (Iliffe 1979, p. 6; entities registry). Iliffe specifically noted that the history of the Burunge, Gorowa, and Iraqw *"still remains to be written"* (Iliffe 1979, p. 6).
-- **Wave 3 — Nilotic (Chari-Nile) Pastoralists**: Arriving from the north in successive waves, earlier Nilotic migrations brought the largely pastoral **Tatoga** (ranging from the northern rift valley to Lake Victoria), followed much later by the **Maasai**, who controlled the central rift corridor by the 18th century (Iliffe 1979, p. 6).
-- **Wave 4 — Bantu Iron-Working Agriculturalists (from c. 500 BCE)**: Already smelting iron in Buhaya by c. 500 BCE, Bantu-speakers diversified into **four broad regional clusters** following Tanzania's natural ecology—south-east, Southern Highlands, Lake Victoria, and the western plateau stretching across to the north-east—plus a **distinct Bantu mountain language block** preserved in **Kilimanjaro (Chagga), Meru, and North Pare** (Iliffe 1979, p. 7, citing Nurse & Philippson's linguistic research).
+The group numbers follow Iliffe's order of description, not the order of arrival: Bantu-speakers came long before the Maasai.
+
+- **Group 1 — Indigenous Click-Language Isolates**: Iliffe names the **Sandawe**, on the plateau rim overlooking the rift valley, as at least one large Khoisan-speaking group that survived. Others *"had doubtless been assimilated"* by later arrivals (Iliffe 1979, pp. 6–7). The **Hadza** are not mentioned on these pages; see `sandawe-hadza-isolates`.
+- **Group 2 — Southern Cushitic Agro-Pastoralists (Centuries BCE)**: Speaking languages akin to those of Ethiopia, these communities **herded and cultivated but did not at first use iron**. They probably arrived from the north many centuries before the birth of Christ, and occupied the rift valley and its surroundings as far south as the **Southern Highlands**, for **Cushitic words** remained in many languages of the region (Iliffe 1979, p. 7). Iliffe names the **Iraqw**, **Gorowa**, and **Burunge** (Burungi) among surviving speakers, and says their history *"still remains to be written"* (Iliffe 1979, p. 7). Elsewhere he calls the **Mbugu** immigrant Cushitic pastoralists (Iliffe 1979, p. 22). The **Alagwa** and **Assa** are grouped here from this repository's entity registry, not from Iliffe.
+- **Group 3 — Nilotic (Chari-Nile) Pastoralists**: Probably in a series of migrations from the north, which brought the Nilotic ancestors of the largely pastoral **Tatoga** (ranging between the northern rift valley and Lake Victoria) and, much later, the **Maasai**, who had seized the rift valley by the eighteenth century (Iliffe 1979, p. 7).
+- **Group 4 — Bantu Iron-Using Cultivators (from c. 500 BCE)**: Archaeology suggests they were settled in the Bukoba district by about 500 BCE. Over the centuries they colonised most of the country, until more than ninety per cent of its people spoke Bantu languages. These formed **four large groups** that broadly followed the natural divisions—probably one in the south-east, then the Southern Highlands, Lake Victoria, and the western plateau stretching across to the north-east—while a **distinct Bantu group** survived in the mountains of **Kilimanjaro, Meru, and North Pare** (Iliffe 1979, p. 7). Iliffe presents this grouping as his own interpretation of research then in progress by Nurse and Philippson (Iliffe 1979, p. 7 n. 3).
 
 ## Developmental Trajectory & Inflection Points
 
-- **What Thrived**: Rather than total replacement, Tanzania's four language families coexisted in a mosaic of ecological specialization and bilingual borrowing—Cushitic livestock/subsistence vocabulary entered Bantu languages, Nyaturu farming vocabulary entered Sandawe, and Tatoga rainmaking lineages integrated into Sandawe clans (Iliffe 1979, pp. 6–9).
-- **What Shifted or Stalled**: Between Early Iron Age settlement (c. 500 BCE) and the earliest surviving oral traditions lies more than a millennium—Iliffe's **"missing thousand years"**—where only comparative historical linguistics and pottery sequences can reconstruct social change (Iliffe 1979, p. 7).
+- **What Thrived**: Speakers of the four families mingled, and some borrowing is visible. Cushitic words remained in many languages of the rift region (Iliffe 1979, p. 7), some Sandawe took herding and farming words from the Nyaturu, and their chief rainmaking clan claims to be Tatoga (Iliffe 1979, p. 9).
+- **What Shifted or Stalled**: Between Bantu settlement and the earliest oral traditions lie *"more than a thousand years which still remain unknown to the historian"*, though pottery shows regional styles developing (Iliffe 1979, p. 7).
 
 ## Archaeology & Field Research Leads
 
 - **Southern Cushitic History & Loanword Mapping**: Ingest Christopher Ehret's (1998) *An African Classical Age* into `data-tanzania` to map Southern Cushitic (*Iraqw*, *Gorowa*, *Burunge*, *Alagwa*, *Assa*, *Mbugu*) lexical reconstructions against Pastoral Neolithic archaeological sites in the northern/central rift valley (region-level only; no coordinates).
-- **Kilimanjaro–Meru–North Pare Linguistic Pocket**: Investigate the archaeological correlates of the distinct North-East mountain Bantu language block identified by Nurse & Philippson (Iliffe 1979, p. 7).
+- **Kilimanjaro–Meru–North Pare Linguistic Pocket**: Investigate the archaeological correlates of the distinct North-East mountain Bantu group that Iliffe infers from research by Nurse and Philippson (Iliffe 1979, p. 7).
 
 ## Sources & Attribution
 
-- **[secondary-synthesis]** `iliffe-1979` — Iliffe, J., *A Modern History of Tanganyika* (Cambridge, 1979), Ch. 2 *"Nature and men"*, pp. 6–9.
+- **[secondary-synthesis]** `iliffe-1979` — Iliffe, J., *A Modern History of Tanganyika* (Cambridge, 1979), Ch. 2 *"Nature and men"*, pp. 6–9, and *"Political organisation"*, p. 22.
