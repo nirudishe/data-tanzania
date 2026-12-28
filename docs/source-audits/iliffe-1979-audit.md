@@ -10,7 +10,7 @@ Each entry that cites `iliffe-1979` is checked claim by claim against the printe
 
 An entry citing `iliffe-1979` stays at `status: seed` until it has its own section below, headed `## Entry: <entry id>`, and the corrections in that section have been applied.
 
-**Verdicts:** *Supported* means the cited page says it. *Wrong page* means the book says it elsewhere. *Overstated* means the entry claims more than the book does. *Not in source* means no support was found on the pages cited.
+**Verdicts:** *Supported* means the cited page says it. *Wrong page* means the book says it elsewhere. *Overstated* means the entry claims more than the book does. *Not in source* means no support was found on the pages cited. *Uncited* means the entry does not attribute the claim to the book.
 
 ## Entry: chanzi-kolelo-tiita-and-lwembe-territorial-shrines
 
@@ -27,7 +27,9 @@ An entry citing `iliffe-1979` stays at `status: seed` until it has its own secti
 | Kibesa, Uluguru and Ngulu shrines; Bokero and Kolelo; black beasts; resident medium | 29 | 29 | Supported | None |
 | Chanzi, "the beginner", was associated with underground water movement | 30 | 30 | Overstated | Restore Iliffe's "apparently" |
 | Chanzi operated "similarly to Kolelo" | 30 | 30 | Not in source | Remove. Iliffe compares some Lake Nyasa shrines to Chanzi's or Kolelo's, not Chanzi's to Kolelo's |
-| Kinga priests at Lwembe claimed to antedate the Kinga chiefs, helped select chiefs and collected tribute | 30 | 30 | Supported | None |
+| Kinga priests at Lwembe belonged to a lineage claiming to antedate the Kinga chiefs | 30 | 30 | Supported | None |
+| Those priests were "selecting chiefs, and collecting tribute" | 30 | 30 | Overstated | Iliffe says they "exercised authority in" both. Restore that wording |
+| Shrine priesthoods often had wider authority than secular chiefs | 29–30 | 30 | Supported | None. Iliffe says "than many political leaders" |
 | Mkwawa destroyed the priestly clan of the Chanzi oracle | 82 | 82 | Supported | None |
 | Bokero/Kolelo cult and the Maji Maji rising | 168–170, 203 | 169–170, 204 | Wrong page | Cite 169–170, 204. Page 168 covers the outbreak and does not mention the cult |
 | Nyakyusa and Kinga leaders met at Lwembe in 1897 | 203, 207 | 204 | Wrong page | Cite 204 |
@@ -35,6 +37,8 @@ An entry citing `iliffe-1979` stays at `status: seed` until it has its own secti
 | The rising came "before" the Tiita shrine ceased to "sing" | 203, 207 | 208 | Overstated | Cite 208 and remove "before". Iliffe does not date the violation or link it to the rising |
 | Mkwawa's fall made Chanzi's shrine again a place of pilgrimage | 207–208 | 207–208 | Supported | None |
 | Lwembe's priest died shortly before 1914 and no successor could be compelled to accept seclusion | 203, 207 | 208 | Wrong page | Cite 208 |
+| German repression, shrine violations, Islam and Christianity "eroded" the territorial cults by 1914 | 82, 207–208 | 207–208 | Overstated | Iliffe describes a general loss of authority and the appeal of world religions, not these causes acting on these cults. Reworded |
+| "What Thrived": shrines bound neighbours into shared rainmaking calendars and checked chiefs | none | n/a | Uncited | Left as the entry's own interpretation; not attributed to Iliffe |
 | Overview (English and Kiswahili): later resistance to German rule | 203 | 204 | Wrong page | Cite 204 |
 | Ch. 2 title given as "Religious and intellectual life" | n/a | Contents | Not in source | Ch. 2 "Tanganyika in 1800", section "The problem of evil" |
 | Ch. 7 title given as "Indigenous religions" | n/a | Contents | Overstated | That is a section. Ch. 7 is "Religious and cultural change before 1914" |
