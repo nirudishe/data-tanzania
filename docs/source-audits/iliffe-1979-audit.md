@@ -197,11 +197,38 @@ The shrine claims repeat those in `chanzi-kolelo-tiita-and-lwembe-territorial-sh
 | Leakey's 186 Kondoa sites; Masao's surveys | none | n/a | Uncited | Left as a research lead, not attributed to Iliffe |
 | Ch. 2 section given as "Religious and intellectual life" | n/a | Contents | Not in source | "The problem of evil" |
 
+## Entry: kilwa-kisiwani-swahili-stone-towns
+
+**File:** `pillars/08-architecture/kilwa-kisiwani-swahili-stone-towns.md`
+**Audited:** 2026-12-28
+**Result:** passed. The corrections below were applied on 2026-12-28.
+
+| Claim | Cited | Found | Verdict | Correction |
+| :--- | :--- | :--- | :--- | :--- |
+| `year_start: 1000`, "1st Millennium CE" | none | 35–36 | Not in source | 1200, for the first known ruler. Earlier settlement is reported through the entries based on Chami (1994) |
+| Literate, Muslim, commercial coast; "beads of a rosary" | 35–36 | 35–36 | Supported | The image is credited to Sheriff |
+| Rose under Ali bin al-Hasan as "the southern gateway to the Sofala gold trade" | 36 | 35–36 | Overstated | Iliffe: first known ruler, on the route to the ports of modern Mozambique. He does not name Sofala here |
+| "One of the great stone-built port polities" | 36 | none | Not in source | Removed |
+| Shirazi claim and Shafi Islam; pilgrimage of 1410/11 | 36 | 36 | Supported | "By implication" Persian and "probably" long settled restored |
+| Southernmost harbour reachable "in a single monsoon cycle" | none | 36 | Overstated | "The most southerly point Arabian ships could easily reach" |
+| 250 years of decline "until" the 1698 expulsion | 36 | 36 | Overstated | 1505 to 1698 is 193 years. The decline ran about 250 years and the expulsion fell within it |
+| Decline began with the Portuguese in 1505 | 36 | 36 | Overstated | Iliffe says Kilwa was already in decline and unstable |
+| "Africanized *diwani* rulers" on the Mrima coast | 36–39 | 36 | Overstated | They were colonists from the Somali coast claiming to be Shirazi, "often becoming Africanised" |
+| *Mitepe* were "sewn-plank" | 36–39 | 37 | Not in source | Removed. Iliffe says locally built with matting sails, for the coasting trade only |
+| Swahili document of 1711 | 36–39 | 37 | Supported | Cite 37 |
+| "An African Sultan" drove out the Omanis in 1771; reoccupied 1784/85 | 36–39 | 37, 39 | Overstated | He called himself Shirazi; a French visitor described him as African. Both now given |
+| Weaving attested before the thirteenth century | 18, 36 | 18 | Supported | Cite 18 |
+| Dependence on slavery; *ustaarabu*; indifference to the interior | 36–39 | 37–39 | Supported | Pages narrowed |
+| French and Omani slave trading "forcefully merged" coast and interior | 36–39 | 39 | Overstated | Iliffe says the indifference "was at last breaking down" |
+| Maritime architecture, literate administration and Shafi scholarship thrived | none | none | Not in source | Removed. Iliffe calls the Tanganyikan coast "a cultural backwater" for poetry (p. 39) |
+| Kilwa "proves" a thriving urban civilisation by 1200 | none | 36 | Overstated | Rewritten as a question |
+
+The AD 630 and AD 956 dates come from this repository's entries based on Chami (1994). They were not rechecked against that book in this audit.
+
 ## Entries awaiting audit
 
 These cite `iliffe-1979` and stay at `seed` until audited:
 
 - `precolonial-agriculture-and-crafts`
-- `kilwa-kisiwani-swahili-stone-towns`
 - `four-language-families-and-cushitic-nilotic-strata`
 - `precolonial-ecological-identities-vs-colonial-tribes`

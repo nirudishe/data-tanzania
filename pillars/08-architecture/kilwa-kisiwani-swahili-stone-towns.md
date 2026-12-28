@@ -8,10 +8,10 @@ region: "Lindi Region (Kilwa), Mrima Coast (Rufiji to Pangani), and Zanzibar Arc
 societies:
   - swahili
   - shirazi
-era_label: "1st Millennium CE through 1785 CE"
-year_start: 1000
+era_label: "c. 1200–1785 CE"
+year_start: 1200
 year_end: 1785
-status: seed
+status: active-research
 evidence_tiers:
   - secondary-synthesis
   - archaeological
@@ -30,27 +30,31 @@ last_updated: "2026-12-28"
 
 ## Overview (English)
 
-Long before nineteenth-century interior caravans, a literate, Muslim, mercantile urban civilization flourished along the Tanzanian coast—linked to the Indian Ocean by monsoon winds and threaded together like *"the beads of a rosary"* by coastal shipping (Iliffe 1979, pp. 35–36). Its pre-eminent medieval center was **Kilwa Kisiwani**, which rose around **1200 CE** under **Ali bin al-Hasan** as the southern gateway to the Sofala gold trade and grew into one of the great stone-built port polities of the western Indian Ocean (Iliffe 1979, p. 36).
+Long before nineteenth-century interior caravans, a literate, Muslim, commercial society grew up along the Tanzanian coast. Its rhythm followed the Indian Ocean trade and the monsoon, and its small independent towns were likened by Abdul Sheriff to *"the beads of a rosary"* threaded by coastal shipping (Iliffe 1979, pp. 35–36). The most important was **Kilwa Kisiwani**, on the route to the Mozambique ports that exported gold. Its first known ruler, **Ali bin al-Hasan**, gained power around **1200 CE** (Iliffe 1979, pp. 35–36).
 
 ## Muhtasari (Kiswahili)
 
-Karne nyingi kabla ya misafara ya biashara ya karne ya 19, ustaarabu wa miji ya kibiashara yenye uandishi na Uislamu ulistawi katika pwani ya Tanzania, ukiunganishwa na Bahari ya Hindi kupitia pepo za msimu na meli za pwani (Iliffe 1979, uk. 35–36). Kituo chake kikuu cha zama za kati kilikuwa **Kilwa Kisiwani**, kilichopaa karibu na mwaka **1200 BK** chini ya **Ali bin al-Hasan** kama lango la biashara ya dhahabu ya Sofala (Iliffe 1979, uk. 36).
+Karne nyingi kabla ya misafara ya biashara ya karne ya 19, jamii ya kibiashara yenye uandishi na Uislamu ilikua katika pwani ya Tanzania, ikifuata biashara ya Bahari ya Hindi na pepo za msimu (Iliffe 1979, uk. 35–36). Mji muhimu zaidi ulikuwa **Kilwa Kisiwani**, kwenye njia ya kuelekea bandari za Msumbiji zilizosafirisha dhahabu. Mtawala wake wa kwanza anayejulikana, **Ali bin al-Hasan**, alipata madaraka karibu na mwaka **1200 BK** (Iliffe 1979, uk. 35–36).
 
 ## Historical Context & Practice
 
-Bantu-speaking peoples settled the coast in the first millennium CE, entering an existing Indian Ocean exchange exporting ivory, rhino horn, tortoise-shell, and coconut oil (Iliffe 1979, p. 35). Around **1200 CE**, **Ali bin al-Hasan**—claiming *Shirazi* (Persian) ancestry via older settlements on the Somali coast—established Shafi Sunni Muslim rule at **Kilwa Kisiwani**, the southernmost harbor Arabian dhows could comfortably reach in a single monsoon cycle. By **1410/11**, Kilwa's ruler made a recorded pilgrimage to Mecca, and coastal weaving is attested archaeologically before the thirteenth century (Iliffe 1979, pp. 18, 36).
+When Bantu-speaking peoples occupied the coast in the first millennium CE, Indian Ocean merchants already knew it as a source of ivory, rhino horn, tortoise-shell, and coconut oil (Iliffe 1979, p. 35). **Ali bin al-Hasan** claimed to be *Shirazi*, by implication Persian, but his ancestors had probably long been settled on the coast of modern Somalia. He and his town were Sunni Muslims of the Shafi school. Kilwa lay at the most southerly point Arabian ships could easily reach. In **1410/11** its ruler made a recorded pilgrimage to Mecca (Iliffe 1979, p. 36). There is archaeological evidence of weaving on the southern coast from before the thirteenth century (Iliffe 1979, p. 18).
 
-Following the Portuguese storming and looting of Kilwa in **1505**, the coast endured 250 years of commercial contraction until local insurrection and Omani naval intervention expelled the Portuguese north of the Ruvuma in **1698** (Iliffe 1979, p. 36). During the seventeenth and eighteenth centuries, Africanized *diwani* rulers consolidated autonomous towns along the Mrima coast (between the Rufiji delta and Pangani estuary). Coastal trade moved in locally built sewn-plank *mitepe* vessels with matting sails; the earliest known written **Swahili** document dates to **1711**, and in **1771** an African Sultan of Kilwa expelled the Omani garrison before Oman reoccupied the island in **1784/85** (Iliffe 1979, pp. 36–39).
+Archaeology places settlement at Kilwa earlier than its first known ruler. This repository's entries based on Chami (1994) report a radiocarbon date of AD 630 for Kilwa Period I, and note that the *Kilwa Chronicle* gives AD 956 for its Shirazi founders but was written centuries later. See `coastal-bantu-origins-and-historiography-of-swahili-genesis` and `first-millennium-coastal-elites-and-gateway-polities`.
+
+Kilwa was already in commercial decline and politically unstable when the Portuguese stormed and looted it in **1505**. Iliffe calls the next 250 years *"a time of impoverishment and decay"*. Within that period, in **1698**, local insurrection and Omani seamen expelled the Portuguese from the coast north of the Ruvuma, though Omani control was then sporadic (Iliffe 1979, p. 36). In the seventeenth and eighteenth centuries colonists from the Somali coast who claimed to be Shirazi became *diwani*, or rulers, of many settlements on the Mrima coast between the Rufiji delta and the Pangani estuary, often becoming Africanised (Iliffe 1979, p. 36).
+
+The coasting trade was largely carried in Swahili-owned *mitepe*, locally built with matting sails, while overseas trade depended on Arab and Indian vessels. The earliest known document in **Swahili** dates from **1711**. In **1771** the Sultan of Kilwa drove out the Omani garrison. He called himself Shirazi, but a French visitor described him as African (Iliffe 1979, p. 37). A force from Oman reoccupied Kilwa in **1784 or 1785** (Iliffe 1979, p. 39).
 
 ## Developmental Trajectory & Inflection Points
 
-- **What Thrived**: Maritime architecture, literate administration, Shafi Islamic scholarship, *mitepe* boatbuilding, and cosmopolitan Indian Ocean brokerage connecting African resources to Arabia, India, and beyond.
-- **What Shifted or Stalled**: First, the 1505 Portuguese disruption diverted gold and maritime wealth toward Mozambique and Goa. Second, unlike inland economies, coastal towns developed deep dependence on agricultural slavery and an insular *ustaarabu* ethos that long remained indifferent to the inland peoples—until late-18th-century French and Omani slave-trading pressures forcefully merged coastal and interior destinies (Iliffe 1979, pp. 36–39).
-- **Open Reflection**: Kilwa Kisiwani proves Tanzania possessed thriving urban port civilization by 1200 CE, while its long detachment from the interior explains why coastal literacy and maritime capital did not organically integrate with inland iron and agricultural economies earlier.
+- **What Thrived**: Swahili literacy, *mitepe* boatbuilding, and trade between the mainland and the Indian Ocean (Iliffe 1979, pp. 37–39).
+- **What Shifted or Stalled**: After 1505 the Portuguese sought to redirect Indian Ocean trade toward their bases at Mozambique and Goa (Iliffe 1979, p. 36). Coastal society was more dependent on slavery than any in the interior (Iliffe 1979, p. 37), and its ideal of *ustaarabu* ('Arabness') let the Swahili feel superior to inland peoples, to whom they had long been indifferent. By the late eighteenth century that indifference was breaking down as caravans came more often from the interior, while French slave traders and Omani forces arrived by sea (Iliffe 1979, pp. 38–39).
+- **Open Reflection**: Kilwa was a trading town with a known ruler by about 1200 CE, yet the coast stayed apart from the interior for centuries. How far did that distance keep coastal literacy and wealth from reaching inland societies?
 
 ## Archaeology & Field Research Leads
 
-- **Mrima Coast Pre-1800 Urbanism**: Systematic survey of lesser-studied Mrima stone-town settlements between the Rufiji delta and Pangani estuary to balance the heavy focus on Kilwa.
+- **Mrima Coast Pre-1800 Urbanism**: Systematic survey of lesser-studied Mrima towns between the Rufiji delta and Pangani estuary to balance the heavy focus on Kilwa.
 - **Inland–Coast Interface Chronology**: Excavate 12th–18th-century exchange zones immediately inland of Kilwa to track when and how coastal cloth, beads, and weaving technology moved upcountry (region-level only; no coordinates).
 
 ## Sources & Attribution
