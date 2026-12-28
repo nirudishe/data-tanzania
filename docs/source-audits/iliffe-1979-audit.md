@@ -92,11 +92,34 @@ Ch. 6, "The Maji Maji rebellion, 1905–7", is cited in the text but missing fro
 
 `shorter-1972` was listed as a source but no claim cites it directly and it was not consulted. It moves from `source_ids` to further reading.
 
+## Entry: mbegha-and-kimweri-usambara
+
+**File:** `pillars/01-heroes/mbegha-and-kimweri-usambara.md`
+**Audited:** 2026-12-28
+**Result:** passed. The corrections below were applied on 2026-12-28.
+
+| Claim | Cited | Found | Verdict | Correction |
+| :--- | :--- | :--- | :--- | :--- |
+| Mbegha, wandering hunter from Ungulu, remembered as founder | 22 | 10, 22 | Supported | Legend on p. 10 now cited, with Iliffe's note that its age is unknown |
+| `year_start: 1740`, "18th Century" | none | none | Not in source | `null` and "Before 1800". The pages cited do not date Mbegha |
+| Mbegha united the Shambaa by hunting, diplomacy, "judicial mediation" and marriage | 22, 28 | 22 | Overstated | Iliffe: "By violence, cunning, diplomacy, and marriage". Violence and cunning had been left out |
+| Feared at first as an outsider with bush powers | 22, 28 | 10 | Wrong page | Cite 10. Page 28 calls him "clearly a witch before the Shambaa domesticated him" |
+| Mbugu pressure on Shambaa clan-chiefdoms | 22 | 22 | Supported | None |
+| Vugha, 3,000 people in 1857; sub-chiefs restrained by maternal uncles | 22 | 22 | Supported | None |
+| Built on "ecological stewardship"; flourished "for over a century"; "banana-grove agricultural surplus" | 22, 65–66 | none | Not in source | Removed |
+| Kimweri ruled c. 1815–1862 at the kingdom's peak | 65–66 | 65 | Supported | "Already threatened" added |
+| Authority reached "toward the coast" | 65 | 65 | Overstated | Iliffe says only the plains to the east |
+| Zigua "contested" the Pangani valley | 65 | 65 | Overstated | They "gained control" of it |
+| Kiva began from Bondei resentment alone | 65–66 | 65–66 | Overstated | Shekulwavu sought Bondei help and agreed to the expulsion. The later massacre and defeat added |
+| *Pato*, gunmen and slave raiding | 65–66 | 66 | Supported | None |
+| Usambara "was not" brought down by lack of statecraft | none | 66 | Overstated | Rewritten as a question, with Iliffe's view and his disagreement with Feierman noted |
+
+`feierman-1974` was listed as a source but was known only through Iliffe. It moves from `source_ids` to further reading.
+
 ## Entries awaiting audit
 
 These cite `iliffe-1979` and stay at `seed` until audited:
 
-- `mbegha-and-kimweri-usambara`
 - `ugweno-shana-suya-founders`
 - `precolonial-agriculture-and-crafts`
 - `creator-and-rain-shrines`
