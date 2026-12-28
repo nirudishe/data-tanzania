@@ -158,12 +158,31 @@ Ch. 6, "The Maji Maji rebellion, 1905–7", is cited in the text but missing fro
 
 The shrine claims repeat those in `chanzi-kolelo-tiita-and-lwembe-territorial-shrines` and carry the same verdicts.
 
+## Entry: kubandwa-buswezi-spirit-cults
+
+**File:** `pillars/04-spirituality/kubandwa-buswezi-spirit-cults.md`
+**Audited:** 2026-12-28
+**Result:** passed. The corrections below were applied on 2026-12-28.
+
+| Claim | Cited | Found | Verdict | Correction |
+| :--- | :--- | :--- | :--- | :--- |
+| All the traditions listed are "pre-19th-century" | 30–32 | 30–31 | Overstated | It is "not clear" whether *buswezi* existed by 1800, and Iliffe finds the extent of possession hard to know |
+| *Simbo* was a "healing" dance shown in Kondoa-area paintings | 30–32 | 30 | Not in source | Iliffe says it combated witchcraft and is in "rock-paintings", with no place named. "Probably ancient" restored |
+| Zaramo and Ngindo possession predates the nineteenth century | 30–32 | 30 | Overstated | "Appear to antedate" restored |
+| Chwezi spirits; pre-Hinda dynasty; Lyangombe, Mukasa, Irungu; priest-mediums | 30–32 | 31 | Supported | None |
+| Wamara was the "supreme" spirit | 30–32 | 31 | Overstated | "The most important spirit in Buhaya" |
+| *Kubandwa* was a "unified state-supervised cosmology" | 30–32 | 31–32 | Overstated | Iliffe: the cult absorbed other practices while coming under political control. He calls it "a state religion" |
+| *Buswezi*: Tusi origin, Lyangombe, open to ordinary people, chiefs could not hold office | 30–32 | 31 | Supported | None |
+| Four directions and their figures | 32 | 32 | Overstated | "Often" restored, with Iliffe's note that accounts differ (p. 32 n. 1) |
+| "The exact same" pantheon; an "egalitarian, counter-hegemonic mutual-aid guild" | none | 31–32 | Not in source | The cult "differed greatly in structure". Replaced with Iliffe's "potentially oppositional mystery cult" |
+| Chronology thin because of oral initiation, compared with Islam | none | none | Not in source | Reduced to what Iliffe says is uncertain |
+| `year_end: 1890` | none | none | Not in source | `null` |
+
 ## Entries awaiting audit
 
 These cite `iliffe-1979` and stay at `seed` until audited:
 
 - `precolonial-agriculture-and-crafts`
-- `kubandwa-buswezi-spirit-cults`
 - `sandawe-simbo-and-ancient-spirit-possession`
 - `kilwa-kisiwani-swahili-stone-towns`
 - `four-language-families-and-cushitic-nilotic-strata`
