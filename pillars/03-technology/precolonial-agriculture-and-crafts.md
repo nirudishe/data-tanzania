@@ -19,7 +19,7 @@ societies:
 era_label: "c. 500 BCE through 1800 CE"
 year_start: -500
 year_end: 1800
-status: active-research
+status: seed
 evidence_tiers:
   - secondary-synthesis
   - archaeological
@@ -33,7 +33,7 @@ development_themes:
 provenance: fetched
 source_ids:
   - iliffe-1979
-last_updated: "2026-12-13"
+last_updated: "2026-12-28"
 ---
 
 ## Overview (English)

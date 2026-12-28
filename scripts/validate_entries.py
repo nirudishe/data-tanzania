@@ -10,6 +10,8 @@ Checks, in order:
   3. Entry front matter references only known source ids and known entities.
   4. Provenance discipline: content derived from model recall may never be
      promoted above `seed`, because it has not been checked against a source.
+  5. Source audits: an entry citing a source listed in AUDITED_SOURCES stays at
+     `seed` until that source's audit file has a section for the entry recording a pass.
 """
 
 import json
@@ -34,6 +36,12 @@ REQUIRED_SECTIONS = [
 PROVENANCE_TOKENS = {"fetched", "bibliographic", "model-recall"}
 # Statuses that assert a human has checked the content against evidence.
 EVIDENCE_REQUIRED_STATUSES = {"peer-reviewed", "living"}
+# Sources whose citations must be audited entry by entry, and their audit files.
+# An audited entry has its own section there: a `## Entry: <entry id>` heading and
+# a `**Result:** passed` line.
+AUDITED_SOURCES = {
+    "iliffe-1979": ROOT / "docs" / "source-audits" / "iliffe-1979-audit.md",
+}
 # Entity kinds an entry may list in `societies`.
 SOCIETY_KINDS = {"people", "polity", "dynasty"}
 # Entity kinds an entry may list in `institutions`.
@@ -56,6 +64,8 @@ def parse_simple_yaml(frontmatter: str) -> dict:
         if ":" in line:
             key, val = line.split(":", 1)
             key = key.strip()
+            if key in data:
+                raise ValueError(f"Duplicate key: {key}")
             val = val.strip()
             if val == "":
                 data[key] = []
@@ -72,6 +82,8 @@ def parse_simple_yaml(frontmatter: str) -> dict:
                     data[key] = int(val)
                 else:
                     data[key] = val.strip('"').strip("'")
+        else:
+            raise ValueError(f"Unrecognised line: {line}")
     return data
 
 
@@ -153,6 +165,33 @@ def check_registry(errors: list[str]):
                 )
 
     return src_ids, ent_by_id
+
+
+def audited_entry_ids(audit_path: Path) -> set[str]:
+    """Entry ids whose own section in a source audit file records a pass."""
+    if not audit_path.exists():
+        return set()
+    text = audit_path.read_text(encoding="utf-8")
+    text = re.sub(r"<!--.*?-->|^```.*?^```", "", text, flags=re.DOTALL | re.MULTILINE)
+    audited = set()
+    for section in re.split(r"^(?=## )", text, flags=re.MULTILINE):
+        heading = re.match(r"## Entry: ([a-z0-9-]+)[ \t]*(?:\n|$)", section)
+        if heading and re.search(r"^\*\*Result:\*\* passed\b", section, re.MULTILINE):
+            audited.add(heading.group(1))
+    return audited
+
+
+def check_source_audits(meta: dict) -> list[str]:
+    """Entries above `seed` need an audit section for every audited source they cite."""
+    source_ids = meta.get("source_ids")
+    if meta.get("status") == "seed" or not isinstance(source_ids, list):
+        return []
+    return [
+        f"status '{meta.get('status')}' is not allowed: it cites '{sid}' but has no audit section "
+        f"'## Entry: {meta.get('id')}' with '**Result:** passed' in {AUDITED_SOURCES[sid].relative_to(ROOT).as_posix()}"
+        for sid in source_ids
+        if sid in AUDITED_SOURCES and meta.get("id") not in audited_entry_ids(AUDITED_SOURCES[sid])
+    ]
 
 
 def validate_file(md_path: Path, schema: dict, src_ids: set, ent_by_id: dict) -> list[str]:
@@ -258,6 +297,8 @@ def validate_file(md_path: Path, schema: dict, src_ids: set, ent_by_id: dict) ->
             errors.append(
                 f"status '{meta.get('status')}' is not allowed while provenance includes 'model-recall'"
             )
+
+    errors.extend(check_source_audits(meta))
 
     for sec in REQUIRED_SECTIONS:
         if sec not in body:

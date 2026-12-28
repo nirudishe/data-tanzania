@@ -11,7 +11,7 @@ societies:
 era_label: "1st Millennium CE through 1785 CE"
 year_start: 1000
 year_end: 1785
-status: active-research
+status: seed
 evidence_tiers:
   - secondary-synthesis
   - archaeological
@@ -25,7 +25,7 @@ development_themes:
 provenance: fetched
 source_ids:
   - iliffe-1979
-last_updated: "2026-12-13"
+last_updated: "2026-12-28"
 ---
 
 ## Overview (English)

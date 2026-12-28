@@ -20,8 +20,8 @@ societies:
   - bena
   - kinga
   - nyakyusa
-era_label: "Pre-1800 through early 20th century CE"
-year_start: 1500
+era_label: "19th century to 1914 CE; origins undated, possibly much older"
+year_start: null
 year_end: 1914
 status: active-research
 evidence_tiers:
@@ -37,28 +37,28 @@ development_themes:
 provenance: fetched
 source_ids:
   - iliffe-1979
-last_updated: "2026-12-16"
+last_updated: "2026-12-28"
 ---
 
 ## Overview (English)
 
-Long before colonial boundaries hardened ethnic divisions, Tanganyika hosted at least four major **supra-ethnic territorial shrine complexes**—**Tiita** (Unyaturu), **Kolelo/Bokero** (Uluguru, Rufiji, and Ngulu), **Chanzi** (escarpment above the Kilombero), and **Lwembe** (northern and eastern shores of Lake Nyasa)—that presided over everyone living in their ecological regions regardless of ethnic identity (Iliffe 1979, pp. 29–30). Operated by hereditary priesthoods and spirit mediums whose ritual jurisdiction often exceeded that of secular chiefs, these shrines anchored rainmaking, agricultural fertility, political legitimacy, and later multi-ethnic resistance to German rule (Iliffe 1979, pp. 29–30, 82, 203, 207–208).
+Long before colonial boundaries hardened ethnic divisions, Tanganyika hosted four **supra-ethnic territorial shrine complexes**—**Tiita** (Unyaturu), **Kolelo/Bokero** (Uluguru, Rufiji, and Ngulu), **Chanzi** (escarpment above the Kilombero), and **Lwembe** (northern and eastern shores of Lake Nyasa)—that presided over everyone living in their ecological regions regardless of ethnic identity (Iliffe 1979, pp. 29–30). Operated by hereditary priesthoods and spirit mediums whose ritual jurisdiction often exceeded that of secular chiefs, these shrines anchored rainmaking, agricultural fertility, political legitimacy, and later multi-ethnic resistance to German rule (Iliffe 1979, pp. 29–30, 82, 204, 207–208).
 
 ## Muhtasari (Kiswahili)
 
-Muda mrefu kabla ya mipaka ya kikoloni kuimarisha mgawanyiko wa kikabila, Tanganyika ilikuwa na mifumo minne mikubwa ya **mahali patakatifu pa kieneo** iliyovuka mipaka ya makabila—**Tiita** (Unyaturu), **Kolelo/Bokero** (Uluguru, Rufiji na Ngulu), **Chanzi** (mteremko juu ya bonde la Kilombero), na **Lwembe** (pwani ya kaskazini na mashariki ya Ziwa Nyasa)—ambayo ilihudumia wakazi wote bila kujali asili yao (Iliffe 1979, uk. 29–30). Maeneo haya yalisimamiwa na makuhani wa kurithi na waaguzi walioongoza ibada za mvua, rutuba ya mashamba, na baadaye kuunganisha mapambano dhidi ya ukoloni wa Kijerumani (Iliffe 1979, uk. 29–30, 82, 203, 207–208).
+Muda mrefu kabla ya mipaka ya kikoloni kuimarisha mgawanyiko wa kikabila, Tanganyika ilikuwa na mifumo minne ya **mahali patakatifu pa kieneo** iliyovuka mipaka ya makabila—**Tiita** (Unyaturu), **Kolelo/Bokero** (Uluguru, Rufiji na Ngulu), **Chanzi** (mteremko juu ya bonde la Kilombero), na **Lwembe** (pwani ya kaskazini na mashariki ya Ziwa Nyasa)—ambayo ilihudumia wakazi wote bila kujali asili yao (Iliffe 1979, uk. 29–30). Maeneo haya yalisimamiwa na makuhani wa kurithi na waaguzi walioongoza ibada za mvua, rutuba ya mashamba, na baadaye kuunganisha mapambano dhidi ya ukoloni wa Kijerumani (Iliffe 1979, uk. 29–30, 82, 204, 207–208).
 
 ## The Four Territorial Shrine Complexes
 
-- **Chanzi ("The Beginner", Kilombero Escarpment)**: Situated on the face of the escarpment above the Kilombero valley, the oracle of **Chanzi** (*"the beginner"*) was associated with **subterranean water movement** interpreted by hereditary priests, operating similarly to Kolelo (Iliffe 1979, p. 30). During the 19th-century expansion of the Hehe state, **Mkwawa** *"destroyed the whole priestly clan of the Chanzi oracle, but no details survive"* (Iliffe 1979, p. 82). Following Mkwawa's fall in 1898, ***"Mkwawa's fall made Chanzi's shrine again a place of pilgrimage"*** (Iliffe 1979, pp. 207–208, citing *Missions-Blätter der St. Benediktus-Genossenschaft*, June 1908).
-- **Kolelo / Bokero (Uluguru, Rufiji, and Ngulu)**: Comprising at least three linked shrines—at **Kibesa** on the Rufiji (where the deity was called **Bokero**), on the eastern face of the **Uluguru Mountains**, and in the **Ngulu Hills** (where the deity was called **Kolelo**)—this network drew annual pilgrimages by descent-group heads bringing **black beasts** (symbolizing rain clouds) to obtain rain and fertility medicines via resident possessed mediums (Iliffe 1979, p. 29). Its supra-ethnic authority later provided the spiritual framework for the 1905–1907 Maji Maji uprising (Iliffe 1979, pp. 168–170, 203).
-- **Tiita Rain Shrine (Unyaturu)**: The northernmost of the four complexes, **Tiita** combined rainmaking with a deity symbolized by the sun (Iliffe 1979, p. 29). In 1908, invulnerability medicine distributed at Tiita—and obtained from **Gidamausa of Dongobesh**, the greatest of **Tatoga** rainmakers—united **Nyiramba**, **Mbugwe**, and **Nyaturu** communities in an abortive multi-ethnic uprising before the shrine *"ceased to 'sing' when violated by a German officer"* (Iliffe 1979, pp. 203, 207).
-- **Lwembe and Lake Nyasa Oracular Shrines**: Around the northern and eastern shores of Lake Nyasa, older oracular shrines merged with the hero-cult of Nyakyusa chiefly ancestors. **Kinga** priests who sacrificed annually at **Lwembe** in Unyakyusa belonged to a lineage claiming to **antedate the Kinga chiefs**, monopolizing ritual authority, selecting chiefs, and collecting tribute (Iliffe 1979, p. 30). In 1897, Nyakyusa and Kinga leaders convened at Lwembe before confronting German forces; when Lwembe's priest died shortly before 1914, no Nyakyusa could be compelled to accept the office's obligatory seclusion (Iliffe 1979, pp. 203, 207).
+- **Chanzi ("The Beginner", Kilombero Escarpment)**: Situated on the face of the escarpment above the Kilombero valley, the oracle of **Chanzi** (*"the beginner"*) was apparently associated with **subterranean water movement** interpreted by priests (Iliffe 1979, p. 30). During the 19th-century expansion of the Hehe state, **Mkwawa** *"destroyed the whole priestly clan of the Chanzi oracle, but no details survive"* (Iliffe 1979, p. 82). Following Mkwawa's fall in 1898, ***"Mkwawa's fall made Chanzi's shrine again a place of pilgrimage"*** (Iliffe 1979, pp. 207–208, citing *Missions-Blätter der St. Benediktus-Genossenschaft*, June 1908).
+- **Kolelo / Bokero (Uluguru, Rufiji, and Ngulu)**: Comprising at least three linked shrines—at **Kibesa** on the Rufiji (where the deity was called **Bokero**), on the eastern face of the **Uluguru Mountains**, and in the **Ngulu Hills** (where the deity was called **Kolelo**)—this network drew annual pilgrimages by descent-group heads bringing **black beasts** (symbolizing rain clouds) to obtain rain and fertility medicines via resident possessed mediums (Iliffe 1979, p. 29). Its supra-ethnic authority later provided the spiritual framework for the 1905–1907 Maji Maji uprising (Iliffe 1979, pp. 169–170, 204).
+- **Tiita Rain Shrine (Unyaturu)**: The northernmost of the four complexes, **Tiita** combined rainmaking with a deity symbolized by the sun (Iliffe 1979, p. 29). In 1908, invulnerability medicine distributed at Tiita—and obtained from **Gidamausa of Dongobesh**, the greatest of **Tatoga** rainmakers—united **Nyiramba**, **Mbugwe**, and **Nyaturu** communities in an abortive multi-ethnic uprising (Iliffe 1979, p. 204). By the end of German rule the shrine had *"ceased to 'sing' when violated by a German officer"* (Iliffe 1979, p. 208).
+- **Lwembe and Lake Nyasa Oracular Shrines**: Around the northern and eastern shores of Lake Nyasa, older oracular shrines merged with the hero-cult of Nyakyusa chiefly ancestors. **Kinga** priests who sacrificed annually at **Lwembe** in Unyakyusa belonged to a lineage claiming to **antedate the Kinga chiefs**, monopolizing ritual functions and exercising authority in selecting chiefs and collecting tribute (Iliffe 1979, p. 30). In 1897, Nyakyusa and Kinga leaders convened at Lwembe before confronting German forces (Iliffe 1979, p. 204). When Lwembe's priest died shortly before 1914, no Nyakyusa could be compelled to accept the office's obligatory seclusion (Iliffe 1979, p. 208).
 
 ## Developmental Trajectory & Inflection Points
 
 - **What Thrived**: Territorial shrines acted as cross-cultural institutions of ecological governance and political balance—binding farmers, herders, and neighbouring lineages into shared rainmaking calendars and checking the absolute power of secular chiefs.
-- **What Shifted or Stalled**: First 19th-century military centralization (such as Mkwawa's destruction of the Chanzi priestly clan) and then German colonial repression, shrine violations, and the rapid spread of Islam and Christianity eroded the institutional authority of these small-scale territorial cults by 1914 (Iliffe 1979, pp. 82, 207–208).
+- **What Shifted or Stalled**: Mkwawa destroyed the Chanzi priestly clan in the 19th century (Iliffe 1979, p. 82). Under German rule indigenous religions mostly lost authority and vitality, especially in its final years, though Chanzi's shrine revived. Iliffe suggests that for people who wanted to take part in the colonial world, adapting these small-scale religions was often less satisfying than adopting a world religion (Iliffe 1979, pp. 207–208).
 
 ## Archaeology & Field Research Leads
 
@@ -67,4 +67,4 @@ Muda mrefu kabla ya mipaka ya kikoloni kuimarisha mgawanyiko wa kikabila, Tangan
 
 ## Sources & Attribution
 
-- **[secondary-synthesis]** `iliffe-1979` — Iliffe, J., *A Modern History of Tanganyika* (Cambridge, 1979), Ch. 2 *"Religious and intellectual life"*, pp. 29–30; Ch. 3, p. 82; Ch. 7 *"Indigenous religions"*, pp. 203, 207–208.
+- **[secondary-synthesis]** `iliffe-1979` — Iliffe, J., *A Modern History of Tanganyika* (Cambridge, 1979), Ch. 2 *"Tanganyika in 1800"* (section *"The problem of evil"*), pp. 29–30; Ch. 3 *"The nineteenth century"*, p. 82; Ch. 6 *"The Maji Maji rebellion, 1905–7"*, pp. 169–170; Ch. 7 *"Religious and cultural change before 1914"* (section *"Indigenous religions"*), pp. 204, 207–208. Checked claim by claim in `docs/source-audits/iliffe-1979-audit.md`.

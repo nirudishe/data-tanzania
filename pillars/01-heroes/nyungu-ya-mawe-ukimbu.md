@@ -12,7 +12,7 @@ societies:
 era_label: "c. 1870s–1895 CE"
 year_start: 1870
 year_end: 1895
-status: active-research
+status: seed
 evidence_tiers:
   - secondary-synthesis
   - oral-tradition
@@ -26,7 +26,7 @@ provenance: fetched
 source_ids:
   - iliffe-1979
   - shorter-1972
-last_updated: "2026-12-13"
+last_updated: "2026-12-28"
 ---
 
 ## Overview (English)

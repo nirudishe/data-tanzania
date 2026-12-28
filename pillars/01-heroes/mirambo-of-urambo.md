@@ -11,7 +11,7 @@ societies:
 era_label: "c. 1860s–1884 CE"
 year_start: 1860
 year_end: 1884
-status: active-research
+status: seed
 evidence_tiers:
   - secondary-synthesis
   - written-chronicle
@@ -25,7 +25,7 @@ provenance: fetched
 source_ids:
   - iliffe-1979
   - roberts-1968
-last_updated: "2026-12-13"
+last_updated: "2026-12-28"
 ---
 
 ## Overview (English)

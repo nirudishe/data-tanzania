@@ -15,7 +15,7 @@ societies:
 era_label: "Pre-1800 (with rock-art roots extending deep into prehistory)"
 year_start: -1000
 year_end: 1850
-status: active-research
+status: seed
 evidence_tiers:
   - secondary-synthesis
   - archaeological
@@ -28,7 +28,7 @@ development_themes:
 provenance: fetched
 source_ids:
   - iliffe-1979
-last_updated: "2026-12-16"
+last_updated: "2026-12-28"
 ---
 
 ## Overview (English)

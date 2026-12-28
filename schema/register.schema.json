@@ -148,6 +148,7 @@
             "open",
             "paywalled",
             "library-only",
+            "consulted-copy",
             "unknown"
           ]
         },

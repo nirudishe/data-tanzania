@@ -11,7 +11,7 @@ societies:
 era_label: "Pre-1800s (Ancient North-East State Formation through 19th Century)"
 year_start: null
 year_end: 1890
-status: active-research
+status: seed
 evidence_tiers:
   - secondary-synthesis
   - oral-tradition
@@ -24,7 +24,7 @@ development_themes:
 provenance: fetched
 source_ids:
   - iliffe-1979
-last_updated: "2026-12-13"
+last_updated: "2026-12-28"
 ---
 
 ## Overview (English)
