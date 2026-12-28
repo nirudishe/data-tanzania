@@ -54,8 +54,8 @@ Ch. 6, "The Maji Maji rebellion, 1905–7", is cited in the text but missing fro
 | Claim | Cited | Found | Verdict | Correction |
 | :--- | :--- | :--- | :--- | :--- |
 | Most celebrated state-builder of the western plateau; rose in the late 1860s from a minor chiefdom north-west of Tabora | 62–63 | 62 | Overstated | Iliffe calls him "the most famous" ruler and says his 'empire' was "not based on new political principles". Reworded in English and Kiswahili |
-| `year_start: 1860`, "c. 1860s" | none | 62 | Overstated | Label becomes "Late 1860s". 1860 is kept only as the start of that decade |
-| Fought for the routes to Lake Victoria and Manyema against Unyanyembe | 62–63 | 62 | Supported | None |
+| `year_start: 1860`, "c. 1860s" | none | 62 | Overstated | Label becomes "Late 1860s"; year becomes `null` |
+| Fought for the routes to Lake Victoria and Manyema against Unyanyembe | 62–63 | 62 | Overstated | Iliffe says power rested on control of these routes, and that Unyanyembe was his enemy |
 | Led his men personally, unlike other Nyamwezi chiefs; followers felt part of a great kingdom | 63 | 63 | Supported | "Remained behind the lines" removed. His ritual and rainmaking role (p. 62) added |
 | Walled capital 200 metres square with a circular citadel | 63, 75 | 75 | Supported | Cite 75 for the capital |
 | "Pursued" alliances with Mutesa and the British Consul; outreach listed as a success | 63 | 63 | Overstated | Iliffe says he sought them "unsuccessfully" |
@@ -125,7 +125,7 @@ Ch. 6, "The Maji Maji rebellion, 1905–7", is cited in the text but missing fro
 | Claim | Cited | Found | Verdict | Correction |
 | :--- | :--- | :--- | :--- | :--- |
 | "The oldest known political unit in the north-east" | 61 | 61 | Supported | Kiswahili called it *taifa* (nation) inside quotation marks. Now an unquoted paraphrase, *kitengo cha kisiasa* |
-| Formed by the Shana ironsmiths, then the Suya, with initiation, councils and appointed officers | 22 | 22 | Overstated | Iliffe: "said to have been" formed by the Shana and "taken over" by the Suya. Hedge restored |
+| Formed by the Shana ironsmiths, then the Suya, with initiation, councils and appointed officers | 22 | 22 | Overstated | Iliffe: "said to have been" formed by the Shana and "taken over" by the Suya. Hedge restored, and the title no longer calls the Suya founders |
 | Consolidation came from technology and mingling "rather than simple conquest" | 22 | 22 | Overstated | Iliffe says only "the mingling of cultures" |
 | Shana ironworking supplied tools and weapons across the mountains and plains | 22 | 18–19 | Not in source | Replaced with what the book says about Pare iron in general |
 | Usangi gained autonomy "after inviting" Mbaga allies | 61 | 61 | Overstated | The separate Mbaga chiefdom was the cost of autonomy, not its means |
@@ -143,7 +143,7 @@ Ch. 6, "The Maji Maji rebellion, 1905–7", is cited in the text but missing fro
 | :--- | :--- | :--- | :--- | :--- |
 | Pre-1800 societies "shared a foundational religious grammar" | 26–28 | 26–28 | Overstated | Iliffe: "We do not know" what they believed; he argues back from the twentieth century. Warning restored in English and Kiswahili |
 | Single deity, *-uba*/*-uva*, sun symbol, diviners, ancestors, medicines | 26–28 | 26–28 | Supported | Witchcraft, the third of Iliffe's four main practices, added |
-| God rarely had a priesthood; diviners were "the intellectuals" | 26–27 | 27 | Supported | Marked as twentieth-century evidence |
+| God rarely had a priesthood; diviners were "the intellectuals" | 26–27 | 27 | Supported | Marked as twentieth-century evidence. The phrase is credited to J. R. Goody, as Iliffe does |
 | Rainmaking tradition traced to the Tatoga *Ghawog Mang* clan | 28–29 | 28–29 | Overstated | "Appears", "probably" and "needs further study" restored. "Early Rift Valley settlers" removed |
 | Four shrine groups; caves and water; python | 29–30 | 29–30 | Supported | "Anchored regional ecology and social cohesion" removed. The python is "often" the symbol |
 | Hereditary priests held authority over all residents | 28–30 | 29 | Overstated | It was the god whose authority extended over all who lived there |
@@ -233,7 +233,7 @@ The AD 630 and AD 956 dates come from this repository's entries based on Chami (
 
 | Claim | Cited | Found | Verdict | Correction |
 | :--- | :--- | :--- | :--- | :--- |
-| Cultivators settled in Bukoba by about 500 BCE | 7 | 7 | Supported | "Archaeology suggests" restored |
+| Cultivators settled in Bukoba by about 500 BCE | 7 | 7 | Supported | "Archaeology suggests" restored in English and Kiswahili |
 | Two millennia spent engineering systems "tailored to every micro-ecology" | 7, 14–18 | 14 | Overstated | Iliffe describes many systems by the early nineteenth century, not how long they took to form |
 | Crop diversity as a defence against famine | none | 14 | Supported | Cited |
 | Ukara manuring; over 300 people per square kilometre | 15 | 15 | Supported | "Crop rotation" removed. Not in source |
@@ -265,6 +265,7 @@ The AD 630 and AD 956 dates come from this repository's entries based on Chami (
 | Tatoga, then Maasai by the eighteenth century | 6 | 7 | Wrong page | Cite 7. "Probably in a series of migrations" restored |
 | Bantu settled by about 500 BCE; four groups and a mountain group | 7 | 7 | Supported | Noted as Iliffe's own reading of unfinished research |
 | "Already smelting iron in Buhaya by c. 500 BCE" | 7 | 7, 18 | Wrong page | Page 7 dates settlement; smelting is on p. 18. Reworded to settlement |
+| "Waves" with the Bantu last | none | 7 | Overstated | Bantu-speakers are described fourth but came long before the Maasai. Now "groups", with a note on order |
 | Diversified "across the first millennium CE" | 6–8 | 7 | Overstated | "Over the centuries" |
 | Cushitic "livestock/subsistence vocabulary" entered Bantu languages | 6–9 | 7 | Overstated | Iliffe says only "Cushitic words" |
 | Sandawe borrowing from Nyaturu; Tatoga rain clan | 6–9 | 9 | Supported | Cite 9 |
@@ -279,9 +280,9 @@ The AD 630 and AD 956 dates come from this repository's entries based on Chami (
 | Claim | Cited | Found | Verdict | Correction |
 | :--- | :--- | :--- | :--- | :--- |
 | Early nineteenth-century Tanganyika was not made up of discrete tribes | 8–10, 318 | 8–9, 318 | Supported | Iliffe's exception for pastoralists (p. 20) added |
-| Names described ecology or direction | 9 | 9 | Overstated | True of the east. In the west most names were political or directional. Both now stated |
+| Names described ecology or direction | 9 | 9 | Overstated | True of the east. In the west most names were political or directional. Each now has its own examples |
 | Shambaa, Bondei; Ngulu, Kaguru, Luguru, Vidunda | 9 | 9 | Supported | The botanical phrase is credited to Feierman. "Highlanders" added |
-| Tribes built by "colonial administrators and local intermediaries" for taxation | 318–341 | 318, 324 | Overstated | Iliffe gives Africans a central part: "Africans built tribes to belong to". The taxation motive is not stated and is removed |
+| Tribes built by "colonial administrators and local intermediaries" for taxation | 318–341 | 318, 324 | Overstated | Iliffe gives Africans a central part: "Africans built tribes to belong to". Taxation removed: Iliffe links tax to the adoption of indirect rule (p. 319), not to the creation of tribes |
 | Frontier settlement; Makonde, Ngindo, Ndendeule, Bende; 1616 traveller | 8 | 8 | Supported | "Sparsely populated" becomes "virtually uninhabited" |
 | Slow mingling rather than mass migration | 8–9 | 8–9 | Supported | Iliffe says great migrations were possible but rare |
 | Hehe, Nyamwezi and Shambaa identities | 318 | 318 | Supported | "Coastal" strangers removed. Not in source |

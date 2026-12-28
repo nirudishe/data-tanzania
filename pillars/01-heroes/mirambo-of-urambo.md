@@ -9,7 +9,7 @@ societies:
   - nyamwezi
   - unyanyembe
 era_label: "Late 1860s–1884 CE"
-year_start: 1860
+year_start: null
 year_end: 1884
 status: active-research
 evidence_tiers:
@@ -29,11 +29,11 @@ last_updated: "2026-12-28"
 
 ## Overview (English)
 
-**Mirambo** (d. 2 December 1884) was, in Iliffe's words, *"the most famous of Tanganyika's nineteenth-century rulers"*. A minor hereditary ruler from north-west of Tabora, he rose to prominence in the late 1860s, conquered neighbouring chiefdoms and fought for the trade routes leading north and west from Tabora to Lake Victoria and Manyema. Unyanyembe, the stronghold of coastal influence, was his enemy (Iliffe 1979, pp. 62–63).
+**Mirambo** (d. 2 December 1884) was, in Iliffe's words, *"the most famous of Tanganyika's nineteenth-century rulers"*. A minor hereditary ruler from north-west of Tabora, he rose to prominence in the late 1860s, when power rested on control of trade routes, especially those leading north and west from Tabora to Lake Victoria and Manyema. He conquered neighbouring chiefdoms. Unyanyembe, the stronghold of coastal influence, was his enemy (Iliffe 1979, pp. 62–63).
 
 ## Muhtasari (Kiswahili)
 
-**Mirambo** (alifariki 2 Desemba 1884) alikuwa mtawala maarufu zaidi wa Tanganyika katika karne ya 19, kwa mujibu wa Iliffe. Akiwa mtemi mdogo wa kurithi kutoka kaskazini-magharibi mwa Tabora, alipata umaarufu mwishoni mwa miaka ya 1860, akashinda watemi wa jirani na kupigania njia za biashara kutoka Tabora kuelekea Ziwa Viktoria na Manyema. Unyanyembe, ngome ya ushawishi wa watu wa pwani, ilikuwa adui yake (Iliffe 1979, uk. 62–63).
+**Mirambo** (alifariki 2 Desemba 1884) alikuwa mtawala maarufu zaidi wa Tanganyika katika karne ya 19, kwa mujibu wa Iliffe. Akiwa mtemi mdogo wa kurithi kutoka kaskazini-magharibi mwa Tabora, alipata umaarufu mwishoni mwa miaka ya 1860, wakati nguvu ilitegemea udhibiti wa njia za biashara, hasa zile za kutoka Tabora kuelekea Ziwa Viktoria na Manyema. Aliwashinda watemi wa jirani. Unyanyembe, ngome ya ushawishi wa watu wa pwani, ilikuwa adui yake (Iliffe 1979, uk. 62–63).
 
 ## Historical Context & Practice
 

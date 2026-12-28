@@ -1,7 +1,7 @@
 ---
 id: kubandwa-buswezi-spirit-cults
 title_en: "Kubandwa, Buswezi, and Ancient Spirit-Possession Traditions"
-title_sw: "Kubandwa, Buswezi na Mapokeo ya Kale ya Mipando ya Mizimu"
+title_sw: "Kubandwa, Buswezi na Mapokeo ya Kale ya Kupagawa na Mizimu"
 pillar: 04-spirituality
 country: Tanzania
 region: "Kagera (Buhaya), Tabora (Unyamwezi), Dodoma (Kondoa), and coastal hinterland"
@@ -37,7 +37,7 @@ Spirit-possession traditions in Tanganyika ranged from a possession dance of the
 
 ## Muhtasari (Kiswahili)
 
-Mapokeo ya kupandisha mizimu nchini Tanganyika yalihusisha ngoma ya kupagawa ya Wasandawe (*simbo*), ambayo inaonekana kwenye michoro ya miambani na huenda ni ya kale, pamoja na ibada zenye mpangilio za kaskazini-magharibi. Mfano unaoeleweka zaidi ni mfumo wa mizimu ya **Chwezi**: huko **Buhaya**, uliitwa *kubandwa* na ukawa dini ya dola yenye makuhani maalumu; ulipoenea hadi **Unyamwezi** kama *buswezi*, ulibadilika kuwa chama huru cha siri kilichowapokea watu wa kawaida nje ya mamlaka ya machifu (Iliffe 1979, uk. 30–32).
+Mapokeo ya kupandisha mizimu nchini Tanganyika yalihusisha ngoma ya kupagawa ya Wasandawe (*simbo*), ambayo inaonekana kwenye michoro ya miambani na huenda ni ya kale, pamoja na ibada zenye mpangilio za kaskazini-magharibi. Mfano unaotoa mwanga zaidi, kwa maoni ya Iliffe, ni mfumo wa mizimu ya **Chwezi**: huko **Buhaya**, uliitwa *kubandwa* na ukawa dini ya dola yenye makuhani maalumu; ulipoenea hadi **Unyamwezi** kama *buswezi*, ulibadilika kuwa chama huru cha nusu-siri kilichowapokea watu wa kawaida nje ya mamlaka ya machifu (Iliffe 1979, uk. 30–32).
 
 ## Historical Context & Practice
 

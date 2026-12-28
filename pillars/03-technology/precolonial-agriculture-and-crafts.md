@@ -42,7 +42,7 @@ Archaeology suggests that iron-using Bantu-speaking cultivators were settled in 
 
 ## Muhtasari (Kiswahili)
 
-Akiolojia inaonyesha kwamba wakulima waliozungumza lugha za Kibantu na kutumia chuma walikuwa wameweka makazi katika wilaya ya Bukoba kufikia takriban **500 KK** (Iliffe 1979, uk. 7). Mwanzoni mwa karne ya 19, mazingira tofauti ya Tanganyika yalikuwa na mifumo mingi tofauti ya kilimo. Mkulima alijaribu kuendana na mazingira na kupanda mazao mengi iwezekanavyo ili kujikinga na njaa (Iliffe 1979, uk. 14). Vyungu, nguo, chuma na chumvi vilikuwa msingi wa biashara ya kikanda (Iliffe 1979, uk. 18–19).
+Akiolojia inaashiria kwamba wakulima waliozungumza lugha za Kibantu na kutumia chuma walikuwa wameweka makazi katika wilaya ya Bukoba kufikia takriban **500 KK** (Iliffe 1979, uk. 7). Mwanzoni mwa karne ya 19, mazingira tofauti ya Tanganyika yalikuwa na mifumo mingi tofauti ya kilimo. Mkulima alijaribu kuendana na mazingira na kupanda mazao mengi iwezekanavyo ili kujikinga na njaa (Iliffe 1979, uk. 14). Vyungu, nguo, chuma na chumvi vilikuwa msingi wa biashara ya kikanda (Iliffe 1979, uk. 18–19).
 
 ## Historical Context & Practice
 
@@ -57,7 +57,7 @@ Iliffe describes these systems as they stood around 1800, often using later evid
 
 - **What Thrived**: Close knowledge of soils and local ecology, gained by long experience, and specialised systems that reduced the risk of famine (Iliffe 1979, pp. 14–15).
 - **What Shifted or Stalled**: Apart from occasional donkeys and canoes, transport and agriculture depended entirely on human labour, because **cattle were not used as pack or draught animals**, *"a circumstance which has never been adequately explained"* (Iliffe 1979, p. 15). In the nineteenth century, indigenous textile industries *"could not compete with imported cloth"*, though long-distance trade stimulated less skilled crafts (Iliffe 1979, p. 67).
-- **Open Reflection**: Why did animal traction not spread, even where there was no tsetse? And why did cloth-making lose to imports while Buzinza's iron industry grew in the nineteenth century (Iliffe 1979, p. 67)?
+- **Open Reflection**: Why did animal traction not spread, even where there was no tsetse? And why did cloth-making lose to imports while Buzinza's iron industry was the most successful in nineteenth-century Tanganyika (Iliffe 1979, p. 67)?
 
 ## Archaeology & Field Research Leads
 

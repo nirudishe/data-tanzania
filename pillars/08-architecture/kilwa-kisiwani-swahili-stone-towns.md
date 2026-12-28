@@ -1,7 +1,7 @@
 ---
 id: kilwa-kisiwani-swahili-stone-towns
 title_en: "Kilwa Kisiwani and the Medieval Swahili Coastal Towns"
-title_sw: "Kilwa Kisiwani na Miji ya Mawe ya Pwani ya Waswahili"
+title_sw: "Kilwa Kisiwani na Miji ya Waswahili ya Pwani ya Zama za Kati"
 pillar: 08-architecture
 country: Tanzania
 region: "Lindi Region (Kilwa), Mrima Coast (Rufiji to Pangani), and Zanzibar Archipelago"
@@ -48,8 +48,8 @@ The coasting trade was largely carried in Swahili-owned *mitepe*, locally built 
 
 ## Developmental Trajectory & Inflection Points
 
-- **What Thrived**: Swahili literacy, *mitepe* boatbuilding, and trade between the mainland and the Indian Ocean (Iliffe 1979, pp. 37–39).
-- **What Shifted or Stalled**: After 1505 the Portuguese sought to redirect Indian Ocean trade toward their bases at Mozambique and Goa (Iliffe 1979, p. 36). Coastal society was more dependent on slavery than any in the interior (Iliffe 1979, p. 37), and its ideal of *ustaarabu* ('Arabness') let the Swahili feel superior to inland peoples, to whom they had long been indifferent. By the late eighteenth century that indifference was breaking down as caravans came more often from the interior, while French slave traders and Omani forces arrived by sea (Iliffe 1979, pp. 38–39).
+- **What Thrived**: A distinct coastal identity with a written Swahili language, *mitepe* boatbuilding, and trade between the mainland and the Indian Ocean (Iliffe 1979, pp. 37–39).
+- **What Shifted or Stalled**: After 1505 the Portuguese sought to redirect Indian Ocean trade toward their bases at Mozambique and Goa (Iliffe 1979, p. 36). Coastal society was more dependent on slavery than any in the interior (Iliffe 1979, p. 37), and its ideal of *ustaarabu* ('Arabness') let the Swahili feel superior to inland peoples, to whom they had long been indifferent. By the late eighteenth century that indifference was breaking down as caravans came more often from the interior, while a French slave trader, Morice, and an Omani force arrived by sea (Iliffe 1979, pp. 38–39).
 - **Open Reflection**: Kilwa was a trading town with a known ruler by about 1200 CE, yet the coast stayed apart from the interior for centuries. How far did that distance keep coastal literacy and wealth from reaching inland societies?
 
 ## Archaeology & Field Research Leads

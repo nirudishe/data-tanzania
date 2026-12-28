@@ -1,7 +1,7 @@
 ---
 id: ugweno-shana-suya-founders
-title_en: "The Shana Ironsmiths and Suya Founders of Ugweno"
-title_sw: "Wahunzi wa Ukoo wa Shana na Waasisi wa Wasuya wa Ugweno"
+title_en: "The Shana Ironsmiths and the Suya Rulers of Ugweno"
+title_sw: "Wahunzi wa Ukoo wa Shana na Watawala wa Ukoo wa Suya wa Ugweno"
 pillar: 01-heroes
 country: Tanzania
 region: "Kilimanjaro Region (North Pare Mountains / Mwanga)"

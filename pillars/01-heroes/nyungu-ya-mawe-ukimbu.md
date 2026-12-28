@@ -34,7 +34,7 @@ last_updated: "2026-12-28"
 
 ## Muhtasari (Kiswahili)
 
-**Nyungu ya Mawe** (alifariki 1884)—mwanafamilia wa kifalme wa Unyanyembe na mshirika wa Mirambo—alitumia jeshi lake binafsi kuziteka himaya nyingi ndogo za **Ukimbu**, eneo muhimu kwa pembe za ndovu (Iliffe 1979, uk. 63). Himaya ya Mirambo ilisambaratika alipofariki, lakini mfumo wa Nyungu wa magavana waliochaguliwa kutoka kwa makapteni wake wa kijeshi (*vatwale*) uliendelea hadi Wajerumani walipouvunja mwaka **1895** (Iliffe 1979, uk. 63–64).
+**Nyungu ya Mawe** (alifariki 1884)—mwanafamilia wa kifalme wa Unyanyembe na mshirika wa Mirambo—alitumia jeshi lake binafsi kuuteka utemi mwingi mdogo wa **Ukimbu**, eneo muhimu kwa pembe za ndovu (Iliffe 1979, uk. 63). Himaya ya Mirambo ilisambaratika alipofariki, lakini mfumo wa Nyungu wa magavana waliochaguliwa kutoka kwa makapteni wake wa kijeshi (*vatwale*) uliendelea hadi Wajerumani walipouvunja mwaka **1895** (Iliffe 1979, uk. 63–64).
 
 ## Historical Context & Practice
 
