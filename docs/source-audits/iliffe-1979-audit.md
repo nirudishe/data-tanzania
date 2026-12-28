@@ -133,12 +133,36 @@ Ch. 6, "The Maji Maji rebellion, 1905–7", is cited in the text but missing fro
 | Trade, firearms and slave markets split Ugweno; Rindi's forces killed Ghendewa; a dozen units and famine by 1890 | 61 | 61 | Supported | Wording brought closer to the source. "Against rivals" removed |
 | `year_end: 1890` | none | 61 | Supported | None |
 
+## Entry: creator-and-rain-shrines
+
+**File:** `pillars/04-spirituality/creator-and-rain-shrines.md`
+**Audited:** 2026-12-28
+**Result:** passed. The corrections below were applied on 2026-12-28.
+
+| Claim | Cited | Found | Verdict | Correction |
+| :--- | :--- | :--- | :--- | :--- |
+| Pre-1800 societies "shared a foundational religious grammar" | 26–28 | 26–28 | Overstated | Iliffe: "We do not know" what they believed; he argues back from the twentieth century. Warning restored in English and Kiswahili |
+| Single deity, *-uba*/*-uva*, sun symbol, diviners, ancestors, medicines | 26–28 | 26–28 | Supported | Witchcraft, the third of Iliffe's four main practices, added |
+| God rarely had a priesthood; diviners were "the intellectuals" | 26–27 | 27 | Supported | Marked as twentieth-century evidence |
+| Rainmaking tradition traced to the Tatoga *Ghawog Mang* clan | 28–29 | 28–29 | Overstated | "Appears", "probably" and "needs further study" restored. "Early Rift Valley settlers" removed |
+| Four shrine groups; caves and water; python | 29–30 | 29–30 | Supported | "Anchored regional ecology and social cohesion" removed. The python is "often" the symbol |
+| Hereditary priests held authority over all residents | 28–30 | 29 | Overstated | It was the god whose authority extended over all who lived there |
+| Bokero at Kibesa, Kolelo in Uluguru and Ngulu, black beasts, medium | 29–30 | 29 | Supported | None |
+| Chanzi associated with underground water | 29–30 | 30 | Overstated | "Apparently" restored, as in the shrines entry |
+| Kinga priests at Lwembe | 29–30 | 30 | Supported | Wording aligned with the shrines entry |
+| Fipa pythons symbolised "balanced human stewardship" | 29 | 29 | Overstated | Iliffe: "man's control of nature" |
+| Shrines created "peaceful pilgrimage corridors" and "shared ecological norms" | none | none | Not in source | Removed |
+| "The standardized nightmare of a group" | 27–28, 32 | 27 | Supported | Now credited to Monica Wilson, whom Iliffe quotes |
+| Caravans, indirect rule and world religions displaced the shrines | none | 207–208 | Uncited | Removed. Points to the shrines entry, where this is audited |
+| `year_end: 1880` | none | none | Not in source | `null` |
+
+The shrine claims repeat those in `chanzi-kolelo-tiita-and-lwembe-territorial-shrines` and carry the same verdicts.
+
 ## Entries awaiting audit
 
 These cite `iliffe-1979` and stay at `seed` until audited:
 
 - `precolonial-agriculture-and-crafts`
-- `creator-and-rain-shrines`
 - `kubandwa-buswezi-spirit-cults`
 - `sandawe-simbo-and-ancient-spirit-possession`
 - `kilwa-kisiwani-swahili-stone-towns`
