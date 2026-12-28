@@ -45,12 +45,35 @@ An entry citing `iliffe-1979` stays at `status: seed` until it has its own secti
 
 Ch. 6, "The Maji Maji rebellion, 1905–7", is cited in the text but missing from the entry's Sources section. Add it with pp. 169–170.
 
+## Entry: mirambo-of-urambo
+
+**File:** `pillars/01-heroes/mirambo-of-urambo.md`
+**Audited:** 2026-12-28
+**Result:** passed. The corrections below were applied on 2026-12-28.
+
+| Claim | Cited | Found | Verdict | Correction |
+| :--- | :--- | :--- | :--- | :--- |
+| Most celebrated state-builder of the western plateau; rose in the late 1860s from a minor chiefdom north-west of Tabora | 62–63 | 62 | Overstated | Iliffe calls him "the most famous" ruler and says his 'empire' was "not based on new political principles". Reworded in English and Kiswahili |
+| `year_start: 1860`, "c. 1860s" | none | 62 | Overstated | Label becomes "Late 1860s". 1860 is kept only as the start of that decade |
+| Fought for the routes to Lake Victoria and Manyema against Unyanyembe | 62–63 | 62 | Supported | None |
+| Led his men personally, unlike other Nyamwezi chiefs; followers felt part of a great kingdom | 63 | 63 | Supported | "Remained behind the lines" removed. His ritual and rainmaking role (p. 62) added |
+| Walled capital 200 metres square with a circular citadel | 63, 75 | 75 | Supported | Cite 75 for the capital |
+| "Pursued" alliances with Mutesa and the British Consul; outreach listed as a success | 63 | 63 | Overstated | Iliffe says he sought them "unsuccessfully" |
+| Welcomed a missionary to teach making guns, powder and cloth | 63 | 63 | Supported | The industrial reading is now marked as this entry's own |
+| 1882 statement on too many chiefs | 63 | 63 | Supported | Split into separate quotations, because the original has text between them |
+| Controlled the northern and western caravan arteries | none | 63 | Overstated | Iliffe describes a "bid for control" of the plateau |
+| Vision of regional federation and local manufacturing | none | 63 | Overstated | Reduced to what he said |
+| Empire collapsed "immediately" on 2 December 1884 | 63 | 63 | Overstated | "Immediately" removed |
+| Warfare and porterage depopulated the area and let tsetse return | 76 | 76 | Overstated | Porterage withdrew labour and warfare depopulated "certain regions". Iliffe's warning that the evidence is frail restored |
+| Open Reflection | none | n/a | Uncited | Left as the entry's own interpretation |
+
+`roberts-1968` was listed as a source but no claim cites it and it was not consulted. It moves from `source_ids` to further reading.
+
 ## Entries awaiting audit
 
 These cite `iliffe-1979` and stay at `seed` until audited:
 
 - `mbegha-and-kimweri-usambara`
-- `mirambo-of-urambo`
 - `nyungu-ya-mawe-ukimbu`
 - `ugweno-shana-suya-founders`
 - `precolonial-agriculture-and-crafts`
