@@ -53,10 +53,13 @@ SOCIETY_KINDS = {"people", "polity", "dynasty"}
 UNDERREPRESENTED_FAMILIES = [
     "Cushitic",
     "Khoisan",
+    "Khoisan / Language Isolate (Click)",
+    "Khoisan / Nilotic-influenced",
     "Language Isolate",
+    "Language Isolate (Click)",
     "Mixed Bantu-Cushitic",
 ]
-UNDERREPRESENTED_WAVES = ["southern-cushitic", "indigenous-forager"]
+UNDERREPRESENTED_WAVES = ["southern-cushitic", "indigenous-forager-click"]
 
 # ---------------------------------------------------------------------------
 # Front matter parsing
@@ -455,11 +458,19 @@ def build_coverage(entries: list[dict], entities: dict) -> dict:
     mentions: dict[str, dict[str, list[str]]] = {
         entity["id"]: {pillar_id: [] for pillar_id in PILLAR_IDS} for entity in society_entities
     }
+    parent_of = {
+        entity["id"]: entity["parent_entity"]
+        for entity in society_entities
+        if entity.get("parent_entity")
+    }
     for entry in entries:
         pillar = entry.get("pillar")
         if pillar not in PILLAR_IDS:
             continue
-        for society_id in entry_society_ids(entry):
+        society_ids = entry_society_ids(entry)
+        # An entry on a polity or dynasty also covers the people it belongs to.
+        credited = society_ids | {parent_of[sid] for sid in society_ids if sid in parent_of}
+        for society_id in credited:
             if society_id in mentions:
                 mentions[society_id][pillar].append(entry["id"])
 
@@ -653,7 +664,8 @@ def render_coverage_md(coverage: dict) -> str:
         "",
         "## Full matrix",
         "",
-        "Cell values are the number of entries in that pillar that name the society. "
+        "Cell values are the number of entries in that pillar that name the society, "
+        "or a polity or dynasty belonging to it. "
         "`·` means zero.",
         "",
         f"Columns: {legend}.",

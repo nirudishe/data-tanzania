@@ -95,27 +95,19 @@
         },
         "ethnolinguistic_family": {
           "type": "string",
-          "description": "Broad linguistic/ancestral family used for coverage and feed matching. Optional and backward-compatible.",
-          "enum": [
-            "Bantu",
-            "Cushitic",
-            "Nilotic",
-            "Khoisan",
-            "Language Isolate",
-            "Mixed Bantu-Cushitic",
-            "Afro-Persian / Bantu",
-            "Unknown"
-          ]
+          "description": "Primary linguistic/ancestral grouping (e.g. Bantu, Cushitic, Nilotic, Language Isolate (Click)). Used for coverage and feed matching."
         },
         "migration_wave": {
           "type": "string",
           "description": "Long-run settlement wave associated with the society. Optional and backward-compatible.",
           "enum": [
-            "indigenous-forager",
+            "indigenous-forager-click",
             "southern-cushitic",
             "bantu-expansion",
-            "nilotic-ngoni",
             "coastal-indian-ocean",
+            "nilotic-pastoralist",
+            "mixed-contact",
+            "southern-ngoni-19c",
             "unknown"
           ]
         },
@@ -166,6 +158,10 @@
               }
             }
           }
+        },
+        "identity_note": {
+          "type": "string",
+          "description": "Historiographical note on pre-colonial ecological/directional naming vs. colonial tribal consolidation."
         }
       }
     }

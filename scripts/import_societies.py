@@ -42,7 +42,7 @@ DEFAULT_INPUTS = [
 
 # Overlaps that cannot be inferred safely from spelling alone.  The value is a
 # canonical entity id already present in the registry (or the new canonical
-# people id ``mwanga``).
+# people id ``nyamwanga``).
 OVERLAP_MAP = {
     "barabaig": "tatoga",
     "datooga": "tatoga",
@@ -58,8 +58,8 @@ OVERLAP_MAP = {
     "hadzabe": "hadza",
     "joluo": "luo",
     "turu": "nyaturu",
-    "namwanga": "mwanga",
-    "nyamwanga": "mwanga",
+    "mwanga": "nyamwanga",
+    "namwanga": "nyamwanga",
 }
 
 # A few historical people are absent from the 132-row directory.  They keep
@@ -72,8 +72,7 @@ LEGACY_ENRICHMENT = {
     },
 }
 
-NILOTIC_NGONI_GROUPS = {
-    "ngoni",
+NILOTIC_GROUPS = {
     "maasai",
     "arusha",
     "parakuyo",
@@ -205,13 +204,17 @@ def normalize_family(raw: str) -> str:
 def migration_wave_for(name: str, family: str) -> str:
     slug = slugify(name)
     if family in {"Khoisan", "Language Isolate"}:
-        return "indigenous-forager"
-    if family in {"Cushitic", "Mixed Bantu-Cushitic"}:
+        return "indigenous-forager-click"
+    if family == "Mixed Bantu-Cushitic":
+        return "mixed-contact"
+    if family == "Cushitic":
         return "southern-cushitic"
     if family == "Afro-Persian / Bantu":
         return "coastal-indian-ocean"
-    if family == "Nilotic" or slug in NILOTIC_NGONI_GROUPS:
-        return "nilotic-ngoni"
+    if slug == "ngoni":
+        return "southern-ngoni-19c"
+    if family == "Nilotic" or slug in NILOTIC_GROUPS:
+        return "nilotic-pastoralist"
     if slug in COASTAL_GROUPS:
         return "coastal-indian-ocean"
     if family == "Bantu":
@@ -225,7 +228,7 @@ def swahili_name(name: str) -> str:
         "Shirazi": "Washirazi",
         "Hadimu": "Wahadimu",
         "Tumbatu": "Watumbatu",
-        "Mwanga": "Wamwanga",
+        "Mwanga": "Wanyamwanga",
         "Kara": "Wakara",
         "Meru": "Wameru",
         "Sonjo": "Wasonjo",
@@ -422,15 +425,15 @@ def main() -> int:
         add_alias(by_id["unyanyembe"], "Nyanyembe")
         by_id["unyanyembe"].setdefault("parent_entity", "nyamwezi")
 
-    # Register genuinely new groups in source order.  ``mwanga`` is created from
-    # row 75 and absorbs the Nyamwanga spelling from row 91 via OVERLAP_MAP.
+    # Register genuinely new groups in source order.  Rows 75 (Mwanga) and 91
+    # (Nyamwanga) both resolve to ``nyamwanga`` via OVERLAP_MAP.
     added: list[str] = []
     for record in unmatched:
         entity_id = record["id"]
         overlap_id = OVERLAP_MAP.get(entity_id)
         if overlap_id and overlap_id in by_id:
             # A later spelling of a group whose canonical row was just created
-            # or already existed (for example Nyamwanga -> mwanga).
+            # or already existed (for example Mwanga -> nyamwanga).
             target = by_id[overlap_id]
             enrich_existing(target, [record])
             for alias in [record["name_en"], *record["aliases"]]:
