@@ -225,10 +225,32 @@ The shrine claims repeat those in `chanzi-kolelo-tiita-and-lwembe-territorial-sh
 
 The AD 630 and AD 956 dates come from this repository's entries based on Chami (1994). They were not rechecked against that book in this audit.
 
+## Entry: precolonial-agriculture-and-crafts
+
+**File:** `pillars/03-technology/precolonial-agriculture-and-crafts.md`
+**Audited:** 2026-12-28
+**Result:** passed. The corrections below were applied on 2026-12-28.
+
+| Claim | Cited | Found | Verdict | Correction |
+| :--- | :--- | :--- | :--- | :--- |
+| Cultivators settled in Bukoba by about 500 BCE | 7 | 7 | Supported | "Archaeology suggests" restored |
+| Two millennia spent engineering systems "tailored to every micro-ecology" | 7, 14–18 | 14 | Overstated | Iliffe describes many systems by the early nineteenth century, not how long they took to form |
+| Crop diversity as a defence against famine | none | 14 | Supported | Cited |
+| Ukara manuring; over 300 people per square kilometre | 15 | 15 | Supported | "Crop rotation" removed. Not in source |
+| Irrigation furrows of Chagga, Meru, Pare and Shambaa "sustaining" banana groves | 15 | 15 | Overstated | The page describes both but does not link them. "Gravity-fed" removed |
+| Nyamwezi and Sukuma ridging; Fipa mounds | 14–15 | 15 | Supported | None |
+| Savannah growers rotated grain with legumes | 14–15 | 14 | Not in source | Replaced with the burning, grain and long-fallow practice described |
+| Kisi and Ngaseni pots; bark cloth; cotton and looms | 18 | 18 | Supported | "Horizontal" looms removed. The loom evidence is mid-nineteenth century |
+| Iron guarded by clans or guilds, including the Haya | 7, 18 | 18 | Overstated | The Haya are not in that list. Upare, Unyakyusa and the open Buzinza industry added |
+| Smelting highly developed in Buhaya by 500 BCE | 7, 18 | 18 | Supported | Cite 18 |
+| Cattle not used for pack or draught | 15 | 15 | Supported | None |
+| Imported cloth undercut "weaving guilds" | none | 67 | Uncited | Cited to 67. "Guilds" removed |
+| Iron "guilds" displaced by imports | none | 67 | Not in source | Removed. Iliffe says Buzinza's iron industry was the most successful of the century |
+| "Missing Thousand Years" as Iliffe's phrase | 7 | 7 | Not in source | Replaced with his own words |
+
 ## Entries awaiting audit
 
 These cite `iliffe-1979` and stay at `seed` until audited:
 
-- `precolonial-agriculture-and-crafts`
 - `four-language-families-and-cushitic-nilotic-strata`
 - `precolonial-ecological-identities-vs-colonial-tribes`
