@@ -9,10 +9,10 @@ societies:
   - kimbu
   - nyamwezi
   - unyanyembe
-era_label: "c. 1870s–1895 CE"
-year_start: 1870
+era_label: "Second half of the 19th century, to 1895 CE"
+year_start: null
 year_end: 1895
-status: seed
+status: active-research
 evidence_tiers:
   - secondary-synthesis
   - oral-tradition
@@ -25,28 +25,27 @@ development_themes:
 provenance: fetched
 source_ids:
   - iliffe-1979
-  - shorter-1972
 last_updated: "2026-12-28"
 ---
 
 ## Overview (English)
 
-**Nyungu ya Mawe** ("Pot of Stone", d. 1884)—a prince of the Nyanyembe royal family and ally of Mirambo—forged a centralized military state across the ivory-rich, fragmented chiefdoms of **Ukimbu** (Iliffe 1979, pp. 63–64). Unlike Mirambo's empire, which dissolved immediately upon its founder's death, Nyungu's provincial system of appointed military governors (*vatwale*) survived him for over a decade until German conquest in **1895** (Iliffe 1979, p. 64).
+**Nyungu ya Mawe** ("Pot of Stone", d. 1884)—a member of the Nyanyembe royal family and ally of Mirambo—conquered the many small chiefdoms of **Ukimbu**, an important source of ivory, with a private army (Iliffe 1979, p. 63). Mirambo's 'empire' collapsed when he died, but Nyungu's system of governors chosen from his military captains (*vatwale*) survived him until the Germans destroyed it in **1895** (Iliffe 1979, pp. 63–64).
 
 ## Muhtasari (Kiswahili)
 
-**Nyungu ya Mawe** (alifariki 1884)—mwanafamilia wa kifalme wa Unyanyembe na mshirika wa Mirambo—aliunda dola yenye udhibiti mkali wa kijeshi katika utemi mwingi mdogo wa **Ukimbu** uliokuwa na utajiri wa pembe za ndovu (Iliffe 1979, uk. 63–64). Tofauti na himaya ya Mirambo iliyosambaratika mara baada ya kifo chake, mfumo wa Nyungu wa magavana wa kijeshi walioteuliwa (*vatwale*) uliendelea kuwepo kwa zaidi ya muongo mmoja hadi uvamizi wa Wajerumani mwaka **1895** (Iliffe 1979, uk. 64).
+**Nyungu ya Mawe** (alifariki 1884)—mwanafamilia wa kifalme wa Unyanyembe na mshirika wa Mirambo—alitumia jeshi lake binafsi kuziteka himaya nyingi ndogo za **Ukimbu**, eneo muhimu kwa pembe za ndovu (Iliffe 1979, uk. 63). Himaya ya Mirambo ilisambaratika alipofariki, lakini mfumo wa Nyungu wa magavana waliochaguliwa kutoka kwa makapteni wake wa kijeshi (*vatwale*) uliendelea hadi Wajerumani walipouvunja mwaka **1895** (Iliffe 1979, uk. 63–64).
 
 ## Historical Context & Practice
 
-Nyungu recruited a standing force of rootless *ruga-ruga*—caravan deserters and runaway slaves loyal solely to him—armed with firearms and promoted strictly by battlefield bravery to the rank of *mutwale* (captain) (Iliffe 1979, pp. 63–64).
+Nyungu's *ruga-ruga* carried firearms and were young men without roots or family ties, many of them caravan deserters or runaway slaves, who owed loyalty only to him. The brave could be promoted to the rank of *mutwale* (captain) (Iliffe 1979, pp. 63–64, quoting Shorter).
 
-To govern conquered Ukimbu, Nyungu left hereditary Kimbu chiefs in a shadowy ceremonial role while transferring real authority—especially the collection and forwarding of ivory tribute to his capital—to **six or seven provincial governors** selected from his military *vatwale*. Because these governors lacked independent hereditary or ritual legitimacy in the provinces they ruled, they could not easily secede or challenge the center (Iliffe 1979, p. 64).
+Under Nyungu the Kimbu chiefs kept what Iliffe calls *"a shadowy existence"*, but their power passed to **six or seven provincial governors** chosen from the military *vatwale*, whose main task was to forward ivory to the capital. Lacking ritual authority or independent resources, the governors could not become politically independent. Nyungu himself was of royal blood and made full use of ritual power taken from the Kimbu chiefs (Iliffe 1979, p. 64).
 
 ## Developmental Trajectory & Inflection Points
 
-- **What Thrived**: Separating provincial administration from local hereditary lineages created an unusually durable command structure that outlived its founder from 1884 until 1895.
-- **What Shifted or Stalled**: Iliffe cautions against romanticizing Nyungu's state as a modern civil bureaucracy: it remained a harsh military despotism built on terror, ivory extraction, and expendable soldiers whom Nyungu called *"logs."* Later Kimbu generations remembered him as ***Ili-Nyungu***—"Nyungu the Terrible" (Iliffe 1979, p. 64).
+- **What Thrived**: Separating provincial administration from local hereditary lineages created a command structure that outlived its founder, from 1884 until 1895 (Iliffe 1979, p. 64).
+- **What Shifted or Stalled**: Iliffe calls it absurd to describe the system as based on bureaucratic principles: it was *"essentially a crude military despotism"*. Nyungu referred to those who were not brave as *"logs"*. Later generations remembered him as ***Ili-Nyungu***, "Nyungu the Terrible" (Iliffe 1979, p. 64). Historians differ here: Iliffe notes that Shorter's assessment of Nyungu *"is more positive than mine"* (Iliffe 1979, p. 63 n. 5).
 - **Open Reflection**: Contrasting Nyungu's durable *vatwale* system with Mirambo's charismatic coalition highlights an enduring historical lesson: institutional design determines whether a polity outlives its founder, while coercive legitimacy limits whether citizens embrace it.
 
 ## Archaeology & Field Research Leads
@@ -57,4 +56,4 @@ To govern conquered Ukimbu, Nyungu left hereditary Kimbu chiefs in a shadowy cer
 ## Sources & Attribution
 
 - **[secondary-synthesis]** `iliffe-1979` — Iliffe, J., *A Modern History of Tanganyika* (Cambridge, 1979), Ch. 3 *"The politics of survival"*, pp. 63–64.
-- **[oral-tradition]** `shorter-1972` — Shorter, A., *Chiefship in Western Tanzania: A Political History of the Kimbu* (Oxford, 1972).
+- **Further reading (not consulted for this entry):** `shorter-1972` — Shorter, A., *Chiefship in Western Tanzania: A Political History of the Kimbu* (Oxford, 1972).

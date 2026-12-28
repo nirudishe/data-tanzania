@@ -69,12 +69,34 @@ Ch. 6, "The Maji Maji rebellion, 1905–7", is cited in the text but missing fro
 
 `roberts-1968` was listed as a source but no claim cites it and it was not consulted. It moves from `source_ids` to further reading.
 
+## Entry: nyungu-ya-mawe-ukimbu
+
+**File:** `pillars/01-heroes/nyungu-ya-mawe-ukimbu.md`
+**Audited:** 2026-12-28
+**Result:** passed. The corrections below were applied on 2026-12-28.
+
+| Claim | Cited | Found | Verdict | Correction |
+| :--- | :--- | :--- | :--- | :--- |
+| Member of the Nyanyembe royal family, ally of Mirambo, conquered divided Ukimbu for its ivory | 63–64 | 63 | Supported | Cite 63 |
+| `year_start: 1870`, "c. 1870s" | none | none | Not in source | `null`. The pages cited give no date for the conquest |
+| System survived his death in 1884 until the Germans destroyed it in 1895 | 64 | 64 | Supported | None |
+| Mirambo's empire dissolved "immediately" | 64 | 63 | Overstated | "Immediately" removed; cite 63 |
+| *Ruga-ruga* were rootless deserters and runaway slaves; promoted "strictly" for bravery | 63–64 | 63–64 | Overstated | "Many of them" were, and the brave "could be promoted". Credited to Shorter, whom Iliffe quotes |
+| Kimbu chiefs left in a "ceremonial" role | 64 | 64 | Overstated | Iliffe says "a shadowy existence", and that Nyungu appropriated their ritual power |
+| Six or seven governors from the *vatwale*, forwarding ivory, unable to break away | 64 | 64 | Supported | None |
+| Military despotism; remembered as Ili-Nyungu | 64 | 64 | Supported | None |
+| His soldiers were called "logs" | 64 | 64 | Overstated | He used the word for those who were not brave, and when calling for reinforcements |
+| Shorter judges Nyungu more favourably | omitted | 63 n. 5 | Supported | Added, so the disagreement is visible |
+| Nyitumba chiefdoms in Ukimbu before Nyungu | none | 23, 29 | Supported | None. Mentioned only as a research lead |
+| Open Reflection | none | n/a | Uncited | Left as the entry's own interpretation |
+
+`shorter-1972` was listed as a source but no claim cites it directly and it was not consulted. It moves from `source_ids` to further reading.
+
 ## Entries awaiting audit
 
 These cite `iliffe-1979` and stay at `seed` until audited:
 
 - `mbegha-and-kimweri-usambara`
-- `nyungu-ya-mawe-ukimbu`
 - `ugweno-shana-suya-founders`
 - `precolonial-agriculture-and-crafts`
 - `creator-and-rain-shrines`
