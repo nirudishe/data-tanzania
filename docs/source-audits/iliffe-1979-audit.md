@@ -116,11 +116,27 @@ Ch. 6, "The Maji Maji rebellion, 1905–7", is cited in the text but missing fro
 
 `feierman-1974` was listed as a source but was known only through Iliffe. It moves from `source_ids` to further reading.
 
+## Entry: ugweno-shana-suya-founders
+
+**File:** `pillars/01-heroes/ugweno-shana-suya-founders.md`
+**Audited:** 2026-12-28
+**Result:** passed. The corrections below were applied on 2026-12-28.
+
+| Claim | Cited | Found | Verdict | Correction |
+| :--- | :--- | :--- | :--- | :--- |
+| "The oldest known political unit in the north-east" | 61 | 61 | Supported | Kiswahili called it *taifa* (nation) inside quotation marks. Now an unquoted paraphrase, *kitengo cha kisiasa* |
+| Formed by the Shana ironsmiths, then the Suya, with initiation, councils and appointed officers | 22 | 22 | Overstated | Iliffe: "said to have been" formed by the Shana and "taken over" by the Suya. Hedge restored |
+| Consolidation came from technology and mingling "rather than simple conquest" | 22 | 22 | Overstated | Iliffe says only "the mingling of cultures" |
+| Shana ironworking supplied tools and weapons across the mountains and plains | 22 | 18–19 | Not in source | Replaced with what the book says about Pare iron in general |
+| Usangi gained autonomy "after inviting" Mbaga allies | 61 | 61 | Overstated | The separate Mbaga chiefdom was the cost of autonomy, not its means |
+| "One of Tanzania's longest-enduring" polities; "centuries-old" institutions | none | none | Not in source | Removed |
+| Trade, firearms and slave markets split Ugweno; Rindi's forces killed Ghendewa; a dozen units and famine by 1890 | 61 | 61 | Supported | Wording brought closer to the source. "Against rivals" removed |
+| `year_end: 1890` | none | 61 | Supported | None |
+
 ## Entries awaiting audit
 
 These cite `iliffe-1979` and stay at `seed` until audited:
 
-- `ugweno-shana-suya-founders`
 - `precolonial-agriculture-and-crafts`
 - `creator-and-rain-shrines`
 - `kubandwa-buswezi-spirit-cults`
