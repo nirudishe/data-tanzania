@@ -4,6 +4,7 @@
 - Started `docs/source-audits/iliffe-1979-audit.md`, which checks each entry's claims against the printed page.
 - Returned the 11 entries that cite `iliffe-1979` and have not been audited to `status: seed`.
 - Corrected page citations, chapter titles, dating and overstated claims in the territorial-shrines entry.
+- The validator now rejects an entry above `seed` that cites `iliffe-1979` without an audit section.
 - Added the `consulted-copy` access value for in-copyright works checked against a copy that is not stored here.
 
 ## [Step 2 — GitHub becomes the master copy] - 2026-12-28

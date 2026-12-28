@@ -22,8 +22,10 @@ Every contribution must uphold Nirudishe's core editorial ethos: **rigorous, ver
      - `## Sources & Attribution`
    - Cite exact book/journal page numbers, tables, or radiocarbon lab IDs wherever possible.
    - Only list `people`, `polity`, or `dynasty` IDs in frontmatter `societies:` (never `site` IDs).
+   - An entry citing `iliffe-1979` stays at `status: seed` until its claims are checked against the book and recorded under `## Entry: <entry id>` in `docs/source-audits/iliffe-1979-audit.md`. The validator rejects it otherwise. Commit each audited entry separately, together with its audit section.
 4. **Refresh Coverage & Run Validation**:
    ```bash
+   python3 -m unittest discover -s tests
    python3 scripts/validate_entries.py
    python3 scripts/build_dataset.py   # rebuilds COVERAGE.md and dist/
    ```

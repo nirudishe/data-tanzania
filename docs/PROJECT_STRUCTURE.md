@@ -46,6 +46,7 @@ data-tanzania/
 │   └── register.json            # Master bibliographic register
 ├── taxonomy/
 │   └── entities.json            # Controlled entity vocabulary (peoples, sites, polities)
+├── tests/                       # Validator tests
 └── templates/
     └── ENTRY_TEMPLATE.md        # Standard bilingual entry skeleton
 ```
