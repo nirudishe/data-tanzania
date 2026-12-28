@@ -178,12 +178,30 @@ The shrine claims repeat those in `chanzi-kolelo-tiita-and-lwembe-territorial-sh
 | Chronology thin because of oral initiation, compared with Islam | none | none | Not in source | Reduced to what Iliffe says is uncertain |
 | `year_end: 1890` | none | none | Not in source | `null` |
 
+## Entry: sandawe-simbo-and-ancient-spirit-possession
+
+**File:** `pillars/04-spirituality/sandawe-simbo-and-ancient-spirit-possession.md`
+**Audited:** 2026-12-28
+**Result:** passed. The corrections below were applied on 2026-12-28.
+
+| Claim | Cited | Found | Verdict | Correction |
+| :--- | :--- | :--- | :--- | :--- |
+| `year_start: -1000`, `year_end: 1850`, "deep into prehistory" | none | none | Not in source | Both `null`. Iliffe gives no date, only "probably ancient" |
+| *Simbo*: lion-imitating possession dance against witchcraft, shown in rock paintings | 30 | 30 | Supported | None |
+| "Among the oldest documented" practices; "recognized as ancient" | 30 | 30 | Overstated | "Is probably ancient" restored in English and Kiswahili |
+| Unlike possession cults that spread along caravan routes; "prehistoric" art; "far earlier than the 1800s" | 30 | none | Not in source | Removed |
+| Zaramo and Ngindo traditions "clearly antedate" the nineteenth century as diagnostic rituals | 30 | 30 | Overstated | Iliffe: "appear to antedate". The description of ritual is about possession in general, not these two peoples |
+| Shared rock painting with Burunge and Nyaturu; clan origins; "to the water" | 8–9 | 9 | Supported | Cite 9. The clan claims are reported as of today |
+| Shared "ecological vocabulary" | 8–9 | 9 | Overstated | Sandawe took herding and farming words from the Nyaturu |
+| Rock-art production ceased as foraging land shrank under farming and colonial rule | none | none | Not in source | Removed. Replaced with the shift to herding and farming on p. 9 |
+| Leakey's 186 Kondoa sites; Masao's surveys | none | n/a | Uncited | Left as a research lead, not attributed to Iliffe |
+| Ch. 2 section given as "Religious and intellectual life" | n/a | Contents | Not in source | "The problem of evil" |
+
 ## Entries awaiting audit
 
 These cite `iliffe-1979` and stay at `seed` until audited:
 
 - `precolonial-agriculture-and-crafts`
-- `sandawe-simbo-and-ancient-spirit-possession`
 - `kilwa-kisiwani-swahili-stone-towns`
 - `four-language-families-and-cushitic-nilotic-strata`
 - `precolonial-ecological-identities-vs-colonial-tribes`

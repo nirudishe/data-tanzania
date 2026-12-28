@@ -12,10 +12,10 @@ societies:
   - zaramo
   - ngindo
   - tatoga
-era_label: "Pre-1800 (with rock-art roots extending deep into prehistory)"
-year_start: -1000
-year_end: 1850
-status: seed
+era_label: "Pre-1800 (age uncertain, probably ancient)"
+year_start: null
+year_end: null
+status: active-research
 evidence_tiers:
   - secondary-synthesis
   - archaeological
@@ -33,22 +33,22 @@ last_updated: "2026-12-28"
 
 ## Overview (English)
 
-Among the oldest documented spiritual practices in Tanzania is the ***simbo*** spirit-possession dance of the **Sandawe** on the central rift rim, in which ritual dancers imitated lions to combat witchcraft—a ceremony depicted in central Tanzanian **rock paintings** and therefore recognized as ancient (Iliffe 1979, p. 30). Alongside *simbo*, Iliffe documents pre-19th-century spirit-possession traditions among the **Zaramo** and **Ngindo**, as well as deep cross-cultural ritual exchange in central Tanzania where Khoisan-speaking Sandawe, Cushitic-speaking **Burunge**, Bantu-speaking **Nyaturu**, and Nilotic **Tatoga** shared rock-art traditions, rainmaking clans, and ecological vocabulary (Iliffe 1979, pp. 8–9, 30).
+In the ***simbo*** spirit-possession dance of the **Sandawe**, dancers imitated lions as a means of combating witchcraft. It is depicted in **rock paintings** and *"is probably ancient"* (Iliffe 1979, p. 30). **Zaramo** and **Ngindo** traditions of possession also *"appear to antedate the nineteenth century"* (Iliffe 1979, p. 30). The Khoisan-speaking Sandawe had mingled for centuries with their neighbours: they shared a rock-painting tradition with Cushitic-speaking **Burunge** and Bantu-speaking **Nyaturu**, and their chief rainmaking clan claims to be **Tatoga** (Iliffe 1979, p. 9).
 
 ## Muhtasari (Kiswahili)
 
-Miongoni mwa ibada za kale zaidi zilizorekodiwa nchini Tanzania ni ngoma ya kupagawa ya ***simbo*** ya **Wasandawe** katika ukanda wa kati, ambapo wachezaji huiga simba ili kupambana na uchawi—ibada inayoonekana katika **michoro ya kale ya miambani** (Iliffe 1979, uk. 30). Sambamba na *simbo*, Iliffe anataja mila za kale za kupagawa na mizimu kabla ya karne ya 19 miongoni mwa **Wazaramo** na **Wangindo**, pamoja na mwingiliano wa muda mrefu wa kiroho na kiutamaduni kati ya Wasandawe, **Waburunge**, **Wanyaturu**, na **Watatoga** (Iliffe 1979, uk. 8–9, 30).
+Katika ngoma ya kupagawa ya ***simbo*** ya **Wasandawe**, wachezaji waliiga simba ili kupambana na uchawi. Ngoma hii inaonekana katika **michoro ya miambani** na huenda ni ya kale (Iliffe 1979, uk. 30). Mila za kupagawa za **Wazaramo** na **Wangindo** pia zinaonekana kuwa za kabla ya karne ya 19 (Iliffe 1979, uk. 30). Kwa karne nyingi Wasandawe walichangamana na majirani zao: walishiriki desturi ya michoro ya miambani na **Waburunge** na **Wanyaturu**, na ukoo wao mkuu wa kuleta mvua hudai kuwa wa **Watatoga** (Iliffe 1979, uk. 9).
 
 ## Ritual Evidence & Cross-Cultural Links
 
-- **The Sandawe *Simbo* Lion-Possession Dance**: Unlike later 19th- and 20th-century possession cults that spread along caravan routes, the Sandawe *simbo* ritual—where possessed dancers embodied lions to neutralize witchcraft—appears in prehistoric central Tanzanian rock art, anchoring spirit-possession practice far earlier than the 1800s (Iliffe 1979, p. 30).
-- **Shared Rock-Art & Rainmaking Across Language Families**: Although Sandawe spoke a click language rooted in hunting and gathering (even their word for *"homeward"* meant *"to the water"*), they shared a **rock-painting tradition** with Cushitic-speaking **Burunge** and Bantu-speaking **Nyaturu** neighbours; several Sandawe clans claimed Nyaturu origin, while the chief Sandawe rainmaking clan claimed **Tatoga** ancestry (Iliffe 1979, p. 9).
-- **Pre-19th-Century Coastal & Southern Spirit Possession**: Iliffe notes that while spirit possession became more widespread in the 20th century, **Zaramo** and **Ngindo** possession traditions clearly antedate the 19th century, functioning as diagnostic rituals through which ancestors, nature spirits, or divine manifestations communicated through misfortune and healing ceremonies (Iliffe 1979, p. 30).
+- **The Sandawe *Simbo* Lion-Possession Dance**: Iliffe cites Eric ten Raa's work on Sandawe rock paintings for the link between the dance and the paintings. He gives no date for either (Iliffe 1979, p. 30 n. 4).
+- **Shared Rock-Art & Rainmaking Across Language Families**: Sandawe spoke a click language, and their culture was built on a hunting and gathering past (even their word for *"homeward"* meant *"to the water"*). Yet they shared a **rock-painting tradition** with **Burunge** and **Nyaturu** neighbours. Iliffe reports that several Sandawe clans today claim Nyaturu origin, while the chief rainmaking clan claims to be **Tatoga** (Iliffe 1979, p. 9).
+- **Possession Elsewhere**: Iliffe finds it difficult to know how widespread possession was in 1800, and thinks it was probably less common than in the twentieth century. Across Tanganyika, people believed that ancestors, heroes, nature spirits or divine manifestations communicated by possessing them. Some were specialised mediums; others were ordinary people to whom a spirit announced itself through misfortune, and ritual then let the spirit speak and release them (Iliffe 1979, p. 30).
 
 ## Developmental Trajectory & Inflection Points
 
-- **What Thrived**: Ritual institutions served as bridges across Tanzania's sharpest linguistic boundaries—allowing foragers, Cushitic agro-pastoralists, Nilotic herders, and Bantu farmers to share rainmaking authority and sacred rock-art landscapes.
-- **What Shifted or Stalled**: As hunting-and-gathering territories contracted under expanding cultivation and later colonial administration, rock-art production ceased, leaving archaeological panels as the primary witness to central Tanzania's deepest spiritual history.
+- **What Thrived**: Rock painting and rainmaking crossed the boundaries between Khoisan, Cushitic, Bantu and Nilotic speakers (Iliffe 1979, p. 9).
+- **What Shifted or Stalled**: By 1800 some Sandawe had begun to herd and cultivate, taking the vocabulary they needed from the Nyaturu (Iliffe 1979, p. 9).
 
 ## Archaeology & Field Research Leads
 
@@ -56,4 +56,4 @@ Miongoni mwa ibada za kale zaidi zilizorekodiwa nchini Tanzania ni ngoma ya kupa
 
 ## Sources & Attribution
 
-- **[secondary-synthesis]** `iliffe-1979` — Iliffe, J., *A Modern History of Tanganyika* (Cambridge, 1979), Ch. 2 *"Nature and men"* & *"Religious and intellectual life"*, pp. 8–9, 30.
+- **[secondary-synthesis]** `iliffe-1979` — Iliffe, J., *A Modern History of Tanganyika* (Cambridge, 1979), Ch. 2 *"Nature and men"*, p. 9, and *"The problem of evil"*, p. 30.
